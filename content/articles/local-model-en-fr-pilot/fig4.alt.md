@@ -1,0 +1,1 @@
+Figure 4. Sur un axe de 0 à 600 mots visibles, la zone acceptée va de 400 à 600. Le job 01 (329 mots) et le job 05 (382 mots) sont sous la zone. Le job 04 (440 mots) est dans la zone mais est rejeté sur les citations. Les jobs 02 et 03 n'ont pas de compte enregistré.

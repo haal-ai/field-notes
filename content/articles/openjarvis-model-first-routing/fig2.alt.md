@@ -1,0 +1,1 @@
+Figure 2. La consigne est lue ; le texte joint est ignoré seulement quand la consigne est courte et que la tâche est de type source. Trois sorties : Sol pour le code à risque (extraction d'archives, surveillance complète de fichiers) ; Luna pour les outils, le technique moyen et la réécriture courte ; Qwen en local pour tout le reste. Un seul modèle répond, sans second essai.

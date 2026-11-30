@@ -1,0 +1,1 @@
+Figure 2. L'index vaut 0.50 fois la qualité, plus 0.30 fois la qualité par credit, plus 0.15 fois la qualité par weighted token, plus 0.05 fois la qualité par seconde. Chaque ratio est normalisé : le meilleur run éligible de la tâche vaut 100. Les weighted tokens pèsent 0.10 pour l'entrée non cachée, les cache reads et la création de cache, et 0.90 pour la sortie.

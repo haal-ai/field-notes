@@ -48,6 +48,20 @@ class PublicationChecks(unittest.TestCase):
         with self.assertRaises(ValueError):
             build.validate({'articles':[no_markers]})
 
+    def test_experiment_test_date_or_note(self):
+        exp=copy.deepcopy(next(a for a in self.data['articles'] if a['type']=='experiment'))
+        build.validate({'articles':[exp]})  # dated experiment accepted
+        self.assertTrue(build.lifecycle(exp,date(2026,11,26))['status'].startswith('Expérience · testée le '))
+        undated=copy.deepcopy(exp)
+        del undated['tested']
+        undated['tested_note']='La date du test n\'est pas indiquée dans la source.'
+        build.validate({'articles':[undated]})  # undated experiment with a note accepted
+        self.assertEqual(build.lifecycle(undated,date(2026,11,26))['status'],'Expérience')
+        neither=copy.deepcopy(undated)
+        del neither['tested_note']
+        with self.assertRaises(ValueError):
+            build.validate({'articles':[neither]})
+
     def test_review_due_does_not_mean_wrong(self):
         guide=next(a for a in self.data['articles'] if a['type']=='guide')
         self.assertEqual(build.lifecycle(guide,date(2027,5,25))['status'],'À relire')

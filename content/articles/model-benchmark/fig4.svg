@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 506.0" role="img" aria-labelledby="fig4-t fig4-d">
+<title id="fig4-t">Coding : qualité contre index, trois zones imbriquées</title>
+<desc id="fig4-d">Nuage de 17 runs Coding. Zones : Acceptable qualité &gt; 87.975 et index ≥ 54.149 ; Good enough &gt; 92.8625 et ≥ 56.283 ; Top quality &gt; 95.795 et ≥ 64.475. Dans Top quality : gpt-6.2-sol et gpt-6.1-sol. deepseek-v4.1-flash-1017 (93.25 ; 83.82) est dans Good enough, hors Top quality.</desc>
+<style>
+.fig4{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig4{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig4 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig4 .h{fill:var(--text,var(--f-text));font-size:16px;font-weight:700}
+.fig4 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig4 .t{fill:var(--text,var(--f-text))}
+.fig4 .m{fill:var(--muted,var(--f-muted))}
+.fig4 .sm{font-size:13.6px}
+.fig4 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig4 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig4 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig4 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig4 .dif{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2}
+.fig4 .sh{fill:var(--accent,var(--f-accent));stroke:var(--accent,var(--f-accent));stroke-width:1}
+.fig4 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig4 .gr{stroke:var(--line,var(--f-line));stroke-width:1}
+.fig4 .bq{fill:var(--accent,var(--f-accent))}
+.fig4 .bi{fill:var(--news,var(--f-news))}
+.fig4 .k.sm{paint-order:stroke;stroke:var(--f-surface);stroke-width:4px;stroke-linejoin:round}
+.fig4 .c{text-anchor:middle}.fig4 .e{text-anchor:end}
+</style>
+<g class="fig4">
+<text class="h" x="10" y="18">Coding : qualité (→) contre index (↑)</text>
+<rect class="bq" opacity="0.1" x="220.5" y="30" width="163.5" height="193.6"/><rect x="220.5" y="30" width="163.5" height="193.6" fill="none" stroke="var(--accent,var(--f-accent))" stroke-width="1.5"/>
+<rect class="bq" opacity="0.18" x="286.9" y="30" width="97.1" height="182.1"/><rect x="286.9" y="30" width="97.1" height="182.1" fill="none" stroke="var(--accent,var(--f-accent))" stroke-width="1.5"/>
+<rect class="bq" opacity="0.3" x="326.8" y="30" width="57.2" height="137.8"/><rect x="326.8" y="30" width="57.2" height="137.8" fill="none" stroke="var(--accent,var(--f-accent))" stroke-width="1.5"/>
+<line class="gr" x1="44" x2="384" y1="300.0" y2="300.0" opacity=".5"/><text class="m sm e" x="38" y="304.0">40</text>
+<line class="gr" x1="44" x2="384" y1="246.0" y2="246.0" opacity=".5"/><text class="m sm e" x="38" y="250.0">50</text>
+<line class="gr" x1="44" x2="384" y1="192.0" y2="192.0" opacity=".5"/><text class="m sm e" x="38" y="196.0">60</text>
+<line class="gr" x1="44" x2="384" y1="138.0" y2="138.0" opacity=".5"/><text class="m sm e" x="38" y="142.0">70</text>
+<line class="gr" x1="44" x2="384" y1="84.0" y2="84.0" opacity=".5"/><text class="m sm e" x="38" y="88.0">80</text>
+<line class="gr" x1="44" x2="384" y1="30.0" y2="30.0" opacity=".5"/><text class="m sm e" x="38" y="34.0">90</text>
+<text class="m sm c" x="44.0" y="320.0">75</text>
+<text class="m sm c" x="112.0" y="320.0">80</text>
+<text class="m sm c" x="180.0" y="320.0">85</text>
+<text class="m sm c" x="248.0" y="320.0">90</text>
+<text class="m sm c" x="316.0" y="320.0">95</text>
+<text class="m sm c" x="384.0" y="320.0">100</text>
+<text class="m sm c" x="214" y="338.0">qualité /100</text>
+<circle class="bi" cx="353.4" cy="125.3" r="5" stroke="var(--text,var(--f-text))" stroke-width="1.2"/>
+<circle class="bi" cx="351.6" cy="167.9" r="5" stroke="var(--text,var(--f-text))" stroke-width="1.2"/>
+<circle class="bq" cx="334.8" cy="212.1" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="334.8" cy="206.6" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="326.2" cy="218.7" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="312.6" cy="137.5" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="310.8" cy="213.8" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="309.2" cy="190.3" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="302.4" cy="245.2" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bi" cx="292.2" cy="63.4" r="5" stroke="var(--text,var(--f-text))" stroke-width="1.2"/>
+<circle class="bq" cx="275.2" cy="228.7" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="263.2" cy="200.0" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="260.0" cy="222.3" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="181.1" cy="159.2" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="176.6" cy="250.9" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="103.2" cy="277.4" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<circle class="bq" cx="71.3" cy="291.1" r="3.5" stroke="var(--text,var(--f-text))" stroke-width="0.6"/>
+<text class="k sm e" x="283.2" y="67.4">deepseek-v4.1-flash-1017 93.25 ; 83.82</text>
+<text class="k sm e" x="344.4" y="119.3">gpt-6.2-sol 97.75 ; 72.36</text>
+<text class="k sm e" x="342.6" y="183.9">gpt-6.1-sol 97.62 ; 64.47</text>
+<rect class="bq" opacity="0.2" x="10" y="350.0" width="16" height="16" stroke="var(--accent,var(--f-accent))" stroke-width="1.5"/><text class="s" x="34" y="362.0">Acceptable</text><text class="m sm" x="34" y="377.0">qualité &gt; 87.975 et index ≥ 54.149</text>
+<rect class="bq" opacity="0.28" x="10" y="386.0" width="16" height="16" stroke="var(--accent,var(--f-accent))" stroke-width="1.5"/><text class="s" x="34" y="398.0">Good enough</text><text class="m sm" x="34" y="413.0">qualité &gt; 92.8625 et index ≥ 56.283</text>
+<rect class="bq" opacity="0.4" x="10" y="422.0" width="16" height="16" stroke="var(--accent,var(--f-accent))" stroke-width="1.5"/><text class="s" x="34" y="434.0">Top quality</text><text class="m sm" x="34" y="449.0">qualité &gt; 95.795 et index ≥ 64.475</text>
+<text class="m sm" x="10" y="474.0">Seuils = 90, 95, 98 % de 97.75.</text><text class="m sm" x="10" y="491.0">Index ≥ 30e, 50e, 75e percentile.</text>
+</g>
+</svg>

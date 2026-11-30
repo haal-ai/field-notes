@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 352" role="img" aria-labelledby="fig1-t fig1-d">
+<title id="fig1-t">Du README au brouillon : cinq étapes</title>
+<desc id="fig1-d">Un README anglais et une consigne à format strict vont à un modèle local, par un appel unique sans outils, sur la machine. Une vérification automatique accepte ou rejette le brouillon.</desc>
+<style>
+.fig1{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig1{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig1 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig1 .h{fill:var(--text,var(--f-text));font-size:15px;font-weight:700}
+.fig1 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig1 .t{fill:var(--text,var(--f-text))}
+.fig1 .m{fill:var(--muted,var(--f-muted))}
+.fig1 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig1 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig1 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig1 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig1 .dif{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2;stroke-dasharray:6 3}
+.fig1 .ok{fill:var(--accent,var(--f-accent))}
+.fig1 .ko{fill:var(--news,var(--f-news))}
+.fig1 .zone{fill:var(--accent,var(--f-accent));fill-opacity:.18;stroke:var(--accent,var(--f-accent));stroke-width:1}
+.fig1 .ax{stroke:var(--text,var(--f-text));stroke-width:1.5}
+.fig1 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig1 .no{stroke:var(--muted,var(--f-muted));stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+.fig1 .c{text-anchor:middle}
+</style>
+<g class="fig1">
+<text class="h" x="10" y="20">Du README au brouillon</text>
+<rect class="box" x="6" y="32" width="388" height="48" rx="5"/>
+<circle class="ok" cx="28" cy="56" r="12"/><text class="i c" x="28" y="61">1</text>
+<text class="s" x="52" y="53">README anglais</text><text class="m" x="52" y="71">le texte à traduire</text>
+<path class="ln" d="M200 80 V98 M195 92 L200 98 L205 92"/>
+<rect class="box" x="6" y="98" width="388" height="48" rx="5"/>
+<circle class="ok" cx="28" cy="122" r="12"/><text class="i c" x="28" y="127">2</text>
+<text class="s" x="52" y="119">Consigne + format strict</text><text class="m" x="52" y="137">un guide français, pas un mot à mot</text>
+<path class="ln" d="M200 146 V164 M195 158 L200 164 L205 158"/>
+<rect class="dif" x="6" y="164" width="388" height="48" rx="5"/>
+<circle class="ok" cx="28" cy="188" r="12"/><text class="i c" x="28" y="193">3</text>
+<text class="s" x="52" y="185">Modèle local</text><text class="m" x="52" y="203">appel unique, sans outils, sur la machine</text>
+<path class="ln" d="M200 212 V230 M195 224 L200 230 L205 224"/>
+<rect class="box" x="6" y="230" width="388" height="48" rx="5"/>
+<circle class="ok" cx="28" cy="254" r="12"/><text class="i c" x="28" y="259">4</text>
+<text class="s" x="52" y="251">Vérification automatique</text><text class="m" x="52" y="269">format et longueur</text>
+<path class="ln" d="M200 278 V296 M195 290 L200 296 L205 290"/>
+<rect class="box" x="6" y="296" width="388" height="48" rx="5"/>
+<circle class="ok" cx="28" cy="320" r="12"/><text class="i c" x="28" y="325">5</text>
+<text class="s" x="52" y="317">Brouillon accepté ou rejeté</text><text class="m" x="52" y="335">résultat de l'essai</text>
+
+</g>
+</svg>

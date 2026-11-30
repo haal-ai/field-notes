@@ -1,0 +1,1 @@
+Figure 5. Le brouillon du modèle local, rapide mais pas fiable seul, passe par une relecture et une réparation faites par une personne, puis devient une page. Un raccourci direct du brouillon à la page est barré : jamais direct.

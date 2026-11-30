@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 392" role="img" aria-labelledby="fig5-t fig5-d">
+<title id="fig5-t">Mesuré, estimé, et la réserve sur les tâches longues</title>
+<desc id="fig5-d">À gauche ce qui est mesuré : tokens, temps total, 15 vérifications sur 15. À droite ce qui est estimé : les crédits, hors réessais, cache et électricité. En bas : avant la révision de la règle, 0 tâche longue sur 3 routée vers le modèle acceptable le moins cher ; la règle révisée les envoie vers Luna, Qwen et Qwen.</desc>
+<style>
+.fig5{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig5{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig5 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig5 .h{fill:var(--text,var(--f-text));font-size:15px;font-weight:700}
+.fig5 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig5 .t{fill:var(--text,var(--f-text))}
+.fig5 .m{fill:var(--muted,var(--f-muted))}
+.fig5 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig5 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig5 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig5 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig5 .hi{fill:var(--raised,var(--f-raised));stroke:var(--accent,var(--f-accent));stroke-width:2}
+.fig5 .est{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2}
+.fig5 .sh{fill:var(--accent,var(--f-accent))}
+.fig5 .bar{fill:var(--accent,var(--f-accent))}
+.fig5 .barg{fill:var(--muted,var(--f-muted))}
+.fig5 .sq1{fill:var(--raised,var(--f-raised));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig5 .sq2{fill:var(--accent,var(--f-accent));stroke:var(--accent,var(--f-accent))}
+.fig5 .sq3{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:3}
+.fig5 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig5 .c{text-anchor:middle}.fig5 .e{text-anchor:end}
+</style>
+<g class="fig5">
+<text class="h" x="10" y="20">Ce qui est mesuré, ce qui est estimé</text>
+<rect class="hi" x="6" y="30" width="190" height="112" rx="5"/>
+<text class="a" x="16" y="52">Mesuré</text>
+<text class="t" x="16" y="76">tokens</text>
+<text class="t" x="16" y="98">temps total</text>
+<text class="t" x="16" y="120">15/15 vérifications</text>
+<rect class="est" x="204" y="30" width="190" height="112" rx="5"/>
+<text class="k" x="214" y="52">Estimé</text>
+<text class="t" x="214" y="76">crédits (tarifs de</text>
+<text class="t" x="214" y="96">la source), hors</text>
+<text class="t" x="214" y="116">réessais, cache,</text>
+<text class="t" x="214" y="136">électricité</text>
+<text class="m" x="10" y="166">Tarifs de la source, par million de tokens</text>
+<text class="m" x="10" y="186">(entrée / sortie) : Luna 0,10 $ / 0,50 $</text>
+<text class="m" x="10" y="206">Sol 2 $ / 10 $. Estimations, pas de facturation.</text>
+<rect class="box" x="6" y="224" width="388" height="150" rx="5"/>
+<text class="a" x="16" y="248">Tâches longues : 0 sur 3, avant révision</text>
+<text class="t" x="16" y="272">Réécriture, recherche : 0,60 → Sol, alors que</text>
+<text class="t" x="16" y="292">la consigne seule vaut 0,16 et 0,12 (local).</text>
+<text class="t" x="16" y="312">Résumé : 0,465 → Luna, alors que Qwen suffit.</text>
+<text class="m" x="16" y="338">Règle révisée : réécriture → Luna, résumé et</text>
+<text class="m" x="16" y="358">recherche → Qwen. Les sources se contredisent.</text>
+</g>
+</svg>

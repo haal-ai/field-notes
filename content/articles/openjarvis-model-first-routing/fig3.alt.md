@@ -1,0 +1,1 @@
+Figure 3. Sur 20 questions, la route révisée en envoie 13 au modèle local Qwen, 6 à Luna et 1 à Sol (la question 19) ; 13 + 6 + 1 = 20. Quinze vérifications ciblées sur 15 sont réussies. Date des runs non indiquée dans la source ; dépôt OpenJarvis récupéré en état du 28 novembre 2026.

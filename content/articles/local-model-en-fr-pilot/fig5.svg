@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-labelledby="fig5-t fig5-d">
+<title id="fig5-t">Du brouillon à la page, avec une personne au milieu</title>
+<desc id="fig5-d">Le brouillon du modèle local passe par la relecture et la réparation d'une personne avant de devenir une page. Il ne va jamais directement à la publication.</desc>
+<style>
+.fig5{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig5{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig5 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig5 .h{fill:var(--text,var(--f-text));font-size:15px;font-weight:700}
+.fig5 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig5 .t{fill:var(--text,var(--f-text))}
+.fig5 .m{fill:var(--muted,var(--f-muted))}
+.fig5 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig5 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig5 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig5 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig5 .dif{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2;stroke-dasharray:6 3}
+.fig5 .ok{fill:var(--accent,var(--f-accent))}
+.fig5 .ko{fill:var(--news,var(--f-news))}
+.fig5 .zone{fill:var(--accent,var(--f-accent));fill-opacity:.18;stroke:var(--accent,var(--f-accent));stroke-width:1}
+.fig5 .ax{stroke:var(--text,var(--f-text));stroke-width:1.5}
+.fig5 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig5 .no{stroke:var(--muted,var(--f-muted));stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+.fig5 .c{text-anchor:middle}
+</style>
+<g class="fig5">
+<text class="h" x="10" y="20">Brouillon, pas publication</text>
+<rect class="box" x="6" y="34" width="290" height="52" rx="5"/>
+<text class="s" x="18" y="56">Brouillon du modèle local</text><text class="m" x="18" y="76">rapide, mais pas fiable seul</text>
+<path class="ln" d="M150 86 V114 M145 108 L150 114 L155 108"/>
+<rect class="dif" x="6" y="114" width="290" height="52" rx="5"/>
+<text class="s" x="18" y="136">Relecture et réparation</text><text class="m" x="18" y="156">par une personne</text>
+<path class="ln" d="M150 166 V194 M145 188 L150 194 L155 188"/>
+<rect class="box" x="6" y="194" width="290" height="52" rx="5"/>
+<text class="s" x="18" y="216">Page</text><text class="m" x="18" y="236">après relecture</text>
+<path class="no" d="M296 60 H350 V131"/><path class="no" d="M350 204 V230 H296"/>
+<circle class="ko" cx="350" cy="145" r="13"/><text class="i c" x="350" y="150" style="fill:var(--news-bg,var(--f-newsbg))">✕</text>
+<text class="k c" x="350" y="178">jamais</text><text class="k c" x="350" y="196">direct</text>
+
+</g>
+</svg>

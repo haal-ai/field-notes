@@ -158,7 +158,8 @@ Un forward pass est un passage complet d'une entrée à travers le modèle.
 Un expert est l'un des blocs de calcul d'une couche MoE. Il est appris à l'entraînement. Ce n'est pas forcément un spécialiste d'un sujet.
 
 ## router
-Le router est un petit réseau qui donne un score à chaque expert pour un token donné. Ces scores servent à choisir les experts et à pondérer leurs sorties.
+match: routers?
+Le router est le composant qui oriente une requête. Dans un modèle MoE, c'est un petit réseau qui donne un score à chaque expert pour un token donné ; ces scores servent à choisir les experts et à pondérer leurs sorties. Dans le routing de modèles, c'est le programme qui choisit quel modèle répond à une requête avant de l'appeler.
 
 ## top-k
 Le top-k garde les k experts qui ont les meilleurs scores et ignore les autres. Mixtral garde par exemple 2 experts sur 8.
@@ -596,3 +597,111 @@ Gymnasium est une bibliothèque Python de référence pour décrire des environn
 ## runtime
 match: runtimes?
 Un runtime est le programme qui fait tourner un autre programme et fixe ses limites pendant l'exécution. Ici, il entoure l'agent et applique des règles.
+
+## shortlist
+match: shortlists?
+Une shortlist est une courte liste de modèles retenus pour un essai plus poussé. Ce n'est pas une décision d'usage.
+
+## weighted tokens
+match: weighted tokens?
+Les weighted tokens sont un décompte pondéré des tokens : 0.10 pour l'entrée et 0.90 pour la sortie. Ils mesurent la consommation, pas l'énergie.
+
+## cache reads
+match: cache reads?
+Les cache reads sont des tokens lus dans un cache au lieu d'être recalculés. Ils sont comptés à part dans les weighted tokens.
+
+## credits
+match: credits?
+Les credits sont des unités relatives de coût d'une plateforme. Ce n'est pas une monnaie.
+
+## final efficiency index
+match: final efficiency index
+Le final efficiency index est une note sur 100. Elle combine la qualité (50 %) et trois ressources : credits, weighted tokens et durée. Il ne sert qu'à ordonner des runs dont la qualité est déjà vérifiée.
+
+## percentile
+match: percentiles?
+Un percentile est la valeur sous laquelle se trouve ce pourcentage des mesures. Le 75e percentile est la valeur sous laquelle se trouvent 75 % des index, pas une note de 75 sur 100.
+
+## effort
+match: réglage d(?:'|&#x27;|’)effort|effort (?:x?high)
+L'effort (high, xhigh) est le réglage du niveau de raisonnement demandé au modèle. Les deux réglages ne sont pas strictement comparables.
+
+## steerability
+match: steerability
+La steerability est la capacité d'un modèle à suivre des retours ou un changement de consigne en cours de tâche, sans perdre les contraintes de départ.
+
+## useless efficiency
+match: useless efficiency
+La useless efficiency est un run rapide ou économe dont la sortie est inutilisable. Les ressources sont perdues : on vérifie la qualité avant l'efficacité.
+
+## Spearman
+match: Spearman
+La corrélation de Spearman compare deux classements. +1 signifie le même ordre ; 0.64 signifie un ordre assez proche, pas identique.
+
+## Top quality et Good enough
+match: Top quality|Good enough
+Top quality, Good enough et Acceptable sont trois seuils de qualité, calculés en pourcentage du meilleur score de la tâche (par exemple 90 %, 85 % et 80 % en Writing). Passer un seuil n'est pas une décision d'usage.
+
+## non-livraison
+match: non-livraisons?
+Une non-livraison est un run qui n'a rien produit d'exploitable (pas d'article, pas de modification de code). Elle est notée à part, sans score de zéro, et hors du classement.
+
+## Ollama
+match: Ollama
+Ollama est un programme qui télécharge et fait tourner des modèles de langage sur sa propre machine. Il offre une API locale pour les appeler.
+
+## temperature
+match: temperature
+La temperature est un réglage du hasard dans le choix des tokens. À 0, la sortie est la plus déterministe ; plus elle monte, plus la sortie varie.
+
+## max_tokens
+match: max_tokens
+max_tokens est le nombre maximal de tokens que le modèle peut produire en une réponse. Au-delà, la réponse s'arrête, même incomplète.
+
+## reasoning effort
+match: reasoning effort
+Le reasoning effort est un réglage de la quantité de raisonnement interne avant la réponse. La valeur « none » le désactive.
+
+## Markdown
+match: Markdown
+Markdown est un format de texte simple. De petites marques (`#`, `-`) indiquent les titres et les listes.
+
+## OpenAI-compatible API
+match: OpenAI-compatible API
+Une OpenAI-compatible API imite l'interface d'appel d'OpenAI. Elle permet de brancher les mêmes outils sur un autre modèle, y compris un modèle local.
+
+## unified memory
+match: unified memory|mémoire unifiée
+La unified memory est une mémoire unique partagée par le CPU et le GPU d'un Mac. Le système, les applications, les weights, le KV cache et l'expert cache se partagent le même pool.
+
+## dense part
+match: partie dense|dense part
+La dense part est la partie du modèle utilisée pour chaque token : attention, embeddings, experts partagés. Dans Colibri, elle reste en RAM.
+
+## expert cache
+match: expert cache
+L'expert cache est une réserve en RAM des experts les plus souvent demandés. Il réduit les lectures sur le SSD.
+
+
+## Metal
+Metal est l'API graphique d'Apple. Elle permet au moteur d'utiliser le GPU du Mac.
+
+## routing
+match: routing
+Le routing consiste à choisir quel modèle répond à une requête, avant de l'appeler. Le router est le programme qui prend cette décision (voir l'entrée « router »).
+
+## model-first
+match: model-first
+Model-first veut dire choisir d'abord le modèle, puis utiliser son engine. L'ordre inverse choisit l'engine en premier.
+
+## engine
+match: engines?
+L'engine est le programme qui fait tourner un modèle et répond aux appels. Ollama en est un exemple pour les modèles en local.
+
+## heuristic
+match: heuristics?
+Une heuristic est une règle simple, écrite à la main, qui décide sans apprentissage. Elle se lit et se corrige facilement, mais elle ne couvre pas tous les cas.
+
+## Copilot credit
+match: Copilot credits?
+Le Copilot credit est l'unité de facturation de GitHub Copilot : un crédit vaut 0,01 $. Dans cet article, les crédits sont des estimations calculées à partir des tokens et des tarifs, pas des factures.

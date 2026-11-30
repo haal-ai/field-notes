@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 262" role="img" aria-labelledby="fig1-t fig1-d">
+<title id="fig1-t">Deux ordres possibles : l'engine d'abord, ou le modèle d'abord</title>
+<desc id="fig1-d">Ligne du haut : requête, engine, modèle. Ligne du bas, testée : requête, router, modèle, puis son engine (Ollama en local ou Copilot en distant). Un seul modèle répond, sans second essai.</desc>
+<style>
+.fig1{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig1{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig1 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig1 .h{fill:var(--text,var(--f-text));font-size:15px;font-weight:700}
+.fig1 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig1 .t{fill:var(--text,var(--f-text))}
+.fig1 .m{fill:var(--muted,var(--f-muted))}
+.fig1 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig1 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig1 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig1 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig1 .hi{fill:var(--raised,var(--f-raised));stroke:var(--accent,var(--f-accent));stroke-width:2}
+.fig1 .est{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2}
+.fig1 .sh{fill:var(--accent,var(--f-accent))}
+.fig1 .bar{fill:var(--accent,var(--f-accent))}
+.fig1 .barg{fill:var(--muted,var(--f-muted))}
+.fig1 .sq1{fill:var(--raised,var(--f-raised));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig1 .sq2{fill:var(--accent,var(--f-accent));stroke:var(--accent,var(--f-accent))}
+.fig1 .sq3{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:3}
+.fig1 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig1 .c{text-anchor:middle}.fig1 .e{text-anchor:end}
+</style>
+<g class="fig1">
+<text class="h" x="10" y="20">Deux ordres possibles</text>
+<text class="m" x="10" y="46">Engine d'abord</text>
+<rect class="box" x="10" y="54" width="80" height="36" rx="5"/>
+<text class="t c" x="50" y="77">Requête</text>
+<path class="ln" d="M92 72 H108 M102 67 L108 72 L102 77"/>
+<rect class="box" x="110" y="54" width="80" height="36" rx="5"/>
+<text class="t c" x="150" y="77">engine</text>
+<path class="ln" d="M192 72 H208 M202 67 L208 72 L202 77"/>
+<rect class="box" x="210" y="54" width="80" height="36" rx="5"/>
+<text class="t c" x="250" y="77">modèle</text>
+<rect class="hi" x="4" y="108" width="392" height="112" rx="5"/>
+<text class="a" x="14" y="130">Model-first (testé ici)</text>
+<rect class="box" x="10" y="142" width="82" height="36" rx="5"/>
+<text class="s c" x="51" y="165">Requête</text>
+<path class="ln" d="M94 160 H106 M100 155 L106 160 L100 165"/>
+<rect class="box" x="108" y="142" width="82" height="36" rx="5"/>
+<text class="s c" x="149" y="165">router</text>
+<path class="ln" d="M192 160 H204 M198 155 L204 160 L198 165"/>
+<rect class="box" x="206" y="142" width="82" height="36" rx="5"/>
+<text class="s c" x="247" y="165">modèle</text>
+<path class="ln" d="M290 160 H302 M296 155 L302 160 L296 165"/>
+<rect class="box" x="304" y="142" width="82" height="36" rx="5"/>
+<text class="s c" x="345" y="165">son engine</text>
+<text class="t" x="14" y="202">engine : Ollama (local) ou Copilot (distant)</text>
+<text class="m" x="10" y="244">Route expérimentale testée. Un seul modèle répond.</text>
+</g>
+</svg>

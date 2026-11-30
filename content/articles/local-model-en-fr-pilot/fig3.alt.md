@@ -1,0 +1,1 @@
+Figure 3. Sur cinq jobs, un seul est terminé : le job 01, en 57,943 s, cas limite avec 329 mots. Les quatre autres échouent : tokens de sortie épuisés (job 02), citations non conformes (jobs 03 et 04), hors de 400 à 600 mots (job 05). La durée n'est enregistrée que pour le job 01. Résultat : 1 job sur 5.

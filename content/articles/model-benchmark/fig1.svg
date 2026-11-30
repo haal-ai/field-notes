@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 612" role="img" aria-labelledby="fig1-t fig1-d">
+<title id="fig1-t">Pipeline de classement : du brief à la shortlist</title>
+<desc id="fig1-d">Sept étapes : brief identique, run de l&#x27;auteur, deux juges IA à l&#x27;aveugle, troisième juge si l&#x27;écart dépasse 5 points, score final sur 100, seuil de qualité puis final efficiency index, shortlist.</desc>
+<style>
+.fig1{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig1{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig1 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig1 .h{fill:var(--text,var(--f-text));font-size:16px;font-weight:700}
+.fig1 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig1 .t{fill:var(--text,var(--f-text))}
+.fig1 .m{fill:var(--muted,var(--f-muted))}
+.fig1 .sm{font-size:13.6px}
+.fig1 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig1 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig1 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig1 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig1 .dif{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2}
+.fig1 .sh{fill:var(--accent,var(--f-accent));stroke:var(--accent,var(--f-accent));stroke-width:1}
+.fig1 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig1 .gr{stroke:var(--line,var(--f-line));stroke-width:1}
+.fig1 .bq{fill:var(--accent,var(--f-accent))}
+.fig1 .bi{fill:var(--news,var(--f-news))}
+.fig1 .k.sm{paint-order:stroke;stroke:var(--f-surface);stroke-width:4px;stroke-linejoin:round}
+.fig1 .c{text-anchor:middle}.fig1 .e{text-anchor:end}
+</style>
+<g class="fig1">
+<text class="h" x="10" y="18">Du brief à la shortlist</text>
+<rect class="box" x="6" y="28" width="388" height="50" rx="5"/><circle class="sh" cx="26" cy="50" r="11"/><text class="i c" x="26" y="55">1</text><text class="s" x="46" y="54">Brief identique pour chaque modèle</text><text class="m" x="46" y="72">espace de travail propre</text>
+<path class="ln" d="M200 78 V92 M195 86 L200 92 L205 86"/>
+<rect class="box" x="6" y="94" width="388" height="50" rx="5"/><circle class="sh" cx="26" cy="116" r="11"/><text class="i c" x="26" y="121">2</text><text class="s" x="46" y="120">Run de l&#x27;auteur</text><text class="m" x="46" y="138">une livraison par réglage</text>
+<path class="ln" d="M200 144 V158 M195 152 L200 158 L205 152"/>
+<rect class="box" x="6" y="160" width="388" height="84" rx="5"/><circle class="sh" cx="26" cy="182" r="11"/><text class="i c" x="26" y="187">3</text><text class="s" x="46" y="186">Deux juges IA à l&#x27;aveugle</text><text class="m" x="46" y="204">Opus claude-opus-5-5, Sol gpt-6.2-sol</text><text class="m" x="46" y="221">les deux en effort high</text>
+<path class="ln" d="M200 244 V258 M195 252 L200 258 L205 252"/>
+<rect class="dif" x="6" y="260" width="388" height="84" rx="5"/><circle class="sh" cx="26" cy="282" r="11"/><text class="i c" x="26" y="287">4</text><text class="s" x="46" y="286">Écart entre les totaux &gt; 5 points ?</text><text class="m" x="46" y="304">oui : troisième juge glm-5.3</text><text class="m" x="46" y="321">non (même à 5 pile) : on garde les deux</text>
+<path class="ln" d="M200 344 V358 M195 352 L200 358 L205 352"/>
+<rect class="box" x="6" y="360" width="388" height="67" rx="5"/><circle class="sh" cx="26" cy="382" r="11"/><text class="i c" x="26" y="387">5</text><text class="s" x="46" y="386">Score final /100</text><text class="m" x="46" y="404">moyenne de 2 notes, médiane de 3</text>
+<path class="ln" d="M200 427 V441 M195 435 L200 441 L205 435"/>
+<rect class="box" x="6" y="443" width="388" height="67" rx="5"/><circle class="sh" cx="26" cy="465" r="11"/><text class="i c" x="26" y="470">6</text><text class="s" x="46" y="469">Seuil de qualité, puis</text><text class="m" x="46" y="487">final efficiency index</text>
+<path class="ln" d="M200 510 V524 M195 518 L200 524 L205 518"/>
+<rect class="box" x="6" y="526" width="388" height="34" rx="5"/><circle class="sh" cx="26" cy="548" r="11"/><text class="i c" x="26" y="553">7</text><text class="s" x="46" y="552">Shortlist</text>
+<text class="m sm" x="10" y="584">Writing : 3 brouillons sur 19 au troisième juge.</text>
+<text class="m sm" x="10" y="600">Coding : 1 modification de code au troisième juge.</text>
+</g>
+</svg>
