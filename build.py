@@ -498,7 +498,7 @@ def news_archive(records, today):
                             for iso_date, day_recs in by_day_recs.items())
         crumb = f'<p class="breadcrumb"><a href="../../../index.html">{T["crumb_catalogue"]}</a> › <a href="../../index.html">{T["news_title_short"]}</a> › <a href="../index.html">{T["news_archive_title"]}</a> › {esc(news.month_label(key))}</p>'
         body = f'{crumb}<div class="eyebrow">{T["side_title"]}</div><h1>{esc(news.month_label(key))}</h1>{archive_visual}{news_notice()}<div class="news-list">{days_html}</div>'
-        write(f'nouvelles/archives/{key}/index.html', shell(news.month_label(key), body, '../../../../'))
+        write(f'nouvelles/archives/{key}/index.html', shell(news.month_label(key), body, '../../../'))
 
 
 def write(path, content):
