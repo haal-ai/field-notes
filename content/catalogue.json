@@ -719,11 +719,10 @@
           "note": "Rédaction initiale (brouillon)."
         }
       ],
-      "tested": "2026-11-30",
-      "tested_note": "La date exacte du test n'est pas dans la source ; le 2026-11-30 est la date de mise à disposition des résultats.",
-      "versions": "gemma4:26b servi par Ollama (version d'Ollama non notée), via une API compatible OpenAI ; README d'OpenEnv figé à un commit précis ; OpenEnv v0.15.0 (état de novembre 2026)",
-      "method": "Un seul appel au modèle local, sans outils : README anglais, faits imposés, format strict de guide français. Réglages : temperature 0, reasoning effort none, max_tokens 8192. Cinq jobs sur la même source. Un contrôle automatique rejette les sorties hors format (au moins 6 sections, 2 puces, liens, aucune URL inventée, 400 à 600 mots visibles). Recompte des mots du seul job réussi avec le contrôle actuel.",
-      "limitations": "Un modèle, une source, une consigne, cinq jobs : pas de statistique, « 1 sur 5 » décrit ce test seulement. Le job réussi est limite (329 mots visibles contre un minimum de 400). Durées et modèles des jobs échoués non conservés. Aucune évaluation humaine de la qualité du français ni de la fidélité au README. Contrôle strict, propre au format testé. Matériel non noté. Un autre réglage de temperature pourrait changer les taux.",
+      "tested_note": "La date du test n'est pas indiquée dans la source.",
+      "versions": "gemma4:26b servi par Ollama (version d'Ollama non indiquée), par une API compatible OpenAI ; README anglais d'OpenEnv comme texte source",
+      "method": "Un seul appel au modèle local, sans outils : README anglais, faits imposés, format strict de guide français. Réglages : temperature 0, reasoning effort désactivé, max_tokens 8192. Cinq jobs sur la même source et les mêmes faits. Une vérification automatique rejette les sorties hors format (au moins 6 sections, au moins 2 puces dans « L'essentiel », liens à côté des affirmations, aucune URL inventée, 400 à 600 mots visibles). Le seul job réussi a été recompté avec la vérification actuelle : 329 mots visibles.",
+      "limitations": "Un modèle, une source, une consigne, cinq jobs : « 1 sur 5 » décrit ce test, pas les modèles locaux en général. Le seul succès est limite (329 mots visibles, sous le minimum de 400). Seul le job 01 a une durée enregistrée ; les jobs échoués ne gardent ni durée ni modèle. Aucune évaluation humaine du français ni de la fidélité au README n'est rapportée. La vérification est stricte et propre au format testé. Hypothèse, non testée : la fiche du modèle recommande temperature 1.0, le test utilise 0. Le matériel n'est pas connu. La date du test n'est pas indiquée dans la source.",
       "review_due": "2027-02-28"
     },
     {
@@ -748,11 +747,10 @@
           "note": "Première rédaction."
         }
       ],
-      "tested": "2026-11-30",
-      "tested_note": "Le test est décrit comme valable « ce jour » ; le 2026-11-30 est la date de mise à disposition des résultats.",
-      "versions": "Colibri v2.2.0 (build Metal) ; modèle GLM-5.3-Flash, conteneur int4 de 62 shards, 194,73 Go, vérification SHA-256 réussie ; Mac M5 Pro, 48 Gio de mémoire unifiée ; explication de fond testée sur Colibri v2.1.0",
-      "method": "Service `coli serve`. Un test direct court de 48 tokens, puis une requête en streaming demandant un article en français et une figure SVG. Contrôle du brouillon : sections, liens, faits imposés, nombre de mots visibles, validité XML du SVG.",
-      "limitations": "Un seul test, une seule machine, un seul run direct de 48 tokens, sans répétition ni variance. Le débit de 1,189 tok/s vient d'un run court ; le débit de l'article complet n'est pas mesuré. Le brouillon était sous la longueur demandée (environ 276 mots). Qualité du modèle en int4 non mesurée. Colibri évolue chaque semaine : chiffres valables pour v2.2.0, ce Mac, ce modèle. « Pas pratique » vaut pour ce Mac et cet usage, pas pour Colibri en général.",
+      "tested_note": "La date du test n'est pas indiquée dans la source ; le test a tourné sur Colibri v2.2.0.",
+      "versions": "Colibri v2.2.0 (build Metal) ; GLM-5.3-Flash, MoE de classe 321B, 194,73 Go sur disque ; Mac de 48 Gio de mémoire unifiée ; l'explication de fond a été testée sur Colibri v2.1.0",
+      "method": "Un run direct court de 48 tokens (40,4 s), puis une requête en streaming demandant un article en français et une figure SVG (4 292,4 s). Le brouillon est contrôlé : validité du SVG et longueur du texte. Les chiffres du moteur (octets d'experts lus, durées de chargement et de prefill) sont ceux de son propre compteur.",
+      "limitations": "Un seul test, une machine, un run direct court de 48 tokens, sans variance. Le decoding de 1,189 tok/s vient de ce run court ; le débit de l'article complet n'est pas mesuré. Le texte est sous la longueur demandée (environ 276 mots visibles) : le test montre que le modèle produit, pas que le résultat est bon. Aucune mesure de qualité en int4 streamé. Le compteur d'octets lus peut inclure des lectures servies par le cache de pages du système : non confirmé. Les 7 tok/s de Qwen3.6-35B-A3B et l'attente de 1 à 2 tok/s pour GLM-5.3 ne viennent pas d'une page publique. Colibri évolue vite : valable pour v2.2.0. « Pas pratique » vaut pour ce Mac et cet usage.",
       "review_due": "2027-02-28"
     },
     {
@@ -784,11 +782,11 @@
           "note": "Brouillon : test du 28 novembre 2026."
         }
       ],
-      "tested": "2026-11-28",
-      "versions": "OpenJarvis (dépôt public, version non notée) ; Qwen local sur Ollama ; modèles distants Luna et Sol ; tarifs Copilot publiés, état de novembre 2026",
-      "method": "20 questions variées, les mêmes réponses produites par Qwen, Luna et Sol. Trois runs comparés : route modèle d'abord révisée, route hybride initiale, Sol seul. Une heuristique lit la consigne, pas le texte joint, et choisit un seul modèle sans nouvel essai. Vérifications ciblées des réponses : 15 sur 15 réussies sur le jeu routé final. Crédits estimés à partir des tokens et des prix publiés (1 credit = 0,01 $).",
-      "limitations": "Petits échantillons synthétiques choisis à la main ; pas un taux de justesse général. Crédits estimés, pas facturés ; hors nouveaux essais, cache, électricité. L'écart 5,7884 contre 2,4347 n'est pas une économie contrôlée (longueurs de réponse différentes). Route ajustée sur les mêmes questions : risque de surajustement. Temps total légèrement pire (269,93 s contre 214,41 s). Pas encore un chemin produit.",
-      "review_due": "2027-02-28"
+      "versions": "OpenJarvis (dépôt public, état du 28 novembre 2026) ; modèle local Qwen sur Ollama ; modèles distants Luna et Sol ; tarifs publiés de GitHub Copilot (1 crédit = 0,01 $)",
+      "method": "Les mêmes 20 questions sont posées à Qwen, Luna et Sol ; Sol seul sert de référence. Trois runs sont comparés : route révisée de type model-first, route initiale, Sol seul. Une heuristic écrite à la main vise à lire la consigne ; le texte joint est ignoré seulement quand la consigne est courte et que la tâche est de type source. Un seul modèle répond, sans second essai. Vérifications ciblées des réponses : 15 sur 15 réussies pour la route révisée. Crédits estimés à partir des tokens comptés par le fournisseur et des tarifs publiés.",
+      "limitations": "Échantillons petits, synthétiques et choisis à la main ; pas de taux de réussite général. Crédits estimés, pas de la facturation : hors réessais, frais de cache et électricité du modèle local. L'écart 5,7884 contre 2,4347 n'est pas une économie contrôlée (réponses de longueurs différentes) ; seul 0,9886 crédit (18 %) est un calcul à tokens égaux, sur la route initiale. Règle ajustée sur les mêmes questions (question 19) : risque de surajustement. Route révisée plus lente : 269,93 s contre 214,41 s. Avant la révision, 0 sur 3 tâches longues routées vers le modèle acceptable le moins cher ; la règle révisée n'a pas été remesurée sur ces trois tâches. Aucune mesure d'énergie ni de temps par question. OpenJarvis ne fournit pas cette route telle quelle (non confirmé dans le dépôt public).",
+      "review_due": "2027-02-28",
+      "tested_note": "La date des runs n'est pas indiquée dans la source ; le dépôt OpenJarvis a été récupéré en état du 28 novembre 2026."
     }
   ],
   "retired": [
