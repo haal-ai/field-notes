@@ -662,6 +662,33 @@
           "note": "Première publication."
         }
       ]
+    },
+    {
+      "slug": "model-benchmark",
+      "title": "Lire un classement de modèles avec prudence",
+      "lang": "fr",
+      "section": "Évaluation",
+      "type": "guide",
+      "summary": "Un petit benchmark aide à faire une shortlist de LLM pour une tâche. Voici comment le classement est construit, ce qu'il dit et pourquoi il faut le vérifier.",
+      "published": "2026-11-30",
+      "edited": "2026-11-30",
+      "reviewed": "2026-11-30",
+      "review_months": 6,
+      "approval": "approved-publication",
+      "formats": [
+        "Article",
+        "Explication visuelle"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "note": "Première rédaction."
+        },
+        {
+          "date": "2026-11-30",
+          "note": "Version longue avec matrices."
+        }
+      ]
     }
   ],
   "retired": [

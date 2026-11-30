@@ -1,0 +1,2 @@
+Figure 4. Dans la zone Top quality en Coding, il y a deux runs : gpt-6.2-sol (qualité 97.75, index 72.36) et gpt-6.1-sol (97.62 ; 64.47). deepseek-v4.1-flash-1017 a l'index le plus haut, 83.82, mais une qualité de 93.25 : il est dans Good enough (> 92.8625), pas dans Top quality (> 95.795). Il a échoué au vérification de calibration non-défaut. Seuils : 98 %, 95 % et 90 % du meilleur score 97.75 ; index au moins égal aux percentiles les 75e, 50e et 30e percentiles : 64.475, 56.283 et 54.149. 
+

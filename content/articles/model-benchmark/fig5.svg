@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" role="img" aria-labelledby="fig5-t fig5-d">
+<title id="fig5-t">Boucle de validation d&#x27;un petit benchmark</title>
+<desc id="fig5-d">Un petit benchmark donne une shortlist. Une vérification indépendante et statistiquement valide doit la vérifier avant la décision d&#x27;usage. Fiabilité et steerability ne sont pas mesurées. En Coding, 13 modifications de code sur 17 passent tous les tests.</desc>
+<style>
+.fig5{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig5{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig5 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig5 .h{fill:var(--text,var(--f-text));font-size:16px;font-weight:700}
+.fig5 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig5 .t{fill:var(--text,var(--f-text))}
+.fig5 .m{fill:var(--muted,var(--f-muted))}
+.fig5 .sm{font-size:13.6px}
+.fig5 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig5 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig5 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig5 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig5 .dif{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2}
+.fig5 .sh{fill:var(--accent,var(--f-accent));stroke:var(--accent,var(--f-accent));stroke-width:1}
+.fig5 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig5 .gr{stroke:var(--line,var(--f-line));stroke-width:1}
+.fig5 .bq{fill:var(--accent,var(--f-accent))}
+.fig5 .bi{fill:var(--news,var(--f-news))}
+.fig5 .k.sm{paint-order:stroke;stroke:var(--f-surface);stroke-width:4px;stroke-linejoin:round}
+.fig5 .c{text-anchor:middle}.fig5 .e{text-anchor:end}
+</style>
+<g class="fig5">
+<text class="h" x="10" y="18">Le classement est un point de départ</text>
+<rect class="box" x="6" y="30" width="388" height="32" rx="5"/><text class="s" x="18" y="52">Petit benchmark</text>
+<path class="ln" d="M200 62 V76 M195 70 L200 76 L205 70"/>
+<rect class="box" x="6" y="78" width="388" height="32" rx="5"/><text class="s" x="18" y="100">Shortlist pour une tâche</text>
+<path class="ln" d="M200 110 V124 M195 118 L200 124 L205 118"/>
+<rect class="dif" x="6" y="126" width="388" height="132" rx="5"/><text class="s" x="18" y="148">Vérification indépendante</text><text class="m" x="18" y="168">même méthode et même index</text><text class="m" x="18" y="186">tâches représentatives</text><text class="m" x="18" y="204">runs répétés, conditions comparables</text><text class="m" x="18" y="222">incertitude des écarts de score</text><text class="m" x="18" y="240">non-livraisons et reprises comptées</text>
+<path class="ln" d="M200 258 V272 M195 266 L200 272 L205 266"/>
+<rect class="box" x="6" y="274" width="388" height="32" rx="5"/><text class="s" x="18" y="296">Décision d&#x27;usage</text>
+<rect class="box" x="6" y="322" width="388" height="76" rx="5"/><text class="k" x="18" y="344">Non mesuré dans ce rapport</text><text class="t" x="18" y="364">fiabilité : fréquence d'une livraison acceptable</text><text class="t" x="18" y="382">steerability : réaction aux retours</text>
+<text class="m sm" x="10" y="414">Coding : 13 modifications de code sur 17</text><text class="m sm" x="10" y="431">passent tous les tests. Passer un seuil ne</text><text class="m sm" x="10" y="448">veut pas dire prêt à fusionner.</text>
+</g>
+</svg>
