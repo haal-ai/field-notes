@@ -682,11 +682,7 @@
       "history": [
         {
           "date": "2026-11-30",
-          "note": "Première rédaction."
-        },
-        {
-          "date": "2026-11-30",
-          "note": "Version longue avec matrices."
+          "note": "Première publication."
         }
       ]
     },
@@ -716,7 +712,7 @@
       "history": [
         {
           "date": "2026-11-30",
-          "note": "Rédaction initiale (brouillon)."
+          "note": "Première publication."
         }
       ],
       "tested_note": "La date du test n'est pas indiquée dans la source.",
@@ -759,7 +755,7 @@
       "title": "OpenJarvis : choisir le modèle avant l'engine",
       "section": "Évaluation",
       "type": "experiment",
-      "summary": "Test du 28 novembre 2026 : une route expérimentale choisit le modèle avant l'engine. 2,4347 Copilot credits estimés contre 5,7884 avec Sol seul, mais l'écart n'est pas contrôlé et la route échoue sur les tâches longues.",
+      "summary": "Test d'une route expérimentale qui choisit le modèle avant l'engine (date des runs non indiquée dans la source ; dépôt récupéré en état du 28 novembre 2026). Une route expérimentale choisit le modèle avant l'engine. 2,4347 Copilot credits estimés contre 5,7884 avec Sol seul, mais l'écart n'est pas contrôlé et la route échoue sur les tâches longues.",
       "published": "2026-11-30",
       "edited": "2026-11-30",
       "reviewed": "2026-11-30",
@@ -779,7 +775,7 @@
       "history": [
         {
           "date": "2026-11-30",
-          "note": "Brouillon : test du 28 novembre 2026."
+          "note": "Première publication."
         }
       ],
       "versions": "OpenJarvis (dépôt public, état du 28 novembre 2026) ; modèle local Qwen sur Ollama ; modèles distants Luna et Sol ; tarifs publiés de GitHub Copilot (1 crédit = 0,01 $)",
