@@ -1,5 +1,49 @@
 [
   {
+    "id": "e81c430c70781b0f",
+    "date": "2026-11-29",
+    "vendor": "AWS / Amazon WorkSpaces",
+    "theme": "Outils et agents",
+    "title_fr": "Amazon WorkSpaces : capacités agentiques (preview)",
+    "text_fr": "AWS - WorkSpaces : chaque utilisateur obtient un agent IA gouverné dans son WorkSpace (preview) : modèles Bedrock choisis par l'administrateur, outils approuvés, exécution en sandbox.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/"
+    ]
+  },
+  {
+    "id": "7c24e9744956eee5",
+    "date": "2026-11-29",
+    "vendor": "AWS / CloudWatch",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Amazon CloudWatch observations (preview)",
+    "text_fr": "AWS - CloudWatch observations : apprend le comportement normal des services et des agents, classe les anomalies pour les ingénieurs et les agents de code (preview).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/"
+    ]
+  },
+  {
+    "id": "3059e965899a6adb",
+    "date": "2026-11-29",
+    "vendor": "AWS / Transform for mainframe",
+    "theme": "Outils et agents",
+    "title_fr": "AWS Transform for mainframe : agent de build de modernisation (preview)",
+    "text_fr": "AWS - Transform for mainframe : agent de build (preview) que Kiro, Claude Code, Codex, Cursor, Devin ou tout agent MCP peut démarrer.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/"
+    ]
+  },
+  {
+    "id": "05d543ee133d31cc",
+    "date": "2026-11-29",
+    "vendor": "AWS / IAM",
+    "theme": "Sécurité",
+    "title_fr": "AWS IAM Credential Broker (preview publique)",
+    "text_fr": "AWS - IAM Credential Broker : les agents obtiennent des tokens OAuth de courte durée pour Snowflake, Databricks, Salesforce, Azure ou GCP, avec l'identité propre de l'utilisateur (preview).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/"
+    ]
+  },
+  {
     "id": "84e59d605841a5ca",
     "date": "2026-11-27",
     "vendor": "Stanford / OpenJarvis",
