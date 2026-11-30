@@ -740,7 +740,7 @@
       "history": [
         {
           "date": "2026-11-30",
-          "note": "Première rédaction."
+          "note": "Première publication."
         }
       ],
       "tested_note": "La date du test n'est pas indiquée dans la source ; le test a tourné sur Colibri v2.2.0.",
@@ -755,7 +755,7 @@
       "title": "OpenJarvis : choisir le modèle avant l'engine",
       "section": "Évaluation",
       "type": "experiment",
-      "summary": "Test d'une route expérimentale qui choisit le modèle avant l'engine (date des runs non indiquée dans la source ; dépôt récupéré en état du 28 novembre 2026). Une route expérimentale choisit le modèle avant l'engine. 2,4347 Copilot credits estimés contre 5,7884 avec Sol seul, mais l'écart n'est pas contrôlé et la route échoue sur les tâches longues.",
+      "summary": "Une route expérimentale choisit le modèle avant l'engine (date des runs non indiquée dans la source ; dépôt récupéré en état du 28 novembre 2026). 2,4347 Copilot credits estimés contre 5,7884 avec Sol seul, mais l'écart n'est pas contrôlé et la route échoue sur les tâches longues.",
       "published": "2026-11-30",
       "edited": "2026-11-30",
       "reviewed": "2026-11-30",
