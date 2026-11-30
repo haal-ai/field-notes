@@ -21,6 +21,10 @@ jobs:
         run: python3 build.py
       - name: Check dates, visuals, links, and approval gates
         run: python3 -m unittest discover -s tests -v
+      # The tests call build.build() with fixed dates and overwrite _site.
+      # Rebuild with the real date so the published site shows current news.
+      - name: Rebuild static pages for publication
+        run: python3 build.py
       - uses: actions/configure-pages@v6
         if: github.event_name != 'pull_request'
       - uses: actions/upload-pages-artifact@v5
