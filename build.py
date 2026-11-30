@@ -218,10 +218,14 @@ def validate(catalogue, preview=False):
             if reviewed < pub or reviewed > edited:
                 raise ValueError('Invalid guide review metadata')
         if article['type'] == 'experiment':
-            for key in ['tested', 'versions', 'method', 'limitations', 'review_due']:
+            # An experiment without a known test date must say so in tested_note.
+            for key in ['versions', 'method', 'limitations', 'review_due']:
                 if not article.get(key):
                     raise ValueError(f'Experiment requires {key}')
-            date.fromisoformat(article['tested'])
+            if article.get('tested'):
+                date.fromisoformat(article['tested'])
+            elif not article.get('tested_note'):
+                raise ValueError('Experiment requires tested or tested_note')
             date.fromisoformat(article['review_due'])
     for gone in catalogue.get('retired', []):
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', gone.get('slug', '')) or gone['slug'] in slugs or not gone.get('note'):
