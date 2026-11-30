@@ -1,5 +1,16 @@
 [
   {
+    "id": "9f9bc7cba8543f1a",
+    "date": "2026-11-30",
+    "vendor": "Finance-agent vendor",
+    "theme": "Business",
+    "title_fr": "Un éditeur d'agents financiers déplace son travail vers ses propres modèles open source ajustés",
+    "text_fr": "Un éditeur d'agents financiers déplace son travail vers ses propres modèles open source ajustés",
+    "urls": [
+      "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4/"
+    ]
+  },
+  {
     "id": "e81c430c70781b0f",
     "date": "2026-11-29",
     "vendor": "AWS / Amazon WorkSpaces",
@@ -44,6 +55,17 @@
     ]
   },
   {
+    "id": "df1c71a31d3f85a3",
+    "date": "2026-11-27",
+    "vendor": "Intel / Gaudi",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "Des kernels optimisés permettent à un Gaudi2 de 2022 de battre un H100 sur le decoding à long préfixe partagé",
+    "text_fr": "Des kernels optimisés permettent à un Gaudi2 de 2022 de battre un H100 sur le decoding à long préfixe partagé",
+    "urls": [
+      "https://dataconomy.com/2026/11/27/intel-gaudi2-tops-nvidia-h100-in-optimized-ai-inference/"
+    ]
+  },
+  {
     "id": "84e59d605841a5ca",
     "date": "2026-11-27",
     "vendor": "Stanford / OpenJarvis",
@@ -69,6 +91,17 @@
     ]
   },
   {
+    "id": "29a0d54ff3042536",
+    "date": "2026-11-27",
+    "vendor": "Entire",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Un exercice de panne d'hébergeur Git, avec la charge des agents citée comme nouveau risque",
+    "text_fr": "Un exercice de panne d'hébergeur Git, avec la charge des agents citée comme nouveau risque",
+    "urls": [
+      "https://entire.com/blog/black-friday-practice-your-git-host-going-down"
+    ]
+  },
+  {
     "id": "9aa506de3c95840a",
     "date": "2026-11-26",
     "vendor": "AAIF / OpenEnv",
@@ -80,6 +113,17 @@
     ]
   },
   {
+    "id": "538d408fec12fecd",
+    "date": "2026-11-26",
+    "vendor": "Google / Antigravity",
+    "theme": "Outils et agents",
+    "title_fr": "Antigravity a facturé les agents personnalisés 4x le quota, puis a fait marche arrière après les retours des utilisateurs",
+    "text_fr": "Antigravity a facturé les agents personnalisés 4x le quota, puis a fait marche arrière après les retours des utilisateurs",
+    "urls": [
+      "https://mer.vin/news/antigravity-notebook-mcp-cryptographers-30-november-2026/"
+    ]
+  },
+  {
     "id": "414d150a897874b6",
     "date": "2026-11-26",
     "vendor": "goose (AAIF)",
@@ -88,6 +132,17 @@
     "text_fr": "goose 1.61.1 - correctif de sécurité : les sessions importées ne transportent plus d'état d'approbation des outils qui pourrait lancer des outils automatiquement.",
     "urls": [
       "https://github.com/aaif-goose/goose/releases/tag/v1.61.1"
+    ]
+  },
+  {
+    "id": "ec05152f8ed992fe",
+    "date": "2026-11-25",
+    "vendor": "JetBrains",
+    "theme": "Modèles",
+    "title_fr": "Mellum2.1 Instruct est un petit modèle open source pour des sous-agents de code rapides",
+    "text_fr": "Mellum2.1 Instruct est un petit modèle open source pour des sous-agents de code rapides",
+    "urls": [
+      "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/"
     ]
   },
   {
@@ -161,6 +216,39 @@
     ]
   },
   {
+    "id": "979331fc16cb8721",
+    "date": "2026-11-25",
+    "vendor": "Anthropic",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Deux brefs pics d'erreurs Claude et un add-in Office absent sur Mac",
+    "text_fr": "Deux brefs pics d'erreurs Claude et un add-in Office absent sur Mac",
+    "urls": [
+      "https://anthropic.statuspage.io/"
+    ]
+  },
+  {
+    "id": "7284edceeb281645",
+    "date": "2026-11-25",
+    "vendor": "Entire",
+    "theme": "Outils et agents",
+    "title_fr": "Entire garde le code, les sessions d'agents et l'inférence en Inde avec les modèles Sarvam",
+    "text_fr": "Entire garde le code, les sessions d'agents et l'inférence en Inde avec les modèles Sarvam",
+    "urls": [
+      "https://entire.com/blog/introducing-sarvam-ai-for-a-sovereign-software-loop-in-india"
+    ]
+  },
+  {
+    "id": "69df370121670914",
+    "date": "2026-11-25",
+    "vendor": "OpenAI",
+    "theme": "Cloud et plateformes",
+    "title_fr": "ChatGPT, ChatGPT Work et les threads cloud de Codex en panne pendant plus de quatre heures",
+    "text_fr": "ChatGPT, ChatGPT Work et les threads cloud de Codex en panne pendant plus de quatre heures",
+    "urls": [
+      "https://www.host-tracker.com/en/is-chatgpt-down/incidents/2026-11-25-1148"
+    ]
+  },
+  {
     "id": "4e24509cab2e851d",
     "date": "2026-11-25",
     "vendor": "Google",
@@ -170,6 +258,17 @@
     "urls": [
       "https://antigravity.google/docs/changelog",
       "https://jules.google/docs/changelog/"
+    ]
+  },
+  {
+    "id": "35052f491e5fa5ff",
+    "date": "2026-11-25",
+    "vendor": "GitHub",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Une forte charge de la base de données dégrade Actions, les pull requests et les opérations Git",
+    "text_fr": "Une forte charge de la base de données dégrade Actions, les pull requests et les opérations Git",
+    "urls": [
+      "https://uptimerobot.com/is-it-down/github/2026-11-25/"
     ]
   },
   {
@@ -193,6 +292,17 @@
     "urls": [
       "https://kiro.dev/changelog/",
       "https://kiro.dev/changelog/general/enterprise-management-europe-frankfurt/"
+    ]
+  },
+  {
+    "id": "0ce5fa1aba276e02",
+    "date": "2026-11-25",
+    "vendor": "AWS / Transcribe",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Transcribe Turbo ajoute une prise de parole sémantique pour les agents vocaux",
+    "text_fr": "Transcribe Turbo ajoute une prise de parole sémantique pour les agents vocaux",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
     ]
   },
   {
@@ -230,6 +340,17 @@
     ]
   },
   {
+    "id": "df973bdc77ff173c",
+    "date": "2026-11-24",
+    "vendor": "OpenAI",
+    "theme": "Modèles",
+    "title_fr": "Des configurations de modèles pour la santé arrivent dans l'API OpenAI",
+    "text_fr": "Des configurations de modèles pour la santé arrivent dans l'API OpenAI",
+    "urls": [
+      "https://help.openai.com/en/articles/9624314-model-release-notes"
+    ]
+  },
+  {
     "id": "bffdd315b9d5c37b",
     "date": "2026-11-24",
     "vendor": "OpenAI",
@@ -264,6 +385,39 @@
     ]
   },
   {
+    "id": "28ff482512298b35",
+    "date": "2026-11-24",
+    "vendor": "Anthropic",
+    "theme": "Outils et agents",
+    "title_fr": "Les artifacts Claude s'installent comme applications Mac et Windows",
+    "text_fr": "Les artifacts Claude s'installent comme applications Mac et Windows",
+    "urls": [
+      "https://claude.com/resources/articles/install-as-app"
+    ]
+  },
+  {
+    "id": "23aebde81756001a",
+    "date": "2026-11-24",
+    "vendor": "DeepSeek",
+    "theme": "Business",
+    "title_fr": "DeepSeek lève environ 15 milliards de dollars, pour une valorisation implicite de 86 milliards",
+    "text_fr": "DeepSeek lève environ 15 milliards de dollars, pour une valorisation implicite de 86 milliards",
+    "urls": [
+      "https://www.straitstimes.com/business/deepseek-founder-worth-us55-billion-after-latest-fundraising"
+    ]
+  },
+  {
+    "id": "1a6b943c0c011f80",
+    "date": "2026-11-24",
+    "vendor": "Dell",
+    "theme": "Business",
+    "title_fr": "Le chiffre d'affaires de Dell double à 54,9 milliards de dollars, avec un carnet de commandes IA de 132,3 milliards",
+    "text_fr": "Le chiffre d'affaires de Dell double à 54,9 milliards de dollars, avec un carnet de commandes IA de 132,3 milliards",
+    "urls": [
+      "https://mlq.ai/news/dells-revenue-doubles-to-549-billion-as-its-ai-backlog-hits-a-record-1323-billion-full-year-outlook-raised-to-202-billion/"
+    ]
+  },
+  {
     "id": "118161e035b29faf",
     "date": "2026-11-24",
     "vendor": "MCP (AAIF)",
@@ -286,6 +440,17 @@
     ]
   },
   {
+    "id": "ebd2adf3b6e4f5da",
+    "date": "2026-11-23",
+    "vendor": "Z.ai / GLM",
+    "theme": "Modèles",
+    "title_fr": "GLM-5.4 exécute deux fois 28 couches partagées",
+    "text_fr": "GLM-5.4 exécute deux fois 28 couches partagées",
+    "urls": [
+      "https://docs.z.ai/guides/llm/glm-5.4"
+    ]
+  },
+  {
     "id": "eb3f960d88c7e22a",
     "date": "2026-11-23",
     "vendor": "Alibaba",
@@ -295,6 +460,17 @@
     "urls": [
       "https://docs.qwencloud.com/changelog/models",
       "https://docs.qwencloud.com/developer-guides/speech/qwen-audio-live"
+    ]
+  },
+  {
+    "id": "beca3cd4d9ee1d15",
+    "date": "2026-11-23",
+    "vendor": "Workday",
+    "theme": "Business",
+    "title_fr": "Workday finalise le rachat de C1.ai pour gouverner les personnes et les agents",
+    "text_fr": "Workday finalise le rachat de C1.ai pour gouverner les personnes et les agents",
+    "urls": [
+      "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Completes-Acquisition-of-C1-ai/default.aspx"
     ]
   },
   {
@@ -320,6 +496,41 @@
     ]
   },
   {
+    "id": "9dcb72907f02adcc",
+    "date": "2026-11-23",
+    "vendor": "Sierra",
+    "theme": "Business",
+    "title_fr": "Sierra lève 1,75 milliard de dollars à 30 milliards, le double de son prix de mai",
+    "text_fr": "Sierra lève 1,75 milliard de dollars à 30 milliards, le double de son prix de mai",
+    "urls": [
+      "https://sierra.ai/blog/series-f-30b"
+    ]
+  },
+  {
+    "id": "77edef0e80b0786a",
+    "date": "2026-11-23",
+    "vendor": "OpenAI",
+    "theme": "Modèles",
+    "title_fr": "Mise à jour : GPT-6.2 Sol arrive dans l'onglet Chat de ChatGPT ; GPT-5.6 Sol sera retiré le 23 décembre",
+    "text_fr": "Mise à jour : GPT-6.2 Sol arrive dans l'onglet Chat de ChatGPT ; GPT-5.6 Sol sera retiré le 23 décembre",
+    "urls": [
+      "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/"
+    ]
+  },
+  {
+    "id": "1af498021fd352fb",
+    "date": "2026-11-23",
+    "vendor": "NVIDIA",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "Dynamo v1.7.0 et TensorRT-LLM v1.3.0",
+    "text_fr": "Dynamo 1.7 répartit le trafic entre des pools de GPU et déplace les requêtes en cours en cas de défaillance",
+    "urls": [
+      "https://github.com/ai-dynamo/dynamo/releases/tag/v1.7.0",
+      "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0",
+      "https://docs.nvidia.com/dynamo/v1.6.2/reference/releases/v1-7-0"
+    ]
+  },
+  {
     "id": "1959193c8e642359",
     "date": "2026-11-23",
     "vendor": "NVIDIA",
@@ -328,6 +539,17 @@
     "text_fr": "NVIDIA - le conseil d'administration a réintégré Jensen Huang comme CEO ; l'enquête se poursuit, nouveau comité National Security and Export Control.",
     "urls": [
       "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    ]
+  },
+  {
+    "id": "172e32af7ca8b886",
+    "date": "2026-11-23",
+    "vendor": "GitHub",
+    "theme": "Outils et agents",
+    "title_fr": "Les rapports d'usage GitHub ajoutent une colonne d'identifiant d'utilisateur le 1er décembre",
+    "text_fr": "Les rapports d'usage GitHub ajoutent une colonne d'identifiant d'utilisateur le 1er décembre",
+    "urls": [
+      "https://github.blog/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1/"
     ]
   },
   {
