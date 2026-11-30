@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 378" role="img" aria-labelledby="fig4-t fig4-d">
+<title id="fig4-t">Crédits estimés sur 20 questions, et effet du routing à tokens égaux</title>
+<desc id="fig4-d">Trois barres de crédits estimés, pas de facturation : Sol seul 5,7884, route initiale 4,4956, route révisée 2,4347. Écart non contrôlé. Pour la route initiale, à tokens égaux, le routing pèse environ 0,9886 crédit, soit 18 %.</desc>
+<style>
+.fig4{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig4{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig4 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig4 .h{fill:var(--text,var(--f-text));font-size:15px;font-weight:700}
+.fig4 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig4 .t{fill:var(--text,var(--f-text))}
+.fig4 .m{fill:var(--muted,var(--f-muted))}
+.fig4 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig4 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig4 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig4 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig4 .hi{fill:var(--raised,var(--f-raised));stroke:var(--accent,var(--f-accent));stroke-width:2}
+.fig4 .est{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2}
+.fig4 .sh{fill:var(--accent,var(--f-accent))}
+.fig4 .bar{fill:var(--accent,var(--f-accent))}
+.fig4 .barg{fill:var(--muted,var(--f-muted))}
+.fig4 .sq1{fill:var(--raised,var(--f-raised));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig4 .sq2{fill:var(--accent,var(--f-accent));stroke:var(--accent,var(--f-accent))}
+.fig4 .sq3{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:3}
+.fig4 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig4 .c{text-anchor:middle}.fig4 .e{text-anchor:end}
+</style>
+<g class="fig4">
+<text class="h" x="10" y="20">Crédits estimés (pas de la facturation)</text>
+<text class="s" x="10" y="54">Sol seul</text>
+<text class="s e" x="390" y="54">5,7884</text>
+<rect class="barg" x="10" y="62" width="372.0" height="16" rx="3"/>
+<text class="s" x="10" y="108">Route initiale</text>
+<text class="s e" x="390" y="108">4,4956</text>
+<rect class="barg" x="10" y="116" width="288.9" height="16" rx="3"/>
+<text class="s" x="10" y="162">Route révisée</text>
+<text class="s e" x="390" y="162">2,4347</text>
+<rect class="bar" x="10" y="170" width="156.5" height="16" rx="3"/>
+<rect class="est" x="6" y="206" width="388" height="52" rx="5"/>
+<text class="k" x="16" y="228">Longueurs de réponses différentes :</text>
+<text class="k" x="16" y="248">écart non contrôlé</text>
+<rect class="hi" x="6" y="270" width="388" height="96" rx="5"/>
+<text class="a" x="16" y="292">Route initiale, à tokens égaux</text>
+<text class="s" x="16" y="318">≈ 0,9886 crédit · 18 %</text>
+<text class="t" x="16" y="340">Même nombre de tokens, seuls les prix changent.</text>
+<text class="m" x="16" y="358">Estimation de prix, pas une mesure de qualité.</text>
+</g>
+</svg>

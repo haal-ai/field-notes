@@ -754,6 +754,41 @@
       "method": "Service `coli serve`. Un test direct court de 48 tokens, puis une requête en streaming demandant un article en français et une figure SVG. Contrôle du brouillon : sections, liens, faits imposés, nombre de mots visibles, validité XML du SVG.",
       "limitations": "Un seul test, une seule machine, un seul run direct de 48 tokens, sans répétition ni variance. Le débit de 1,189 tok/s vient d'un run court ; le débit de l'article complet n'est pas mesuré. Le brouillon était sous la longueur demandée (environ 276 mots). Qualité du modèle en int4 non mesurée. Colibri évolue chaque semaine : chiffres valables pour v2.2.0, ce Mac, ce modèle. « Pas pratique » vaut pour ce Mac et cet usage, pas pour Colibri en général.",
       "review_due": "2027-02-28"
+    },
+    {
+      "slug": "openjarvis-model-first-routing",
+      "lang": "fr",
+      "title": "OpenJarvis : choisir le modèle avant l'engine",
+      "section": "Évaluation",
+      "type": "experiment",
+      "summary": "Test du 28 novembre 2026 : une route expérimentale choisit le modèle avant l'engine. 2,4347 Copilot credits estimés contre 5,7884 avec Sol seul, mais l'écart n'est pas contrôlé et la route échoue sur les tâches longues.",
+      "published": "2026-11-30",
+      "edited": "2026-11-30",
+      "reviewed": "2026-11-30",
+      "review_months": 3,
+      "approval": "approved-publication",
+      "formats": [
+        "Article",
+        "Explication visuelle"
+      ],
+      "visual": {
+        "kind": "svg",
+        "title": "Modèle d'abord, engine ensuite",
+        "svg": "fig1.svg",
+        "alt": "fig1.alt.md",
+        "caption": "Deux ordres possibles : choisir l'engine puis le modèle, ou choisir le modèle puis son engine (local ou distant)."
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "note": "Brouillon : test du 28 novembre 2026."
+        }
+      ],
+      "tested": "2026-11-28",
+      "versions": "OpenJarvis (dépôt public, version non notée) ; Qwen local sur Ollama ; modèles distants Luna et Sol ; tarifs Copilot publiés, état de novembre 2026",
+      "method": "20 questions variées, les mêmes réponses produites par Qwen, Luna et Sol. Trois runs comparés : route modèle d'abord révisée, route hybride initiale, Sol seul. Une heuristique lit la consigne, pas le texte joint, et choisit un seul modèle sans nouvel essai. Vérifications ciblées des réponses : 15 sur 15 réussies sur le jeu routé final. Crédits estimés à partir des tokens et des prix publiés (1 credit = 0,01 $).",
+      "limitations": "Petits échantillons synthétiques choisis à la main ; pas un taux de justesse général. Crédits estimés, pas facturés ; hors nouveaux essais, cache, électricité. L'écart 5,7884 contre 2,4347 n'est pas une économie contrôlée (longueurs de réponse différentes). Route ajustée sur les mêmes questions : risque de surajustement. Temps total légèrement pire (269,93 s contre 214,41 s). Pas encore un chemin produit.",
+      "review_due": "2027-02-28"
     }
   ],
   "retired": [
