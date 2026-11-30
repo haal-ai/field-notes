@@ -295,6 +295,17 @@ class NewsPageBuild(unittest.TestCase):
         self.assertIn('Vieille nouvelle', archive)
         self.assertIn('data-learning-visual', archive)
 
+    def test_month_archive_asset_and_nav_links_resolve(self):
+        import re
+        self.write_news([rec(id_='a1b2c3d4e5f6a1b2', date_='2026-10-01', title='Vieille nouvelle')])
+        self.build(date(2026, 11, 26))
+        page = self.tmp_out / 'nouvelles/archives/2026-10/index.html'
+        refs = re.findall(r'(?:href|src)="([^"#:]+)"', page.read_text())
+        self.assertIn('../../../assets/styles.css', refs)
+        for ref in refs:
+            self.assertTrue((page.parent / ref).resolve().is_relative_to(self.tmp_out.resolve()), ref)
+            self.assertTrue((page.parent / ref).exists(), ref)
+
     def test_home_page_shows_five_newest_with_a_link_to_the_full_page(self):
         self.write_news([rec(id_=f'{i:016x}', date_='2026-11-20', title=f'Nouvelle {i}') for i in range(8)])
         self.build(date(2026, 11, 26))
