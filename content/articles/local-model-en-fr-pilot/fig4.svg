@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 304" role="img" aria-labelledby="fig4-t fig4-d">
+<title id="fig4-t">Les mots visibles face à la zone acceptée</title>
+<desc id="fig4-d">Sur un axe de 0 à 600 mots, la zone acceptée va de 400 à 600. Le job 01 (329) et le job 05 (382) sont en dessous. Le job 04 (440) est dans la zone mais échoue sur les citations. Les jobs 02 et 03 n'ont pas de compte.</desc>
+<style>
+.fig4{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig4{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig4 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig4 .h{fill:var(--text,var(--f-text));font-size:15px;font-weight:700}
+.fig4 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig4 .t{fill:var(--text,var(--f-text))}
+.fig4 .m{fill:var(--muted,var(--f-muted))}
+.fig4 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig4 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig4 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig4 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig4 .dif{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2;stroke-dasharray:6 3}
+.fig4 .ok{fill:var(--accent,var(--f-accent))}
+.fig4 .ko{fill:var(--news,var(--f-news))}
+.fig4 .zone{fill:var(--accent,var(--f-accent));fill-opacity:.18;stroke:var(--accent,var(--f-accent));stroke-width:1}
+.fig4 .ax{stroke:var(--text,var(--f-text));stroke-width:1.5}
+.fig4 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig4 .no{stroke:var(--muted,var(--f-muted));stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+.fig4 .c{text-anchor:middle}
+</style>
+<g class="fig4">
+<text class="h" x="10" y="20">Mots visibles et zone acceptée</text>
+<rect class="zone" x="260.0" y="40" width="120.0" height="70"/>
+<text class="a c" x="320.0" y="58">zone acceptée</text><text class="a c" x="320.0" y="76">400 à 600</text>
+<path class="ax" d="M20 110 H380"/>
+<path class="ax" d="M20.0 105 V115"/><text class="m c" x="20.0" y="134">0</text>
+<path class="ax" d="M260.0 105 V115"/><text class="m c" x="260.0" y="134">400</text>
+<path class="ax" d="M380.0 105 V115"/><text class="m c" x="380.0" y="134">600</text>
+<circle class="ko" cx="217.4" cy="92" r="12"/><text class="i c" x="217.4" y="97" style="fill:var(--news-bg,var(--f-newsbg))">01</text>
+<path class="ax" d="M217.4 104 V110"/>
+<circle class="ko" cx="249.2" cy="92" r="12"/><text class="i c" x="249.2" y="97" style="fill:var(--news-bg,var(--f-newsbg))">05</text>
+<path class="ax" d="M249.2 104 V110"/>
+<circle class="ok" cx="284.0" cy="92" r="12"/><text class="i c" x="284.0" y="97" style="">04</text>
+<path class="ax" d="M284.0 104 V110"/>
+<text class="m" x="10" y="158">mots visibles</text>
+<text class="s" x="10" y="188">Job 01</text><text class="t" x="70" y="188">329 mots : sous la zone</text>
+<text class="s" x="10" y="212">Job 05</text><text class="t" x="70" y="212">382 mots : sous la zone</text>
+<text class="s" x="10" y="236">Job 04</text><text class="t" x="70" y="236">440 mots : dans la zone,</text><text class="t" x="70" y="254">rejeté sur les citations</text>
+<text class="s" x="10" y="278">Job 02, 03</text><text class="t" x="96" y="278">non enregistré</text>
+
+</g>
+</svg>

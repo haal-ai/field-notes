@@ -689,6 +689,42 @@
           "note": "Version longue avec matrices."
         }
       ]
+    },
+    {
+      "slug": "local-model-en-fr-pilot",
+      "lang": "fr",
+      "title": "Un modèle local peut-il rédiger un guide français à partir d'un README anglais ?",
+      "section": "Évaluation",
+      "type": "experiment",
+      "summary": "Tâche courante, y compris pour les modèles habituels (non comparés ici). Un modèle local a produit un brouillon structuré en 57,943 s, mais 1 job sur 5 seulement a abouti, de justesse : obtenir un résultat cohérent demande d'insister. Un générateur de brouillon sous surveillance, pas un outil sans surveillance.",
+      "published": "2026-11-30",
+      "edited": "2026-11-30",
+      "reviewed": "2026-11-30",
+      "review_months": 3,
+      "approval": "approved-publication",
+      "formats": [
+        "Article",
+        "Explication visuelle"
+      ],
+      "visual": {
+        "kind": "svg",
+        "title": "Du README au brouillon : un appel unique, puis une vérification automatique",
+        "svg": "fig1.svg",
+        "alt": "fig1.alt.md",
+        "caption": "Un README anglais et une consigne à format strict entrent dans un appel unique au modèle local, sans outils. Une vérification automatique accepte ou rejette le brouillon. Le test ne porte pas sur OpenEnv, seulement sur le texte à traduire."
+      },
+      "history": [
+        {
+          "date": "2026-11-30",
+          "note": "Rédaction initiale (brouillon)."
+        }
+      ],
+      "tested": "2026-11-30",
+      "tested_note": "La date exacte du test n'est pas dans la source ; le 2026-11-30 est la date de mise à disposition des résultats.",
+      "versions": "gemma4:26b servi par Ollama (version d'Ollama non notée), via une API compatible OpenAI ; README d'OpenEnv figé à un commit précis ; OpenEnv v0.15.0 (état de novembre 2026)",
+      "method": "Un seul appel au modèle local, sans outils : README anglais, faits imposés, format strict de guide français. Réglages : temperature 0, reasoning effort none, max_tokens 8192. Cinq jobs sur la même source. Un contrôle automatique rejette les sorties hors format (au moins 6 sections, 2 puces, liens, aucune URL inventée, 400 à 600 mots visibles). Recompte des mots du seul job réussi avec le contrôle actuel.",
+      "limitations": "Un modèle, une source, une consigne, cinq jobs : pas de statistique, « 1 sur 5 » décrit ce test seulement. Le job réussi est limite (329 mots visibles contre un minimum de 400). Durées et modèles des jobs échoués non conservés. Aucune évaluation humaine de la qualité du français ni de la fidélité au README. Contrôle strict, propre au format testé. Matériel non noté. Un autre réglage de temperature pourrait changer les taux.",
+      "review_due": "2027-02-28"
     }
   ],
   "retired": [

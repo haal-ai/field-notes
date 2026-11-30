@@ -1,0 +1,1 @@
+Figure 1. Du README au brouillon, en cinq étapes. (1) Le README anglais, le texte à traduire. (2) La consigne et son format strict : un guide français, pas une traduction mot à mot. (3) Le modèle local, par un appel unique, sans outils, sur la machine. (4) Une vérification automatique du format et de la longueur. (5) Le brouillon, accepté ou rejeté.
