@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 424" role="img" aria-labelledby="fig5-t fig5-d">
+<title id="fig5-t">La tâche de 71,5 minutes : un article en français et un SVG</title>
+<desc id="fig5-d">Run court : chargement 14,5 s et prefill de 10 tokens 8,2 s. Article et SVG : 4 292,4 s, environ 71,5 minutes. Résultat : 6 680 caractères, dont environ 4 100 d'article et 2 500 de SVG, environ 276 mots visibles, XML valide. Réponse d'un mot via le harness : environ 406 s.</desc>
+<style>
+.fig5{--f-text:#152a34;--f-muted:#506571;--f-accent:#146b5c;--f-ink:#e6f7f2;--f-surface:#edf2f4;--f-raised:#e4ecef;--f-line:#b9cbd2;--f-news:#785413;--f-newsbg:#faf0db}
+@media (prefers-color-scheme:dark){.fig5{--f-text:#e5ecee;--f-muted:#a0b0ba;--f-accent:#79d8c4;--f-ink:#0e2421;--f-surface:#131d25;--f-raised:#192630;--f-line:#30404c;--f-news:#edc77c;--f-newsbg:#30291c}}
+.fig5 text{font-family:system-ui,sans-serif;font-size:14px}
+.fig5 .h{fill:var(--text,var(--f-text));font-size:15px;font-weight:700}
+.fig5 .s{fill:var(--text,var(--f-text));font-weight:600}
+.fig5 .t{fill:var(--text,var(--f-text))}
+.fig5 .m{fill:var(--muted,var(--f-muted))}
+.fig5 .a{fill:var(--accent,var(--f-accent));font-weight:700}
+.fig5 .i{fill:var(--accent-ink,var(--f-ink));font-weight:700}
+.fig5 .k{fill:var(--news,var(--f-news));font-weight:700}
+.fig5 .box{fill:var(--surface,var(--f-surface));stroke:var(--line,var(--f-line));stroke-width:1}
+.fig5 .bar{fill:var(--raised,var(--f-raised));stroke:var(--text,var(--f-text));stroke-width:1}
+.fig5 .acc{fill:var(--accent,var(--f-accent));stroke:var(--accent,var(--f-accent));stroke-width:1}
+.fig5 .dif{fill:var(--news-bg,var(--f-newsbg));stroke:var(--news,var(--f-news));stroke-width:2}
+.fig5 .dash{fill:none;stroke:var(--news,var(--f-news));stroke-width:2;stroke-dasharray:6 4}
+.fig5 .ln{stroke:var(--accent,var(--f-accent));stroke-width:1.5;fill:none}
+.fig5 .c{text-anchor:middle}
+</style>
+<g class="fig5">
+<text class="h" x="10" y="20">La tâche de 71,5 minutes</text>
+<text class="m" x="10" y="44">Run court (pas l'article)</text>
+<rect class="box" x="6" y="52" width="190" height="38" rx="4"/>
+<text class="s c" x="101" y="76">chargement 14,5 s</text>
+<rect class="box" x="204" y="52" width="190" height="38" rx="4"/>
+<text class="s c" x="299" y="69">prefill, 10 tokens</text><text class="s c" x="299" y="85">8,2 s</text>
+<text class="m" x="10" y="124">Article + SVG (streaming)</text>
+<rect class="acc" x="6" y="132" width="388" height="38" rx="4"/>
+<text class="i c" x="200" y="156">4 292,4 s ≈ 71,5 min</text>
+<text class="m" x="10" y="190">durées pas à l'échelle</text>
+<rect class="box" x="6" y="204" width="388" height="106" rx="5"/>
+<text class="s" x="16" y="228">6 680 caractères de contenu</text>
+<text class="t" x="16" y="248">≈ 4 100 d'article + ≈ 2 500 de SVG</text>
+<text class="t" x="16" y="268">≈ 276 mots visibles (estimation)</text>
+<text class="t" x="16" y="288">XML du SVG valide</text>
+<rect class="dif" x="6" y="326" width="388" height="86" rx="5"/>
+<text class="k" x="16" y="349">≈ 406 s pour répondre « ok »</text>
+<text class="t" x="16" y="369">via le harness d'agent, qui envoie</text>
+<text class="t" x="16" y="389">≈ 829 tokens de prompt d'abord</text>
+</g>
+</svg>

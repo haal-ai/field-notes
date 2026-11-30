@@ -725,6 +725,35 @@
       "method": "Un seul appel au modèle local, sans outils : README anglais, faits imposés, format strict de guide français. Réglages : temperature 0, reasoning effort none, max_tokens 8192. Cinq jobs sur la même source. Un contrôle automatique rejette les sorties hors format (au moins 6 sections, 2 puces, liens, aucune URL inventée, 400 à 600 mots visibles). Recompte des mots du seul job réussi avec le contrôle actuel.",
       "limitations": "Un modèle, une source, une consigne, cinq jobs : pas de statistique, « 1 sur 5 » décrit ce test seulement. Le job réussi est limite (329 mots visibles contre un minimum de 400). Durées et modèles des jobs échoués non conservés. Aucune évaluation humaine de la qualité du français ni de la fidélité au README. Contrôle strict, propre au format testé. Matériel non noté. Un autre réglage de temperature pourrait changer les taux.",
       "review_due": "2027-02-28"
+    },
+    {
+      "slug": "colibri-glm-on-a-mac",
+      "title": "Un gros modèle sur un Mac de 48 Gio : possible, pas encore pratique",
+      "lang": "fr",
+      "section": "Inférence",
+      "type": "experiment",
+      "summary": "Test d'un modèle GLM de 194,73 Go sur un Mac de 48 Gio avec Colibri v2.2.0 : 1,189 tok/s en decoding, environ 71,5 minutes pour un article. Possible, pas encore pratique.",
+      "published": "2026-11-30",
+      "edited": "2026-11-30",
+      "reviewed": "2026-11-30",
+      "review_months": 3,
+      "approval": "approved-publication",
+      "formats": [
+        "Article",
+        "Explication visuelle"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "note": "Première rédaction."
+        }
+      ],
+      "tested": "2026-11-30",
+      "tested_note": "Le test est décrit comme valable « ce jour » ; le 2026-11-30 est la date de mise à disposition des résultats.",
+      "versions": "Colibri v2.2.0 (build Metal) ; modèle GLM-5.3-Flash, conteneur int4 de 62 shards, 194,73 Go, vérification SHA-256 réussie ; Mac M5 Pro, 48 Gio de mémoire unifiée ; explication de fond testée sur Colibri v2.1.0",
+      "method": "Service `coli serve`. Un test direct court de 48 tokens, puis une requête en streaming demandant un article en français et une figure SVG. Contrôle du brouillon : sections, liens, faits imposés, nombre de mots visibles, validité XML du SVG.",
+      "limitations": "Un seul test, une seule machine, un seul run direct de 48 tokens, sans répétition ni variance. Le débit de 1,189 tok/s vient d'un run court ; le débit de l'article complet n'est pas mesuré. Le brouillon était sous la longueur demandée (environ 276 mots). Qualité du modèle en int4 non mesurée. Colibri évolue chaque semaine : chiffres valables pour v2.2.0, ce Mac, ce modèle. « Pas pratique » vaut pour ce Mac et cet usage, pas pour Colibri en général.",
+      "review_due": "2027-02-28"
     }
   ],
   "retired": [
