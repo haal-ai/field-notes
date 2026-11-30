@@ -2,7 +2,7 @@
 
 ## L'essentiel
 
-- Test du 28 novembre 2026 sur 20 questions : une route expérimentale testée, de type model-first, a coûté 2,4347 Copilot credits estimés, contre 5,7884 avec `Sol` seul.
+- Test sur 20 questions (date des runs non indiquée dans la source ; dépôt OpenJarvis récupéré en état du 28 novembre 2026) : une route expérimentale testée, de type model-first, a coûté 2,4347 Copilot credits estimés, contre 5,7884 avec `Sol` seul.
 - Les 20 questions se répartissent ainsi : 13 sur le modèle local, 6 sur `Luna`, 1 sur `Sol`. Les vérifications ciblées passent 15 sur 15.
 - Ces crédits sont des estimations, pas de la facturation. L'écart n'est pas une économie contrôlée : les réponses n'ont pas la même longueur et la règle a été ajustée sur ces mêmes questions.
 - Avant la révision de la règle, sur 3 tâches longues synthétiques, le router n'a jamais choisi le modèle acceptable le moins cher (0 sur 3). La règle révisée envoie ces tâches vers `Luna`, `Qwen` et `Qwen`. Les deux pages sources se contredisent sur ce point.
@@ -39,7 +39,7 @@ Les Copilot credits sont calculés à partir des tokens comptés par le fourniss
 
 ![Crédits estimés sur 20 questions : Sol seul 5,7884 ; route initiale 4,4956 ; route révisée 2,4347. Dans l'encadré, l'effet du routing à tokens égaux sur la route initiale : environ 0,9886 crédit, soit 18 %.](fig4.svg)
 
-Source de la figure : [tarifs de GitHub Copilot](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) pour l'unité de crédit ; les totaux viennent du test du 28 novembre 2026.
+Source de la figure : [tarifs de GitHub Copilot](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing) pour l'unité de crédit ; les totaux viennent du test (date des runs non indiquée dans la source ; dépôt OpenJarvis récupéré en état du 28 novembre 2026).
 
 Deux lectures à ne pas mélanger :
 
