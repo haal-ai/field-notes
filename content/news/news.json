@@ -1,5 +1,71 @@
 [
   {
+    "id": "77233ecd3f74d1b7",
+    "date": "2026-12-01",
+    "vendor": "AWS / Amplify",
+    "theme": "Outils et agents",
+    "title_fr": "Le nouvel AWS Amplify : du code à une URL en ligne en moins d'une minute",
+    "text_fr": "AWS - Amplify : des agents ou des développeurs déploient une application web avec hébergement, base de données et auth vers une URL en ligne en moins d'une minute, avec un skill Amplify pour les agents de code.",
+    "urls": [
+      "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
+    ]
+  },
+  {
+    "id": "61b9492920c65596",
+    "date": "2026-12-01",
+    "vendor": "AWS",
+    "theme": "Outils et agents",
+    "title_fr": "Project C2 (Project Code Confidence)",
+    "text_fr": "AWS - Project C2 : des LLM associés au raisonnement automatisé trouvent des bugs rares de concurrence et de chemins d'erreur ; plus de 800 bugs dans 22 projets open source, d'abord pour certains clients.",
+    "urls": [
+      "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"
+    ]
+  },
+  {
+    "id": "01f1d5e293f9a104",
+    "date": "2026-12-01",
+    "vendor": "AAIF / agentgateway",
+    "theme": "Outils et agents",
+    "title_fr": "agentgateway v1.8.0",
+    "text_fr": "AAIF - agentgateway 1.8 : les agents peuvent découvrir et charger des skills via la passerelle (extension MCP Skills) ; endpoints Bedrock natifs.",
+    "urls": [
+      "https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0"
+    ]
+  },
+  {
+    "id": "af270e2eb5e92060",
+    "date": "2026-11-30",
+    "vendor": "AWS / AgentCore",
+    "theme": "Cloud et plateformes",
+    "title_fr": "AgentCore payments pour le commerce en ligne par agents",
+    "text_fr": "AgentCore payments : des agents d'achat peuvent payer dans l'application du marchand, via Stripe, PayPal et Amazon Pay.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/"
+    ]
+  },
+  {
+    "id": "ac4efcde8020ed74",
+    "date": "2026-11-30",
+    "vendor": "AWS / Quick",
+    "theme": "Outils et agents",
+    "title_fr": "Intégration d'AWS Quick et de Kiro avec une licence partagée",
+    "text_fr": "AWS Quick + Kiro : planifier dans Quick, passer la main à Kiro pour construire, avec une licence partagée.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/"
+    ]
+  },
+  {
+    "id": "a5443b5a789e8f43",
+    "date": "2026-11-30",
+    "vendor": "GitHub / Copilot",
+    "theme": "Outils et agents",
+    "title_fr": "Plus d'agents, moins d'angles morts : GitHub Copilot code review",
+    "text_fr": "GitHub - Copilot code review : plusieurs relecteurs indépendants sur des modèles variés battent un seul relecteur plus puissant au même prix ; nouveau niveau Max pour les PR à fort enjeu.",
+    "urls": [
+      "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    ]
+  },
+  {
     "id": "9f9bc7cba8543f1a",
     "date": "2026-11-30",
     "vendor": "Finance-agent vendor",
@@ -11,6 +77,39 @@
     ]
   },
   {
+    "id": "844ede44413f9698",
+    "date": "2026-11-30",
+    "vendor": "AWS / Bedrock",
+    "theme": "Sécurité",
+    "title_fr": "Bedrock Guardrails : garde-fous avec état (preview sur accès restreint)",
+    "text_fr": "Bedrock Guardrails : les garde-fous avec état (preview sur accès restreint) jugent chaque requête avec le system prompt et l'historique de session.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/"
+    ]
+  },
+  {
+    "id": "55724c9832f64c71",
+    "date": "2026-11-30",
+    "vendor": "AWS / AgentCore",
+    "theme": "Cloud et plateformes",
+    "title_fr": "AgentCore Runtime : prise en charge de x86",
+    "text_fr": "AgentCore Runtime : les agents peuvent désormais tourner sur x86, et plus seulement sur ARM64.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/"
+    ]
+  },
+  {
+    "id": "4bf331e5194a5c66",
+    "date": "2026-11-30",
+    "vendor": "Google Cloud",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Gouvernance des agents sur GKE",
+    "text_fr": "Google Cloud - gouvernance des agents sur GKE : identités d'agent, politiques au niveau des outils et un Agent Gateway sans sidecar (preview).",
+    "urls": [
+      "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/"
+    ]
+  },
+  {
     "id": "e81c430c70781b0f",
     "date": "2026-11-29",
     "vendor": "AWS / Amazon WorkSpaces",
@@ -19,6 +118,17 @@
     "text_fr": "AWS - WorkSpaces : chaque utilisateur obtient un agent IA gouverné dans son WorkSpace (preview) : modèles Bedrock choisis par l'administrateur, outils approuvés, exécution en sandbox.",
     "urls": [
       "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/"
+    ]
+  },
+  {
+    "id": "e101fadbd97e1879",
+    "date": "2026-11-29",
+    "vendor": "AWS / SageMaker",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "SageMaker AI optimizer",
+    "text_fr": "SageMaker AI optimizer : évaluation et réglage de modèles guidés par un agent, selon des objectifs de qualité, de latence et de coût (preview).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/"
     ]
   },
   {
