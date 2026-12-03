@@ -1,5 +1,116 @@
 [
   {
+    "id": "c23a2ab72aa43009",
+    "date": "2026-12-02",
+    "vendor": "Aurora PostgreSQL branching",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Aurora PostgreSQL branching",
+    "text_fr": "Aurora PostgreSQL branching : une branche de base de données isolée par développeur, agent ou pull request (preview).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/"
+    ]
+  },
+  {
+    "id": "b0ae7a701856c0cf",
+    "date": "2026-12-02",
+    "vendor": "AWS Ops Agent directed mitigation plans",
+    "theme": "Outils et agents",
+    "title_fr": "AWS Ops Agent directed mitigation plans",
+    "text_fr": "AWS Ops Agent directed mitigation plans : étapes guidées et approuvées de mitigation d'incident, avec contrôles de sécurité.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/"
+    ]
+  },
+  {
+    "id": "aef1b6073459f9a7",
+    "date": "2026-12-02",
+    "vendor": "AWS Ops Agent for networking",
+    "theme": "Outils et agents",
+    "title_fr": "AWS Ops Agent for networking",
+    "text_fr": "AWS Ops Agent for networking : spécialiste réseau qui vérifie les chemins réseau et diagnostique les problèmes de connectivité (preview).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/"
+    ]
+  },
+  {
+    "id": "90c9c36897720cca",
+    "date": "2026-12-02",
+    "vendor": "AWS Ops Agent code change risk analysis",
+    "theme": "Outils et agents",
+    "title_fr": "AWS Ops Agent code change risk analysis",
+    "text_fr": "AWS Ops Agent code change risk analysis : GA ; vérifie les risques en production des changements de code avant le déploiement, peut s'exécuter à chaque pull request.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/"
+    ]
+  },
+  {
+    "id": "8cf841df81ec0b0c",
+    "date": "2026-12-02",
+    "vendor": "GitHub",
+    "theme": "Sécurité",
+    "title_fr": "GitHub - pull_request_target",
+    "text_fr": "GitHub - pull_request_target : bloqué par défaut dans les dépôts publics concernés à partir du 2 déc., sauf si une politique d'événements Actions l'autorise.",
+    "urls": [
+      "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+    ]
+  },
+  {
+    "id": "30b403811d681cca",
+    "date": "2026-12-02",
+    "vendor": "VS Code 1.149",
+    "theme": "Outils et agents",
+    "title_fr": "VS Code 1.149",
+    "text_fr": "VS Code 1.149 : model routers sans YAML, détection de secrets dans /security-review, choix de la branche de base pour relire les changements d'un agent.",
+    "urls": [
+      "https://code.visualstudio.com/updates/v1_149"
+    ]
+  },
+  {
+    "id": "274308cea14f59f1",
+    "date": "2026-12-02",
+    "vendor": "AWS AI Factories",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "AWS AI Factories",
+    "text_fr": "AWS AI Factories : modèles Anthropic Claude et OpenAI via les API Bedrock, inférence dans vos propres data centers.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+    ]
+  },
+  {
+    "id": "f69e0e6fe5478c22",
+    "date": "2026-12-01",
+    "vendor": "AWS Continuum for agents",
+    "theme": "Sécurité",
+    "title_fr": "AWS Continuum for agents",
+    "text_fr": "AWS Continuum for agents : repère les agents IA qui tournent sur AWS, Azure et Google Cloud, y compris ceux qui ne sont pas enregistrés, et signale les accès qui dépassent leur mission (preview sur invitation).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/"
+    ]
+  },
+  {
+    "id": "b58764964e43d7c5",
+    "date": "2026-12-01",
+    "vendor": "Kiro",
+    "theme": "Outils et agents",
+    "title_fr": "Kiro - reviewer (preview)",
+    "text_fr": "Kiro - reviewer (preview) : demandez à Kiro de relire vos changements avant d'ouvrir une pull request, puis traitez ses constats dans le chat (IDE 1.6.8).",
+    "urls": [
+      "https://kiro.dev/changelog/ide/introducing-kiro-reviewer-preview/"
+    ]
+  },
+  {
+    "id": "8fc9b9d8f71b0bba",
+    "date": "2026-12-01",
+    "vendor": "Kiro",
+    "theme": "Modèles",
+    "title_fr": "Kiro - Amazon Ergo (preview)",
+    "text_fr": "Kiro - Amazon Ergo (preview) : modèle open-weight pour l'ingénierie logicielle et le travail agentique, contexte de 1 M, déploiement progressif sur les offres payantes.",
+    "urls": [
+      "https://kiro.dev/changelog/models/amazon-ergo-preview/"
+    ]
+  },
+  {
     "id": "77233ecd3f74d1b7",
     "date": "2026-12-01",
     "vendor": "AWS / Amplify",
@@ -19,6 +130,61 @@
     "text_fr": "AWS - Project C2 : des LLM associés au raisonnement automatisé trouvent des bugs rares de concurrence et de chemins d'erreur ; plus de 800 bugs dans 22 projets open source, d'abord pour certains clients.",
     "urls": [
       "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"
+    ]
+  },
+  {
+    "id": "5860139ad2e3f68f",
+    "date": "2026-12-01",
+    "vendor": "AWS Context",
+    "theme": "Outils et agents",
+    "title_fr": "AWS Context",
+    "text_fr": "AWS Context : désormais GA : un graphe de contexte des données et des règles de votre entreprise, que tout agent peut interroger via MCP (AgentCore, Quick, Kiro, Claude Code).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+    ]
+  },
+  {
+    "id": "2b47fd82bcc3def9",
+    "date": "2026-12-01",
+    "vendor": "Claude Managed Agents on Bedrock",
+    "theme": "Outils et agents",
+    "title_fr": "Claude Managed Agents on Bedrock",
+    "text_fr": "Claude Managed Agents on Bedrock : le harness d'agent d'Anthropic exploité par AWS, outils et code dans votre compte, sans frais supplémentaires (preview).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+    ]
+  },
+  {
+    "id": "1cd641e19e3b803a",
+    "date": "2026-12-01",
+    "vendor": "AgentCore cost visibility",
+    "theme": "Outils et agents",
+    "title_fr": "AgentCore cost visibility",
+    "text_fr": "AgentCore cost visibility : coût estimé par agent, par session et par flotte (preview) ; evaluators intégrés 10 fois moins chers.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/"
+    ]
+  },
+  {
+    "id": "185fa7c051ddd80b",
+    "date": "2026-12-01",
+    "vendor": "Amazon Ergo",
+    "theme": "Modèles",
+    "title_fr": "Amazon Ergo",
+    "text_fr": "Amazon Ergo : modèle open-weight pour l'ingénierie logicielle et le travail agentique, désormais sur Bedrock ; ajustable (fine-tuning) sur SageMaker AI.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
+    ]
+  },
+  {
+    "id": "135737666e6b629f",
+    "date": "2026-12-01",
+    "vendor": "IAM agent and workload identity",
+    "theme": "Sécurité",
+    "title_fr": "IAM agent and workload identity",
+    "text_fr": "IAM agent and workload identity : une identité SPIFFE vérifiable par agent, au-dessus des rôles IAM, auditable dans CloudTrail ; EKS et AgentCore (preview).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/"
     ]
   },
   {
