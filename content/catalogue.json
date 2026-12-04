@@ -1,6 +1,6 @@
 {
   "site_title": "HAAL / Engineering field notes",
-  "release_marker": "field-notes-2026-11-25",
+  "release_marker": "field-notes-training-2026-12-04",
   "featured": "how-llms-process-a-prompt",
   "articles": [
     {
@@ -790,5 +790,6 @@
       "slug": "publication-trial",
       "note": "Cette page de test du processus de publication a été retirée."
     }
-  ]
+  ],
+  "training_catalogue": "content/training/catalogue.json"
 }

@@ -1,0 +1,457 @@
+{
+  "correct": {
+    "weak_pass": 2,
+    "weak_total": 2,
+    "strong_pass": 6,
+    "strong_total": 6,
+    "cases": [
+      {
+        "case": "published",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "draft",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "replace",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.1",
+            "source": "doc-A-v2"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.1",
+            "source": "doc-A-v2"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "withdraw",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "publish_after_draft",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "sort",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          },
+          {
+            "id": "R3",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          },
+          {
+            "id": "R3",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "keep_first": {
+    "weak_pass": 2,
+    "weak_total": 2,
+    "strong_pass": 3,
+    "strong_total": 6,
+    "cases": [
+      {
+        "case": "published",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "draft",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "replace",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.1",
+            "source": "doc-A-v2"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": false
+      },
+      {
+        "case": "withdraw",
+        "expected": [],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": false
+      },
+      {
+        "case": "publish_after_draft",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [],
+        "passed": false
+      },
+      {
+        "case": "sort",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          },
+          {
+            "id": "R3",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          },
+          {
+            "id": "R3",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "filter_first": {
+    "weak_pass": 2,
+    "weak_total": 2,
+    "strong_pass": 5,
+    "strong_total": 6,
+    "cases": [
+      {
+        "case": "published",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "draft",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "replace",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.1",
+            "source": "doc-A-v2"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.1",
+            "source": "doc-A-v2"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "withdraw",
+        "expected": [],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": false
+      },
+      {
+        "case": "publish_after_draft",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "sort",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          },
+          {
+            "id": "R3",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          },
+          {
+            "id": "R3",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "descending": {
+    "weak_pass": 2,
+    "weak_total": 2,
+    "strong_pass": 5,
+    "strong_total": 6,
+    "cases": [
+      {
+        "case": "published",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "draft",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "replace",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.1",
+            "source": "doc-A-v2"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.1",
+            "source": "doc-A-v2"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "withdraw",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "case": "publish_after_draft",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "case": "sort",
+        "expected": [
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          },
+          {
+            "id": "R3",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "observed": [
+          {
+            "id": "R3",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          },
+          {
+            "id": "R1",
+            "state": "published",
+            "version": "1.0",
+            "source": "doc-A"
+          }
+        ],
+        "passed": false
+      }
+    ]
+  }
+}

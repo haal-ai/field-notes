@@ -1,0 +1,11 @@
+--- avant/total.py
++++ apres/total.py
+@@ -1,2 +1,7 @@
+ def total_centimes(lines):
+-    return sum(line["price_centimes"] * line["quantity"] for line in lines)
++    total = 0
++    for line in lines:
++        if line["quantity"] < 0:
++            raise ValueError("quantity must be non-negative")
++        total += line["price_centimes"] * line["quantity"]
++    return total

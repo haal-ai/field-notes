@@ -1,0 +1,283 @@
+{
+  "modelOrders": 6,
+  "finalCounts": {
+    "2": 2,
+    "1": 4
+  },
+  "measuredProductionProbability": null,
+  "runs": {
+    "broken": [
+      1,
+      1,
+      1
+    ],
+    "split-lock": [
+      1,
+      1,
+      1
+    ],
+    "fixed": [
+      2,
+      2,
+      2
+    ]
+  },
+  "traces": [
+    {
+      "order": [
+        "Ar",
+        "Aw",
+        "Br",
+        "Bw"
+      ],
+      "final": 2,
+      "contractHolds": true,
+      "trace": [
+        {
+          "event": "Ar",
+          "counter": 0,
+          "local": {
+            "A": 0
+          }
+        },
+        {
+          "event": "Aw",
+          "counter": 1,
+          "local": {
+            "A": 0
+          }
+        },
+        {
+          "event": "Br",
+          "counter": 1,
+          "local": {
+            "A": 0,
+            "B": 1
+          }
+        },
+        {
+          "event": "Bw",
+          "counter": 2,
+          "local": {
+            "A": 0,
+            "B": 1
+          }
+        }
+      ]
+    },
+    {
+      "order": [
+        "Ar",
+        "Br",
+        "Aw",
+        "Bw"
+      ],
+      "final": 1,
+      "contractHolds": false,
+      "trace": [
+        {
+          "event": "Ar",
+          "counter": 0,
+          "local": {
+            "A": 0
+          }
+        },
+        {
+          "event": "Br",
+          "counter": 0,
+          "local": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "event": "Aw",
+          "counter": 1,
+          "local": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "event": "Bw",
+          "counter": 1,
+          "local": {
+            "A": 0,
+            "B": 0
+          }
+        }
+      ]
+    },
+    {
+      "order": [
+        "Ar",
+        "Br",
+        "Bw",
+        "Aw"
+      ],
+      "final": 1,
+      "contractHolds": false,
+      "trace": [
+        {
+          "event": "Ar",
+          "counter": 0,
+          "local": {
+            "A": 0
+          }
+        },
+        {
+          "event": "Br",
+          "counter": 0,
+          "local": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "event": "Bw",
+          "counter": 1,
+          "local": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "event": "Aw",
+          "counter": 1,
+          "local": {
+            "A": 0,
+            "B": 0
+          }
+        }
+      ]
+    },
+    {
+      "order": [
+        "Br",
+        "Ar",
+        "Aw",
+        "Bw"
+      ],
+      "final": 1,
+      "contractHolds": false,
+      "trace": [
+        {
+          "event": "Br",
+          "counter": 0,
+          "local": {
+            "B": 0
+          }
+        },
+        {
+          "event": "Ar",
+          "counter": 0,
+          "local": {
+            "B": 0,
+            "A": 0
+          }
+        },
+        {
+          "event": "Aw",
+          "counter": 1,
+          "local": {
+            "B": 0,
+            "A": 0
+          }
+        },
+        {
+          "event": "Bw",
+          "counter": 1,
+          "local": {
+            "B": 0,
+            "A": 0
+          }
+        }
+      ]
+    },
+    {
+      "order": [
+        "Br",
+        "Ar",
+        "Bw",
+        "Aw"
+      ],
+      "final": 1,
+      "contractHolds": false,
+      "trace": [
+        {
+          "event": "Br",
+          "counter": 0,
+          "local": {
+            "B": 0
+          }
+        },
+        {
+          "event": "Ar",
+          "counter": 0,
+          "local": {
+            "B": 0,
+            "A": 0
+          }
+        },
+        {
+          "event": "Bw",
+          "counter": 1,
+          "local": {
+            "B": 0,
+            "A": 0
+          }
+        },
+        {
+          "event": "Aw",
+          "counter": 1,
+          "local": {
+            "B": 0,
+            "A": 0
+          }
+        }
+      ]
+    },
+    {
+      "order": [
+        "Br",
+        "Bw",
+        "Ar",
+        "Aw"
+      ],
+      "final": 2,
+      "contractHolds": true,
+      "trace": [
+        {
+          "event": "Br",
+          "counter": 0,
+          "local": {
+            "B": 0
+          }
+        },
+        {
+          "event": "Bw",
+          "counter": 1,
+          "local": {
+            "B": 0
+          }
+        },
+        {
+          "event": "Ar",
+          "counter": 1,
+          "local": {
+            "B": 0,
+            "A": 1
+          }
+        },
+        {
+          "event": "Aw",
+          "counter": 2,
+          "local": {
+            "B": 0,
+            "A": 1
+          }
+        }
+      ]
+    }
+  ]
+}

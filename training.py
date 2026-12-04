@@ -4,6 +4,7 @@ Only explicitly listed, hash-checked files are copied. The source bundle can sta
 outside this repository until its content and media receive publication approval.
 """
 import hashlib
+import calendar
 import json
 import shutil
 from datetime import date
@@ -17,7 +18,8 @@ LEVELS = {100: ('Les bases', 'Suivre une demande, comprendre le modèle et utili
           400: ('Veille technologique', 'Comprendre ce que les nouvelles techniques changent.'),
           500: ('Lire le marché', 'Comparer les acteurs, les offres et les capacités disponibles.'),
           600: ('Choisir une stratégie', 'Décider avec les coûts, les dépendances et les risques.')}
-PRIVATE = ('sharepoint.com', 'teams.microsoft.com', '/users/', 'file://', '127.0.0.1', 'localhost')
+PRIVATE = ('sharepoint.com', 'teams.microsoft.com', '/users/', 'file://')
+LOOPBACK = ('127.0.0.1', 'localhost')
 
 
 def esc(value):
@@ -51,6 +53,17 @@ def load(root, preview=False):
     if len(numbers) != len(set(numbers)):
         raise ValueError('Duplicate training number')
     files = data.get('files', {})
+    # A reviewed exercise may intentionally start its own loopback-only server.
+    # This never permits links into a private running application.
+    examples = set(data.get('loopback_example_files', []))
+    allowed_example_paths = {
+        'resources/lab30/README.md',
+        'resources/lab30/release-app/README.md',
+        'resources/lab30/release-app/server.py',
+        'resources/lab30/release-app/check_app.py',
+    }
+    if not examples.issubset(allowed_example_paths) or not examples.issubset(files):
+        raise ValueError('Unreviewed loopback exercise exception')
     total = 0
     for relative, expected in files.items():
         target = local_file(root, relative)
@@ -61,6 +74,9 @@ def load(root, preview=False):
             text = target.read_text().lower()
             if any(token in text for token in PRIVATE):
                 raise ValueError('Private/local reference in training file: ' + relative)
+            if any(token in text for token in LOOPBACK):
+                if relative not in examples or '/artifacts/' in text or ':5476' in text or ':22487' in text:
+                    raise ValueError('Private/local reference in training file: ' + relative)
     if total > 950_000_000:
         raise ValueError('Training bundle leaves too little room for the Pages site')
     for lesson in lessons:
@@ -95,7 +111,7 @@ def load(root, preview=False):
                 raise ValueError(f'Training {n}: narration publication approval required')
     if not preview:
         metadata = json.dumps(lessons, ensure_ascii=False).lower()
-        if any(token in metadata for token in PRIVATE):
+        if any(token in metadata for token in PRIVATE + LOOPBACK):
             raise ValueError('Private/local training metadata')
     by_id = {x['number']: x for x in lessons}
     visiting, seen = set(), set()
@@ -136,6 +152,21 @@ def home_block(data):
 def fmt(seconds):
     value = round(seconds)
     return f'{value // 60}:{value % 60:02d}'
+
+
+def review_rows(lessons, today):
+    rows=[]
+    for lesson in lessons:
+        reviewed=lesson['reviews']['technical']['date']
+        d=date.fromisoformat(reviewed)
+        month=d.year*12+d.month-1+3
+        year,month=divmod(month,12)
+        due=date(year,month+1,min(d.day,calendar.monthrange(year,month+1)[1]))
+        rows.append({'slug':f'formation-{lesson["number"]}', 'title':f'{lesson["number"]} — {lesson["title"]}',
+            'content_type':'formation','published':lesson.get('published'),'last_reviewed':reviewed,'tested':None,
+            'action':'Relire la formation','due':str(due),'status':'À relire' if today>=due else 'À jour',
+            'path':'../formations/'+lesson['reader']})
+    return rows
 
 
 def dependencies(lesson, lookup, prefix=''):
@@ -216,5 +247,18 @@ def build(data, out, shell, write, today, preview=False):
     write('formations/catalogue.json', json.dumps({'as_of': str(today), 'lessons': [
         {k: x[k] for k in ('number', 'title', 'objective', 'reader', 'prerequisites', 'seconds', 'source_date')}
         for x in lessons]}, ensure_ascii=False, indent=2) + '\n')
+    ledger_file=out/'maintenance/ledger.json'
+    if not preview and ledger_file.is_file():
+        ledger=json.loads(ledger_file.read_text())
+        ledger['items'].extend(review_rows(lessons,today))
+        write('maintenance/ledger.json',json.dumps(ledger,ensure_ascii=False,indent=2)+'\n')
+        rows=''.join(f'<li><a href="{esc(x["path"])}">{esc(x["title"])}</a><p>{esc(x["action"])} · '
+                     f'<time datetime="{x["due"]}">{x["due"]}</time> · {esc(x["status"])}</p></li>'
+                     for x in sorted(ledger['items'],key=lambda x:x['due'] or '9999'))
+        page_file=out/'maintenance/index.html'
+        page=page_file.read_text()
+        marker='<ol class="review-queue">'
+        a=page.index(marker)+len(marker);b=page.index('</ol>',a)
+        write('maintenance/index.html',page[:a]+rows+page[b:])
     if sum(f.stat().st_size for f in out.rglob('*') if f.is_file()) > 1_000_000_000:
         raise ValueError('Generated site exceeds the GitHub Pages 1 GB limit')

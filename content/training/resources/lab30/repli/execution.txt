@@ -1,0 +1,17 @@
+{
+  "notice": "Horaires fictifs ; aucun incident de production déclenché.",
+  "rto_objective_minutes": 30,
+  "rpo_objective_minutes": 0,
+  "simulated_recovery_minutes": 18.0,
+  "simulated_potential_loss_minutes": 5.0,
+  "rto_met_in_scenario": true,
+  "rpo_met_in_scenario": false,
+  "complete_acceptance": false,
+  "quality_gate": {
+    "required": 9,
+    "total": 10,
+    "candidate_B_accepted": 8,
+    "admitted_for_full_scope": false
+  },
+  "external_calls": 0
+}

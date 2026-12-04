@@ -1,0 +1,9 @@
+test_conflict_no_write (check_app.AppTests.test_conflict_no_write) ... ok
+test_http (check_app.AppTests.test_http) ... ok
+test_route_adapter (check_app.AppTests.test_route_adapter) ... ok
+test_service_coherent_draft (check_app.AppTests.test_service_coherent_draft) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.081s
+
+OK

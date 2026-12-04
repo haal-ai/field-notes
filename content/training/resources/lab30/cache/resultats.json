@@ -1,0 +1,62 @@
+{
+  "notice": "Hypothèses inventées et simulation de clés exactes ; aucun moteur, GPU ou stockage distant mesuré.",
+  "fast": {
+    "bytes": 2147483648,
+    "bandwidth_bytes_s": 5000000000,
+    "hit_ratio": 0.6,
+    "reuses": 10,
+    "recompute_s": 1.2,
+    "lookup_s": 0.01,
+    "fixed_restore_s": 0.07,
+    "transfer_s": 0.4294967296,
+    "restore_s": 0.4994967296,
+    "amortized_write_s": 0.042949672960000004,
+    "expected_s": 0.83264771072,
+    "gain_s": 0.36735228927999997,
+    "break_even_hit": 0.0755880453345561
+  },
+  "slow": {
+    "bytes": 2147483648,
+    "bandwidth_bytes_s": 1000000000,
+    "hit_ratio": 0.6,
+    "reuses": 10,
+    "recompute_s": 1.2,
+    "lookup_s": 0.01,
+    "fixed_restore_s": 0.07,
+    "transfer_s": 2.147483648,
+    "restore_s": 2.217483648,
+    "amortized_write_s": 0.2147483648,
+    "expected_s": 2.0352385536,
+    "gain_s": -0.8352385536000002,
+    "break_even_hit": null
+  },
+  "cache_keys": [
+    {
+      "case": "exact",
+      "hit": true,
+      "expected": true
+    },
+    {
+      "case": "other_model",
+      "hit": false,
+      "expected": false
+    },
+    {
+      "case": "other_tenant",
+      "hit": false,
+      "expected": false
+    },
+    {
+      "case": "different_tokens",
+      "hit": false,
+      "expected": false
+    }
+  ],
+  "shared_bandwidth_example": {
+    "total_gbs": 5,
+    "simultaneous_equal_transfers": 4,
+    "ideal_per_transfer_gbs": 1.25,
+    "transfer_s_each": 1.7179869184
+  },
+  "external_calls": 0
+}

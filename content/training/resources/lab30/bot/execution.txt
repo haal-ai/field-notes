@@ -1,0 +1,138 @@
+{
+  "kind": "rejeu local déterministe ; aucun agent ou schedule activé",
+  "normal": {
+    "state": "draft_ready",
+    "attempts": 1,
+    "drafts": [
+      {
+        "key": "report:2026-12-03",
+        "status": "draft",
+        "input_version": "fixture-v1",
+        "attempt": 1
+      }
+    ],
+    "external_messages_sent": 0,
+    "log": [
+      {
+        "event": "wake",
+        "key": "report:2026-12-03",
+        "decision": "start_attempt",
+        "attempt": 1,
+        "state": "running"
+      },
+      {
+        "event": "wake",
+        "key": "report:2026-12-03",
+        "decision": "coalesced",
+        "attempt": 1,
+        "state": "running"
+      },
+      {
+        "event": "complete",
+        "attempt": 1,
+        "state": "draft_ready"
+      },
+      {
+        "event": "wake",
+        "key": "report:2026-12-03",
+        "decision": "already_drafted",
+        "attempt": 1,
+        "state": "draft_ready"
+      }
+    ]
+  },
+  "retry": {
+    "state": "draft_ready",
+    "attempts": 2,
+    "drafts": [
+      {
+        "key": "report:2026-12-03",
+        "status": "draft",
+        "input_version": "fixture-v1",
+        "attempt": 2
+      }
+    ],
+    "external_messages_sent": 0,
+    "log": [
+      {
+        "event": "wake",
+        "key": "report:2026-12-03",
+        "decision": "start_attempt",
+        "attempt": 1,
+        "state": "running"
+      },
+      {
+        "event": "failed",
+        "attempt": 1,
+        "state": "failed"
+      },
+      {
+        "event": "wake",
+        "key": "report:2026-12-03",
+        "decision": "start_attempt",
+        "attempt": 2,
+        "state": "running"
+      },
+      {
+        "event": "complete",
+        "decision": "late_or_stale_result_held",
+        "attempt": 1,
+        "state": "running"
+      },
+      {
+        "event": "complete",
+        "attempt": 2,
+        "state": "draft_ready"
+      }
+    ]
+  },
+  "stopped": {
+    "state": "interrupted",
+    "attempts": 1,
+    "drafts": [],
+    "external_messages_sent": 0,
+    "log": [
+      {
+        "event": "wake",
+        "key": "report:2026-12-03",
+        "decision": "start_attempt",
+        "attempt": 1,
+        "state": "running"
+      },
+      {
+        "event": "pause",
+        "state": "running"
+      },
+      {
+        "event": "stop",
+        "attempt": 1,
+        "state": "interrupted"
+      },
+      {
+        "event": "complete",
+        "decision": "late_or_stale_result_held",
+        "attempt": 1,
+        "state": "interrupted"
+      },
+      {
+        "event": "wake",
+        "key": "report:2026-12-03",
+        "decision": "paused",
+        "attempt": 1,
+        "state": "interrupted"
+      }
+    ]
+  },
+  "autumn_clock": {
+    "UTC": [
+      "2026-10-25T00:30:00+00:00",
+      "2026-10-25T01:30:00+00:00"
+    ],
+    "Europe_Paris": [
+      "2026-10-25T02:30:00+02:00",
+      "2026-10-25T02:30:00+01:00"
+    ],
+    "note": "Deux instants distincts ont la même heure affichée ; offsets différents."
+  },
+  "temporary_state_roundtrip": true
+}

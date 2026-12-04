@@ -1,0 +1,19 @@
+test_draft (test_release_digest.Acceptance.test_draft) ... ok
+test_empty (test_release_digest.Acceptance.test_empty) ... ok
+test_filter_first_keeps_withdrawn_release (test_release_digest.Acceptance.test_filter_first_keeps_withdrawn_release) ... ok
+test_input_order_matters_for_duplicate (test_release_digest.Acceptance.test_input_order_matters_for_duplicate) ... ok
+test_inputs_unmodified (test_release_digest.Acceptance.test_inputs_unmodified) ... ok
+test_invalid_is_rejected (test_release_digest.Acceptance.test_invalid_is_rejected) ... ok
+test_invalid_preserves_existing_file (test_release_digest.Acceptance.test_invalid_preserves_existing_file) ... ok
+test_last_draft_removes (test_release_digest.Acceptance.test_last_draft_removes) ... ok
+test_last_wins (test_release_digest.Acceptance.test_last_wins) ... ok
+test_missing_source (test_release_digest.Acceptance.test_missing_source) ... ok
+test_published (test_release_digest.Acceptance.test_published) ... ok
+test_repeated_render_is_same (test_release_digest.Acceptance.test_repeated_render_is_same) ... ok
+test_sort_ids (test_release_digest.Acceptance.test_sort_ids) ... ok
+test_wrong_document_type (test_release_digest.Acceptance.test_wrong_document_type) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK

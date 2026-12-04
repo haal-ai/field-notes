@@ -136,7 +136,9 @@ class NavNewChecks(unittest.TestCase):
         self.assertLess(home.index('id="derniers"'),home.index('class="featured'))
         self.assertLess(home.index('id="derniers"'),home.index('id="section-cards"'))
         a_section=next((build.OUT/'sections').glob('*/index.html'))
-        a_article=next(p for p in build.OUT.glob('*/index.html') if p.parent.name not in ('sections','derniers','archive','maintenance','glossaire','nouvelles'))
+        # Select a real article; new top-level features can use their own layout.
+        article_slug=json.loads((build.ROOT/'content/catalogue.json').read_text())['articles'][0]['slug']
+        a_article=build.OUT/article_slug/'index.html'
         for p in (build.OUT/'index.html',a_section,a_article,build.OUT/'derniers/index.html'):
             self.assertIn('class="side-section side-latest"',p.read_text(),p)
 

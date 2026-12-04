@@ -79,6 +79,26 @@ class TrainingChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Private/local reference'):
             self.load()
 
+    def test_only_named_toy_server_files_may_document_loopback(self):
+        path='resources/lab30/release-app/README.md'
+        target=self.root/path
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_text('Teaching demo: open http://127.0.0.1:8790/ on your own machine.')
+        self.data['files'][path]=hashlib.sha256(target.read_bytes()).hexdigest()
+        with self.assertRaisesRegex(ValueError,'Private/local reference'):
+            self.load()
+        self.data['loopback_example_files']=[path]
+        self.load()
+        target.write_text('Private running app: http://127.0.0.1:8790/artifacts/private')
+        self.data['files'][path]=hashlib.sha256(target.read_bytes()).hexdigest()
+        with self.assertRaisesRegex(ValueError,'Private/local reference'):
+            self.load()
+
+    def test_a_course_cannot_request_its_own_loopback_exception(self):
+        self.data['loopback_example_files']=['courses/201/index.html']
+        with self.assertRaisesRegex(ValueError,'Unreviewed loopback'):
+            self.load()
+
     def test_traversal_symlink_and_changed_asset_refused(self):
         for path in ('../outside.md', '/tmp/outside.md', 'https://example.org/file', 'courses/201/texte.md?q=1'):
             with self.assertRaises(ValueError):
@@ -112,6 +132,14 @@ class TrainingChecks(unittest.TestCase):
         self.assertIn('../courses/101/index.html', graph)
         self.assertIn('data-learning-visual', graph)
         self.assertNotIn('file://', graph)
+
+    def test_training_review_deadline_does_not_reset_publication(self):
+        lessons=copy.deepcopy(self.data['lessons'])
+        for lesson in lessons:lesson['published']='2026-12-04'
+        rows=training.review_rows(lessons,date(2027,3,4))
+        self.assertTrue(all(x['due']=='2027-03-04' for x in rows))
+        self.assertTrue(all(x['status']=='À relire' for x in rows))
+        self.assertTrue(all(x['published']=='2026-12-04' for x in rows))
 
 
 if __name__ == '__main__':
