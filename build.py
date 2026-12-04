@@ -13,6 +13,7 @@ from pathlib import Path
 
 import glossary
 import news
+import training
 from render import esc, figure_markers, inline_svg, leftovers, markdown
 from strings_fr import (ABOUT, JS_KEYS, KIND, SECTION_NAMES, SECTION_NOTE_DEFAULT, SECTION_NOTES, T, fr_day, fr_full_day, fr_month_year)
 
@@ -349,6 +350,8 @@ def shell(title, content, prefix='', description=None, sidebar=None):
     gloss_nav = f'<a href="{prefix}glossaire/index.html">{T["nav_glossary"]}</a>' if STATE['glossary'] else ''
     gloss_foot = f'<a href="{prefix}glossaire/index.html">{T["nav_glossary"]}</a>' if STATE['glossary'] else ''
     news_nav = f'<a href="{prefix}nouvelles/index.html">{T["nav_news"]}</a>' if STATE['news'] else ''
+    training_nav = f'<a href="{prefix}formations/index.html">Formations</a>' if STATE.get('training') else ''
+    training_head = f'<link rel="stylesheet" href="{prefix}assets/training.css">' if STATE.get('training') else ''
     extra_head = ('<meta name="robots" content="noindex,nofollow"><style>.status-draft{border:1px dashed var(--due);color:var(--due)}'
                   '.undated{color:var(--muted)}.fig-missing{border:1px dashed var(--due);color:var(--due);padding:12px}'
                   '.preview-banner{background:var(--due-bg);color:var(--due);border-bottom:1px solid var(--due);'
@@ -357,8 +360,8 @@ def shell(title, content, prefix='', description=None, sidebar=None):
     title = T['preview_title'].format(title=title) if preview else title
     return f'''<!doctype html><html lang="{T['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark light">{extra_head}<meta name="description" content="{esc(description)}"><title>{esc(title)} — {T['site_name']}</title>
-<link rel="stylesheet" href="{prefix}assets/styles.css"><link rel="stylesheet" href="{prefix}assets/publication.css"><script type="application/json" id="i18n">{js_strings()}</script><script defer src="{prefix}assets/site.js"></script><noscript><style>.js-only{{display:none!important}}</style></noscript></head>
-<body>{banner}<a class="skip-link" href="#main">{T['skip']}</a><header class="site-header"><a class="brand" href="{prefix}index.html"><span class="brand-mark" aria-hidden="true">h/</span><strong>{T['site_name']}<span class="brand-sub">{T['brand_sub']}</span></strong></a><nav class="header-nav" aria-label="{T['nav_aria']}"><a href="{prefix}index.html">{T['nav_catalogue']}</a>{news_nav}{gloss_nav}<a href="{prefix}archive/index.html">{T['nav_archive']}</a><a href="{prefix}maintenance/index.html">{T['nav_ledger']}</a></nav><button id="theme" type="button" class="theme-control">{T['theme']} : {T['theme_system']}</button></header>{main_open}<main id="main" class="publication-main">{content}<footer><a href="{prefix}index.html" class="footer-brand">{T['footer_brand']}</a><span>{T['footer_tagline']}</span><a href="{prefix}how-these-notes-age/index.html">{T['footer_dates']}</a>{gloss_foot}</footer></main>{main_close}</body></html>'''
+<link rel="stylesheet" href="{prefix}assets/styles.css"><link rel="stylesheet" href="{prefix}assets/publication.css">{training_head}<script type="application/json" id="i18n">{js_strings()}</script><script defer src="{prefix}assets/site.js"></script><noscript><style>.js-only{{display:none!important}}</style></noscript></head>
+<body>{banner}<a class="skip-link" href="#main">{T['skip']}</a><header class="site-header"><a class="brand" href="{prefix}index.html"><span class="brand-mark" aria-hidden="true">h/</span><strong>{T['site_name']}<span class="brand-sub">{T['brand_sub']}</span></strong></a><nav class="header-nav" aria-label="{T['nav_aria']}"><a href="{prefix}index.html">{T['nav_catalogue']}</a>{training_nav}{news_nav}{gloss_nav}<a href="{prefix}archive/index.html">{T['nav_archive']}</a><a href="{prefix}maintenance/index.html">{T['nav_ledger']}</a></nav><button id="theme" type="button" class="theme-control">{T['theme']} : {T['theme_system']}</button></header>{main_open}<main id="main" class="publication-main">{content}<footer><a href="{prefix}index.html" class="footer-brand">{T['footer_brand']}</a><span>{T['footer_tagline']}</span><a href="{prefix}how-these-notes-age/index.html">{T['footer_dates']}</a>{gloss_foot}</footer></main>{main_close}</body></html>'''
 
 
 def slugify(text):
@@ -552,13 +555,14 @@ def check_glossary(entries, texts):
     return problems
 
 
-def build(today=None, preview=False, drafts=()):
+def build(today=None, preview=False, drafts=(), training_preview=None):
     """Public build -> _site (refuses drafts). Preview build -> _preview (accepts drafts, never deployed)."""
-    if drafts and not preview:
-        raise ValueError('Draft folders need preview mode')
+    if (drafts or training_preview) and not preview:
+        raise ValueError('Draft folders and training previews need preview mode')
     today = today or date.today()
     out = PREVIEW_OUT if preview else OUT
-    STATE.update(preview=preview, out=out, groups=None)
+    training_data = training.load(Path(training_preview) if training_preview else ROOT / 'content/training', preview=preview)
+    STATE.update(preview=preview, out=out, groups=None, training=bool(training_data))
     catalogue = json.loads((ROOT / 'content/catalogue.json').read_text())
     staged = load_drafts(drafts)
     staged_slugs = {a['slug'] for a in staged}  # a staged entry replaces the catalogue entry with the same slug
@@ -614,6 +618,7 @@ def build(today=None, preview=False, drafts=()):
 
     search_index = ''.join(search_entry(a) for a in listing)
     home = f'''<section id="library"><div class="eyebrow">{T['eyebrow']}</div><div class="intro-row"><div><h1>{T['hero']}</h1><p class="intro">{T['intro']}</p></div>{stats}</div>
+{training.home_block(training_data)}
 {latest_block(published, today)}
 <div class="library-topline"><div><span class="section-number">01 /</span> <h2>{T['start_title']}</h2></div><span class="mono muted">{T['start_hint']}</span></div>
 <a class="featured{"" if featured_visual else " featured-single"}" href="{featured['slug']}/index.html"><div class="featured-copy"><div class="entry-kicker"><span class="kind kind-{esc(featured['type'])}">{KIND[featured['type']]}</span><span>{esc(section_name(featured).upper())}</span>{new_badge(featured, today)}</div><h3>{esc(featured['title'])}</h3><p>{esc(featured['summary'])}</p><div class="featured-footer"><span>{T['featured_read']}</span><span class="mono">{T['featured_tag']}</span></div><div class="featured-dates">{T['published_on']} {when(featured.get('published'))} · {T['edited_on']} {when(featured.get('edited'))} <span class="status status-{fs['class']}">{fs['status']}</span></div></div>{f'<div class="featured-visual">{featured_visual}</div>' if featured_visual else ''}</a>
@@ -680,6 +685,7 @@ def build(today=None, preview=False, drafts=()):
         gloss_body = f'<h1>{T["glossary_title"]}</h1><p class="intro">{T["glossary_intro"]}</p>{gloss_visual}' + glossary.render_entries(gloss, uses, '../')
         write('glossaire/index.html', shell(T['glossary_title'], gloss_body, '../'))
         glossary.check_links({str(p): p.read_text() for p in out.rglob('*.html')}, {e['slug'] for e in gloss})
+    training.build(training_data, out, shell, write, today, preview)
     write('.nojekyll','')
     for w in warnings:
         print('PREVIEW WARNING:', w, file=sys.stderr)
@@ -693,5 +699,6 @@ if __name__ == '__main__':
     parser.add_argument('--as-of',type=date.fromisoformat)
     parser.add_argument('--preview',action='store_true',help='private draft preview into _preview/ (never deployed)')
     parser.add_argument('--drafts',action='append',default=[],metavar='DIR',help='folder of <slug>/entry.json staging entries; implies --preview')
+    parser.add_argument('--training-preview', metavar='DIR', help='private training bundle; implies --preview; never deploys')
     args=parser.parse_args()
-    build(args.as_of,preview=args.preview or bool(args.drafts),drafts=args.drafts)
+    build(args.as_of,preview=args.preview or bool(args.drafts) or bool(args.training_preview),drafts=args.drafts,training_preview=args.training_preview)
