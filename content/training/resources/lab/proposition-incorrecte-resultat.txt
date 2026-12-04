@@ -1,0 +1,28 @@
+test_empty_cart (test_total.TotalTests.test_empty_cart) ... ok
+test_input_not_modified (test_total.TotalTests.test_input_not_modified) ... ok
+test_multiple_lines (test_total.TotalTests.test_multiple_lines) ... ok
+test_negative_even_if_total_cancels (test_total.TotalTests.test_negative_even_if_total_cancels) ... ok
+test_negative_quantity (test_total.TotalTests.test_negative_quantity) ... ok
+test_zero_quantity (test_total.TotalTests.test_zero_quantity) ... ERROR
+
+======================================================================
+ERROR: test_zero_quantity (test_total.TotalTests.test_zero_quantity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "lab/proposition-incorrecte/test_total.py", line 17, in test_zero_quantity
+    self.assertEqual(total_centimes([
+                     ~~~~~~~~~~~~~~^^
+        {"price_centimes": 1000, "quantity": 0},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ]), 0)
+    ^^
+  File "lab/proposition-incorrecte/total.py", line 5, in total_centimes
+    raise ValueError("quantity must be non-negative")
+ValueError: quantity must be non-negative
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+FAILED (errors=1)
+
+Chemins du poste remplacés par des chemins relatifs pour le partage.

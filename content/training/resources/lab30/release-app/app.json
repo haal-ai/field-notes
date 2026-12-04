@@ -1,0 +1,30 @@
+{
+  "name": "do-tank-release-lab",
+  "displayName": "Do tank — Release Lab",
+  "version": "0.1.0",
+  "description": "Training example: preview and save a local draft. No model, schedule or external publication.",
+  "author": "Do tank 2027",
+  "backend": {
+    "hooks": {
+      "routes": "backend.routes:register_routes"
+    }
+  },
+  "ui": {
+    "entry": "index.mjs",
+    "pages": [
+      {
+        "route": "/apps/do-tank-release-lab",
+        "label": "Release Lab",
+        "icon": "FileText"
+      }
+    ]
+  },
+  "permissions": {
+    "api": [
+      "/api/apps/do-tank-release-lab/"
+    ],
+    "storage": true,
+    "network": false,
+    "cron": false
+  }
+}

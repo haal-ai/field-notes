@@ -1,0 +1,1900 @@
+{
+  "schema": 1,
+  "title": "Do tank 2027",
+  "published": "2026-12-04",
+  "lessons": [
+    {
+      "number": 101,
+      "title": "Suivre une demande d’inférence de bout en bout",
+      "objective": "Retracer une requête depuis Kiro Crew jusqu’au modèle et à la réponse, en situant les composants logiciels et physiques.",
+      "revision": "2026-12-03-r5-voix-narrative-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/101/index.html",
+      "transcript": "courses/101/texte-et-sources.md",
+      "seconds": 1560.079623,
+      "prerequisites": [],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 102,
+      "title": "Ce qu’un modèle fait avec le texte",
+      "objective": "Distinguer ce qui vient des paramètres, du contexte et du choix des tokens.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/102/index.html",
+      "transcript": "courses/102/texte-et-sources.md",
+      "seconds": 1384.23979,
+      "prerequisites": [
+        101
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 103,
+      "title": "Préparer une demande claire pour l’agent",
+      "objective": "Écrire une demande avec un résultat attendu, le bon contexte, des limites et des critères vérifiables.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/103/index.html",
+      "transcript": "courses/103/texte-et-sources.md",
+      "seconds": 1343.859667,
+      "prerequisites": [
+        102
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 104,
+      "title": "Travailler avec un agent dans Kiro Crew",
+      "objective": "Distinguer interface, moteur d’agent, modèle et outils ; lire une action et son résultat.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/104/index.html",
+      "transcript": "courses/104/texte-et-sources.md",
+      "seconds": 1329.979457,
+      "prerequisites": [
+        103
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 105,
+      "title": "Faire une petite modification et la vérifier",
+      "objective": "Relier un besoin à une modification limitée, à un diff et à des résultats de tests.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/105/index.html",
+      "transcript": "courses/105/texte-et-sources.md",
+      "seconds": 1271.599749,
+      "prerequisites": [
+        104
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 106,
+      "title": "Reconnaître un résultat utile et ses limites",
+      "objective": "Évaluer une petite tâche assistée par IA avec des critères explicites et des mesures que l’on peut expliquer.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/106/index.html",
+      "transcript": "courses/106/texte-et-sources.md",
+      "seconds": 1403.739748,
+      "prerequisites": [
+        105
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 201,
+      "title": "Ouvrir un Transformer : des vecteurs aux logits",
+      "objective": "Suivre les dimensions et les opérations d’un bloc, puis distinguer ce calcul du choix du prochain token.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/201/index.html",
+      "transcript": "courses/201/texte-et-sources.md",
+      "seconds": 1442.539791,
+      "prerequisites": [
+        102
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 202,
+      "title": "Prefill, decode et états conservés",
+      "objective": "Tracer une génération causale et calculer un budget de KV cache sous des hypothèses explicites.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/202/index.html",
+      "transcript": "courses/202/texte-et-sources.md",
+      "seconds": 1385.879832,
+      "prerequisites": [
+        201
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 203,
+      "title": "Faire tenir le modèle et alimenter le calcul",
+      "objective": "Calculer un budget mémoire sous hypothèses, distinguer capacité et débit, puis diagnostiquer une limite de calcul ou de transfert.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/203/index.html",
+      "transcript": "courses/203/texte-et-sources.md",
+      "seconds": 1415.099582,
+      "prerequisites": [
+        202
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 204,
+      "title": "Servir plusieurs demandes : vLLM et SGLang",
+      "objective": "Expliquer batching, allocation de cache et admission, puis choisir les mesures et vérifications d’un service d’inférence.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/204/index.html",
+      "transcript": "courses/204/texte-et-sources.md",
+      "seconds": 1394.219749,
+      "prerequisites": [
+        202,
+        203
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 205,
+      "title": "Du GPU au rack et au data center",
+      "objective": "Relier la répartition du calcul à une topologie de machines et à ses contraintes physiques, sans confondre capacités additionnées et service rendu.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/205/index.html",
+      "transcript": "courses/205/texte-et-sources.md",
+      "seconds": 1418.91954,
+      "prerequisites": [
+        203,
+        204
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 206,
+      "title": "Harness, contexte, mémoire, MCP et ACP",
+      "objective": "Distinguer les responsabilités de la surface, du harness, du modèle et des outils, puis suivre une action avec son contexte et ses contrôles.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/206/index.html",
+      "transcript": "courses/206/texte-et-sources.md",
+      "seconds": 1420.619707,
+      "prerequisites": [
+        104
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 207,
+      "title": "Mesurer avant de conclure",
+      "objective": "Préparer une comparaison reproductible et formuler une conclusion adaptée aux cas, aux répétitions et aux limites des mesures.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/207/index.html",
+      "transcript": "courses/207/texte-et-sources.md",
+      "seconds": 1362.159458,
+      "prerequisites": [
+        106
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 208,
+      "title": "Efficacité : résultats utiles, énergie et eau",
+      "objective": "Lire une mesure de ressources, construire un protocole comparable et calculer la consommation par résultat accepté sans masquer la consommation totale.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/208/index.html",
+      "transcript": "courses/208/texte-et-sources.md",
+      "seconds": 1401.959708,
+      "prerequisites": [
+        203,
+        207
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 209,
+      "title": "Réseaux : faire communiquer accélérateurs et serveurs",
+      "objective": "Calculer une borne de transfert, distinguer débit et latence, puis relier une opération collective à la topologie qui la transporte.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/209/index.html",
+      "transcript": "courses/209/texte-et-sources.md",
+      "seconds": 1420.379707,
+      "prerequisites": [
+        205
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 210,
+      "title": "MCP, ACP et A2A : qui parle à qui ?",
+      "objective": "Dessiner les échanges d’un workflow, choisir le contrat adapté et préparer des tests de compatibilité sans confondre connexion et permission.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/210/index.html",
+      "transcript": "courses/210/texte-et-sources.md",
+      "seconds": 1444.1796239999999,
+      "prerequisites": [
+        206
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 301,
+      "title": "SDD : de l’intention aux critères d’acceptation",
+      "objective": "Conduire une modification avec une spec courte, des critères observables et des preuves de vérification, dans Kiro Crew ou avec un autre agent compatible.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/301/index.html",
+      "transcript": "courses/301/texte-et-sources.md",
+      "seconds": 1308.6796669999999,
+      "prerequisites": [
+        105,
+        206,
+        207
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 302,
+      "title": "Tester, revoir et déboguer avec des agents",
+      "objective": "Préparer des contrôles qui trouvent des erreurs différentes, diagnostiquer un écart et relier une correction aux preuves qui la soutiennent.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/302/index.html",
+      "transcript": "courses/302/texte-et-sources.md",
+      "seconds": 1330.699708,
+      "prerequisites": [
+        105,
+        207
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 303,
+      "title": "Donner aux agents des preuves et des connaissances",
+      "objective": "Choisir les informations utiles à un agent, contrôler leur version et leurs droits, puis vérifier que les sources soutiennent réellement les affirmations.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/303/index.html",
+      "transcript": "courses/303/texte-et-sources.md",
+      "seconds": 1292.439666,
+      "prerequisites": [
+        201,
+        206
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 304,
+      "title": "Bots, schedules et coordination de travaux",
+      "objective": "Définir un bot borné, ses déclenchements, ses preuves et sa reprise, puis préparer un essai sans confondre activité et résultat utile.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/304/index.html",
+      "transcript": "courses/304/texte-et-sources.md",
+      "seconds": 1312.459833,
+      "prerequisites": [
+        206,
+        207
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 305,
+      "title": "Construire une application Kiro Crew et garder des interfaces ouvertes",
+      "objective": "Construire une fonction utile avec une interface, un backend vérifiable et un cœur réutilisable hors de Kiro Crew.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/305/index.html",
+      "transcript": "courses/305/texte-et-sources.md",
+      "seconds": 1296.839916,
+      "prerequisites": [
+        206,
+        304
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 306,
+      "title": "Piloter un service interne d’inférence",
+      "objective": "Préparer un pilote exploitable sur GPU internes ou loués, sans confondre démonstration technique et service qualifié.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-public-r1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/306/index.html",
+      "transcript": "courses/306/texte-et-sources.md",
+      "seconds": 1287.639833,
+      "prerequisites": [
+        204,
+        205,
+        207
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 307,
+      "title": "Déplacer le KV cache : Dynamo, caches et stockage",
+      "objective": "Comparer recalcul et restauration, identifier les bons composants et préparer un essai mesurable de cache hiérarchisé.",
+      "revision": "2026-12-03-narrative-r2-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/307/index.html",
+      "transcript": "courses/307/texte-et-sources.md",
+      "seconds": 1282.499833,
+      "prerequisites": [
+        202,
+        204,
+        205
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 308,
+      "title": "Choisir ses dépendances et préparer un repli",
+      "objective": "Construire une décision d’architecture avec une alternative testée, des critères d’admission, des responsabilités et une reprise mesurable.",
+      "revision": "2026-12-03-narrative-r2-speech-q1-publication-r1",
+      "source_date": "2026-12-03",
+      "reader": "courses/308/index.html",
+      "transcript": "courses/308/texte-et-sources.md",
+      "seconds": 1311.959874,
+      "prerequisites": [
+        106,
+        207,
+        306
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-03"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 401,
+      "title": "Veille : accélérateurs, mémoire, interconnexions et data centers",
+      "objective": "Comprendre ce qu’une nouvelle technologie change dans une architecture, au-delà d’un nom de produit.",
+      "revision": "2026-12-04-r1-speech-q1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/401/index.html",
+      "transcript": "courses/401/texte-et-sources.md",
+      "seconds": 1363.059749,
+      "prerequisites": [
+        205
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 402,
+      "title": "Veille : capacité des modèles et calcul récurrent",
+      "objective": "Lire une architecture nouvelle sans confondre paramètres, calcul actif, précision et qualité utile.",
+      "revision": "2026-12-04-r1-speech-q1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/402/index.html",
+      "transcript": "courses/402/texte-et-sources.md",
+      "seconds": 1280.479665,
+      "prerequisites": [
+        201,
+        202
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 403,
+      "title": "Veille : Colibri et l’inférence de grands modèles hors GPU",
+      "objective": "Évaluer chargement d’experts, matériel requis et délai acceptable à partir des essais disponibles.",
+      "revision": "2026-12-04-r1-speech-q1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/403/index.html",
+      "transcript": "courses/403/texte-et-sources.md",
+      "seconds": 1240.399625,
+      "prerequisites": [
+        203,
+        402
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 404,
+      "title": "Veille : attention et optimisations du serving",
+      "objective": "Analyser un résultat de recherche puis ses conditions de déploiement.",
+      "revision": "2026-12-04-r1-speech-q1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/404/index.html",
+      "transcript": "courses/404/texte-et-sources.md",
+      "seconds": 1305.439624,
+      "prerequisites": [
+        201,
+        204
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 405,
+      "title": "Recherche : associer LLM, tests et preuves",
+      "objective": "Comprendre ce qu’une preuve apporte et ce que ses hypothèses ne couvrent pas.",
+      "revision": "2026-12-04-r1-visual-v1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/405/index.html",
+      "transcript": "courses/405/texte-et-sources.md",
+      "seconds": 1288.979708,
+      "prerequisites": [
+        201,
+        207,
+        302
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 501,
+      "title": "Infrastructures : puces, mémoire, réseaux et fournisseurs",
+      "objective": "Analyser l’offre de matériel, ses capacités livrées, ses délais et la place des fabricants, clouds et intégrateurs.",
+      "revision": "2026-12-04-r1-visual-v1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/501/index.html",
+      "transcript": "courses/501/texte-et-sources.md",
+      "seconds": 1352.539791,
+      "prerequisites": [
+        106,
+        205,
+        209
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 502,
+      "title": "Inférence : hyperscalers, clouds spécialisés et offres européennes",
+      "objective": "Comparer les services disponibles, les capacités accessibles et ce qu’une entreprise doit encore exploiter elle-même.",
+      "revision": "2026-12-04-r1-speech-q1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/502/index.html",
+      "transcript": "courses/502/texte-et-sources.md",
+      "seconds": 1365.21975,
+      "prerequisites": [
+        106,
+        204,
+        205,
+        207
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 503,
+      "title": "Modèles : offre, prix et possibilités de déploiement",
+      "objective": "Comparer modèles fermés et open weight à partir des tâches utiles, des licences, des coûts et des moyens nécessaires.",
+      "revision": "2026-12-04-r1-speech-q1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/503/index.html",
+      "transcript": "courses/503/texte-et-sources.md",
+      "seconds": 1304.459916,
+      "prerequisites": [
+        102,
+        106,
+        207
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 504,
+      "title": "Agents : usages, produits et concurrence",
+      "objective": "Comparer ce que les produits apportent aux différents utilisateurs, leur coût et leurs dépendances.",
+      "revision": "2026-12-04-r1-visual-v1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/504/index.html",
+      "transcript": "courses/504/texte-et-sources.md",
+      "seconds": 1432.619749,
+      "prerequisites": [
+        104,
+        106,
+        207,
+        210
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 505,
+      "title": "Protocoles et plateformes : que peut-on changer de fournisseur ?",
+      "objective": "Séparer interface, agent, outils, modèles et hébergement ; identifier ce que les protocoles rendent remplaçable.",
+      "revision": "2026-12-04-r1-visual-v1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/505/index.html",
+      "transcript": "courses/505/texte-et-sources.md",
+      "seconds": 1249.459791,
+      "prerequisites": [
+        210,
+        504
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 601,
+      "title": "Risques de marché : prix, contrats et dépendances",
+      "objective": "Identifier les changements commerciaux qui peuvent modifier une décision et préparer des réponses proportionnées.",
+      "revision": "2026-12-04-r1-visual-v1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/601/index.html",
+      "transcript": "courses/601/texte-et-sources.md",
+      "seconds": 1249.3198320000001,
+      "prerequisites": [
+        501,
+        502,
+        503,
+        504
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 602,
+      "title": "Risques d’exploitation et de sécurité",
+      "objective": "Repérer les risques des agents et d’un service partagé, chez un fournisseur comme en interne.",
+      "revision": "2026-12-04-r1-visual-v1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/602/index.html",
+      "transcript": "courses/602/texte-et-sources.md",
+      "seconds": 1270.879791,
+      "prerequisites": [
+        206,
+        207,
+        306
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 603,
+      "title": "Géostratégie : dépendances et scénarios 2027–2028",
+      "objective": "Distinguer les risques observés, les risques amplifiés par l’IA et les scénarios encore incertains.",
+      "revision": "2026-12-04-r1-visual-v1-public-r1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/603/index.html",
+      "transcript": "courses/603/texte-et-sources.md",
+      "seconds": 1388.139833,
+      "prerequisites": [
+        308,
+        501,
+        502,
+        503,
+        601
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    },
+    {
+      "number": 604,
+      "title": "Décider : tester, investir, louer ou préparer un repli",
+      "objective": "Construire une décision d’entreprise à partir des usages, des essais et de la situation du marché.",
+      "revision": "2026-12-04-r1-visual-v1-publication-r1",
+      "source_date": "2026-12-04",
+      "reader": "courses/604/index.html",
+      "transcript": "courses/604/texte-et-sources.md",
+      "seconds": 1258.879874,
+      "prerequisites": [
+        306,
+        601,
+        602,
+        603
+      ],
+      "has_audio": true,
+      "reviews": {
+        "technical": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "rights_privacy": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "publication": {
+          "status": "approved",
+          "date": "2026-12-04"
+        },
+        "narration": {
+          "status": "approved",
+          "date": "2026-12-04"
+        }
+      },
+      "published": "2026-12-04",
+      "edited": "2026-12-04"
+    }
+  ],
+  "files": {
+    "courses/307/index.html": "10edaa5e1b1a31cf101daa8eb94479eee98019b2e84dd9071388ca327d94307d",
+    "courses/307/texte-et-sources.md": "e207359bbba92ca22c48ef5d3db6a041ffcfd0aa680bd95343a04aa6af694966",
+    "courses/104/index.html": "3962bcf1d69cb54db43495336a837f11d764f9dde59e802b715b9ddd2975499a",
+    "courses/104/texte-et-sources.md": "0feaa2144a2be070fc9743c67c81b0e9764b96583c41e15b388f579bcb5afd3f",
+    "courses/103/index.html": "2be22746dd2ed05f9bc9cb66468cbd73718893e248e47b151e25db93b529f3c8",
+    "courses/103/texte-et-sources.md": "c5de517337315029fe04296caab704abd9d45657a234bef9a9e5aadfbfa653bd",
+    "courses/502/index.html": "fa942c70ef1dfa7a23b44ecf1c31d679e9c029e60d5f5f12b6c4692758139c62",
+    "courses/502/texte-et-sources.md": "9cdac14c950fe2f46d9a15d1ff98b28a31a2037293dd82ce74c5ca29208e4d00",
+    "courses/505/index.html": "038159033e331ad48f0b1ba37fd990f4a6de12e8e94350d3678b88b03314b06c",
+    "courses/505/texte-et-sources.md": "cc33b6e3d8265af76b056d58741e8727314d0062f4330477315066c7796dbac1",
+    "courses/102/index.html": "818daa2a1c0b70a3ac48f9a55e65ce3355d60aa2a68218a57ce397264cdff338",
+    "courses/102/texte-et-sources.md": "fea49fb5aa8bec1de42407cab4c919e9d7d80aed2bade1c90bd9d0996610270a",
+    "courses/105/index.html": "747e68375c7c705c8d75fef41cb76468d13e489702a7837d1ea728589af71794",
+    "courses/105/texte-et-sources.md": "ca4c43b24617010b6759b4ab3c04c474eaa7159af8e15ae9acdcd0faba89123e",
+    "courses/308/index.html": "223f80f8359830fe843a523f2c7b15a51b771666b7381593173162eac0166a09",
+    "courses/308/texte-et-sources.md": "e7cc5d1d4fad2b6eef0ee6b223d4812404b6255c678dd0710f5252eb7f341072",
+    "courses/301/index.html": "aaed3efb39ad2c33906c6e7b6500c83e4f2770add4d7abbc5cc2632c19696ca6",
+    "courses/301/texte-et-sources.md": "abeae035bcca79392858e238f706f16e0d45f98e303ba0b7604d0a7488fcbe09",
+    "courses/306/index.html": "14fca35e54e5b7f2465207325f49d713540515f5b077faa45f107894657612d9",
+    "courses/306/texte-et-sources.md": "6b9ce7cb93ad0b9d35e7533e7da40991a3cd3828b26b0948a101b1b7b8adb2c1",
+    "courses/504/index.html": "4e2fde73512d54dbc8c0540a9e74218d219a77810b88dab7d27da5588a2088e8",
+    "courses/504/texte-et-sources.md": "d0ed2bd6aa049ee2cc1327af1edb675f8a8b610940176ba21360600e8b9dcd50",
+    "courses/503/index.html": "7576a10d2fa40cdd29de05836879fdee7f3c6caba87887e7641acdb839c3ced9",
+    "courses/503/texte-et-sources.md": "4be06342e8cdc9b6f55e6745fa0915bcd7b44c5895c49df4f3568b090bc6e330",
+    "courses/210/index.html": "05cbf5223c62bfc137d6deeec3543a44c129251842450bc6eb97f5bd91d1393b",
+    "courses/210/texte-et-sources.md": "07a325bd719e9dd343668fab3d6119a1a4803912df8f04847ab6be809be5ec3b",
+    "courses/401/index.html": "939439fd4847254201a727ff632cd9a6d67f6d33eda864edb7abed217bdbd64c",
+    "courses/401/texte-et-sources.md": "450386a93a8ce7cf8059c2cfb4b532dff3a32174024ba91ec20c91a53e00af8c",
+    "courses/602/index.html": "511b6db6993c010ddc15c96cc57a3763ff783eeb8a6be2b6f63a3252afbd2e12",
+    "courses/602/texte-et-sources.md": "db1443ab4e96960ecb71112b0e8818716083aae2d624a57f5a79fae6d7b5253f",
+    "courses/204/index.html": "a96a6cb0770023c236829921c9ef961e5d748cdd66ad40d5e29ca8aba1ce6b53",
+    "courses/204/texte-et-sources.md": "3118b37858426a2aacc6e1e7d8c8813af5c85f36e5de5b2df451842e6eeb1399",
+    "courses/203/index.html": "b73fd0833e8d460b6bcecc1aabf2aa06b6209658b374c89d9a3d0fc08c4407ac",
+    "courses/203/texte-et-sources.md": "0d2ccb111dfb321d5bfd52d4549806d4b4ed8eba7cd1d50d881d945e74a3e30f",
+    "courses/604/index.html": "1c848525e6e084651d6704224207b57ea5e0d20705cb9447b5e23aff28036f01",
+    "courses/604/texte-et-sources.md": "d3b0f33ed4797e3a4bbc99e3e3c71da07fc2ac49ac82fc6aafbc40e6a64eae9a",
+    "courses/603/index.html": "9fa5c11ca420737748b9bd7571ccff030776631193ca3c203cd8e277175f2080",
+    "courses/603/texte-et-sources.md": "526baa01c819612371cb661c5a10ed492be8f61a16ab0971fa6722b931cf6d2f",
+    "courses/202/index.html": "a812b3edb766ff8d2cde4eae074ec04ec994290bb8520a56150e98affd356628",
+    "courses/202/texte-et-sources.md": "9fe5128bfd39fd42d5ddaa4b9cd2d752569a6c18c5acc91545b4035d7a3d1287",
+    "courses/205/index.html": "bf12c6262652a520d1f809ba4a39b2b9eae47f4252f7250f1b6c8498cdb2096e",
+    "courses/205/texte-et-sources.md": "6e7a1475b6f51840a9d0051c49b1b3d7417c308edcc3382898b7a11844523b68",
+    "courses/501/index.html": "2b42996efac13f1786983e39ec81e622ead8406b2b09163d46cdedd1d6d1daeb",
+    "courses/501/texte-et-sources.md": "7ce1b72770f56bfbef272a7d4b2e56d8c86ea55aab32b92b4d95f9f0152015f6",
+    "courses/303/index.html": "ea795aba55427610a43cde587eee414dceaf4019b924155c91cb6369b7d780fe",
+    "courses/303/texte-et-sources.md": "cea2233eec16b870e242bf18555d7345818d32969eb7361095b9715001535a3a",
+    "courses/304/index.html": "b083048fef88618d3098c9e218fa0ac4bd5641b5c298bed4a20269e18fb3a3d2",
+    "courses/304/texte-et-sources.md": "deb94b978c893d4f933cdce78f62d2d483a592f84b359ff80cfe9f821a26d0f2",
+    "courses/106/index.html": "7a55c746b8449eafa86e6c7657fd580b4480ddae43f7a188e25c71dca7c85682",
+    "courses/106/texte-et-sources.md": "6b8463f161c0cd97aa1aad8a815d58c48c93bfc680ad4a5f290b27ebcc075449",
+    "courses/101/index.html": "f91998d49df055925d68bc1bbe50ada9353436346ffb50763a692208b1fe6720",
+    "courses/101/texte-et-sources.md": "287536440a7ebfe1308bb74e0c1f07deb0029792a9101a1654cfa6dad1d17d86",
+    "courses/305/index.html": "2177c7919326b399d1721d2db3803d8e08f10ad65f66540d26a132330bcce954",
+    "courses/305/texte-et-sources.md": "acca848a27479116cdbb6ffe67d6f93c1fda6a82535434ae96c9ebfe70a6bfcf",
+    "courses/302/index.html": "f606714e7c08872bef2246bf683d379fffdbd2408364bf641d7682208c567314",
+    "courses/302/texte-et-sources.md": "5d6f0d6a4b02dad302a5129d088b202a11d6ac17923d7f2a98db57d9ec97467b",
+    "courses/209/index.html": "95776d844d099e4ad7f335cefef375ce544b67c8332a30545a33b0362bf0c88b",
+    "courses/209/texte-et-sources.md": "0a13ebb454d6a265cf6786088e748e42d90bf616b2598e38cd65b8f799dd89ef",
+    "courses/207/index.html": "395b33de765803918ecfb6bc96c720ea9be2a35c12895b3212d1bbcd76761d8a",
+    "courses/207/texte-et-sources.md": "15a87204c0c54926c8a1a736ab499e23fd5e15df29cfb88c1637e5cf32961d46",
+    "courses/405/index.html": "b3274922db7c41fe1b248bd46fa004841a9173422cbaa097e1e722a54e10ee98",
+    "courses/405/texte-et-sources.md": "92126a19c71c758a1f1ca6a974556605730665ce65e2196b19a774198ceba10b",
+    "courses/402/index.html": "e0ab72ea0fad12db1c523dbacf73244ef9d79046506f01c601cb14b6dea17a2e",
+    "courses/402/texte-et-sources.md": "4708912e675efbe1e345472403354fab3f50095a26348258b584c5959f7e554e",
+    "courses/601/index.html": "4c59b11051ced39913791572090f0364664b424403cca9e9e8b75d579091498a",
+    "courses/601/texte-et-sources.md": "2a4ebf44adec0a493a62e2b87b226e53df91e4ff5a68aed5055bdcb3ad82199a",
+    "courses/206/index.html": "667aeb6f50658f6bda9e7c454d2888dd1de37984bd5c456f98f8ac38c048da49",
+    "courses/206/texte-et-sources.md": "bb6b20a7ed0b758aa625b2061038a15cac944089628809926518f0fa2b21f367",
+    "courses/201/index.html": "6924d16823725744e4d717144dc5e0d1acc86aa4a6ac0f11ceb8a5029cc71d8c",
+    "courses/201/texte-et-sources.md": "5e434ae92e6f63a17dff0becfcee6afadb443f6917a785adffb9f33779368c88",
+    "courses/208/index.html": "af56d1e22990975cb3eb9096c2acf11dc3a03315821c56064985dd96c0b93ecb",
+    "courses/208/texte-et-sources.md": "18b6e3db2814bb8f4b584f34853443cdb39bbb6c5884b2a76ac3df267d289f33",
+    "courses/403/index.html": "893e1fd3be6cbf3922275775d1ff4f59403c95f718b9e421a77186f1ec313941",
+    "courses/403/texte-et-sources.md": "66fb2bacd75a7f2331d5cfe723ad9e78cba41f15fb28126a64df2982e4a2abbf",
+    "courses/404/index.html": "1b9cee134cf924f1906faf27ddba4838387be59a6b64871b429c77dce2512f3a",
+    "courses/404/texte-et-sources.md": "22d2fe2d2385e8ad798b8a2aeb944bdb9ea3178d6a4cf8bce482f47fdb28fc25",
+    "courses/404/audio/02-ff7e7f8cf918.mp3": "ff7e7f8cf91891200fd20584cf67044536da544983219978bb4ac2344a4ec89a",
+    "courses/404/audio/07-a1681fac5a88.mp3": "a1681fac5a8867ef3849c11586882c8b1ef9e9f42e7f00ee3535cf8765b3c7ff",
+    "courses/404/audio/05-7255591b992d.mp3": "7255591b992d9cf1f35de6ee458cef2ef47fde747cf73d4e28f679127a52cdfe",
+    "courses/404/audio/03-8a6c70e7b13e.mp3": "8a6c70e7b13e0881d6b3308718664663f9b7cdb8bf08f06558484af7b32627c9",
+    "courses/404/audio/09-63fb075e0534.mp3": "63fb075e0534a28fd6e2ea7e9c07a7e0b3a803ea3658d2a208ee74211f017c4e",
+    "courses/404/audio/01-aa52a24cd17d.mp3": "aa52a24cd17db81fca7a12e1e3d7c17ef0c81886ce318b0d42e653a7dc178286",
+    "courses/404/audio/10-6a617b12584f.mp3": "6a617b12584f4baa9a016fc0ab59e22fd8f4d9daea36cf957d2e728aa4ec36c6",
+    "courses/404/audio/08-80edfcbe8622.mp3": "80edfcbe862228493057a767efd0eb31613c2889f9590dcf07f3cdc703e3fd3f",
+    "courses/404/audio/06-d38c1988f0e8.mp3": "d38c1988f0e8e4072c987b4ab8565436c9c3b4bcd656356d5d972d3e725f172b",
+    "courses/404/audio/04-87a8b6efec16.mp3": "87a8b6efec16fb5505cb280d04ec569fdb564ba447274d588e9fb2b7c817d8fc",
+    "courses/403/audio/07-4bb83a47ba47.mp3": "4bb83a47ba4789c480c4f42ca03eb93ebed65efd341092e96e9058980d6c690d",
+    "courses/403/audio/04-b20a806507dd.mp3": "b20a806507ddaa3eae37b8bf082d136e234040a862ca313ef86266e190798c7d",
+    "courses/403/audio/05-5444d1ecfa69.mp3": "5444d1ecfa6974ebe41be2a28d9c66f27b9921b03c87668abacd2041bf7100b1",
+    "courses/403/audio/06-13b239bc6a01.mp3": "13b239bc6a014cf3d03147c8a5f3ad312927e1d195d8ff837a4ffedc6213d853",
+    "courses/403/audio/09-cf174dfd8195.mp3": "cf174dfd8195f52ecde203cdadecd5a1a8f0197be712a8650cc39d1ef304a48f",
+    "courses/403/audio/02-c474b872f84e.mp3": "c474b872f84edbdfce4a8e1553ad9dc1a70b0b6540a00dc5f7a628fa0dbb2f03",
+    "courses/403/audio/03-04e018c5b6f1.mp3": "04e018c5b6f18d136c69f18840905ace5bae06078df6cf6271dfe047d0606350",
+    "courses/403/audio/01-0b623a3f3a94.mp3": "0b623a3f3a94ac002c170e960b971bfab3cfa4f59fccbe1bfa6afce140b7940c",
+    "courses/403/audio/08-73a4336f0a20.mp3": "73a4336f0a20e291ca977323924c6ecdc9a2e9e3eda3e97f12bd673c50a1044f",
+    "courses/403/audio/10-bb0e06829218.mp3": "bb0e0682921875ce6463c464a20fbdbd8a6f5cd0937e0c7bfae518e073db5bd0",
+    "courses/208/audio/03-0e38ff1b9a9c.mp3": "0e38ff1b9a9c731c4b58076c507f2e9ca0a8508ae7440f58485ecc1bceede168",
+    "courses/208/audio/10-5db7a63b91d6.mp3": "5db7a63b91d65d58465e61c5b172ca5b2abbb95a1b64dd71ae941d2c4cb27f23",
+    "courses/208/audio/11-28a233ef48ae.mp3": "28a233ef48ae433189957b73b4830262bb84fd55540764a37913738daae5f3d0",
+    "courses/208/audio/07-e57259c0e2c8.mp3": "e57259c0e2c84b72597f5a8465d31b2cbc26dceaab35eba4a7aa9529af06092b",
+    "courses/208/audio/05-287e7af9a9b3.mp3": "287e7af9a9b3ab11fcd14504a4e1bdfe8e70ca324564dd3629ebb3ee11382e55",
+    "courses/208/audio/04-348a24410a9f.mp3": "348a24410a9f45013c4540748107df3baaacfce6ad17fb8354cbb3e03b0a7948",
+    "courses/208/audio/01-6f7dae04a8ef.mp3": "6f7dae04a8efb6272d0369ceef768a28ac56774ac1e84b705ac98ae39b2ac813",
+    "courses/208/audio/09-f79a28dc5e82.mp3": "f79a28dc5e823b5b51d79cc55046bc76e5a55811f4a91f6b9fdce8d4bc4551d4",
+    "courses/208/audio/02-c1965a5b5d76.mp3": "c1965a5b5d769010c6c1415d69f19c368f41056a611a2df525d5757029251e9d",
+    "courses/208/audio/08-51685af73f0c.mp3": "51685af73f0c19b67591c2a41d8620766c9771ec0a2ce64edbebb1c11c746007",
+    "courses/208/audio/12-611fa0591a9d.mp3": "611fa0591a9dbb8f83ff0c4f6a792224b55a7e108f8c840a740999d594a04869",
+    "courses/208/audio/06-cd5ef2a40632.mp3": "cd5ef2a40632f9898b8f79bfee3abeb57969b2b71d6cf239e2a7c41d65d8b932",
+    "courses/201/audio/10-9ded5fd0adad.mp3": "9ded5fd0adadae8c02254c07c9275d5d03b9fbbd533ba2e4c36682eb11ac81cc",
+    "courses/201/audio/01-248f22361102.mp3": "248f22361102b725926f6dc30c14792cbc3dd5243a3714aa4c0b92a53d966e49",
+    "courses/201/audio/03-665b25c8ffe6.mp3": "665b25c8ffe6c33cf73248cb23b931e9d035467ceb0689ae122ce67327e87a0f",
+    "courses/201/audio/07-852b15eb4b0f.mp3": "852b15eb4b0feca01f974f5bdd4a24a7f21aec7fd47cf51183427fd18ced6c2d",
+    "courses/201/audio/08-f92092b976f4.mp3": "f92092b976f413e575e53868f9c7d9e9d4394fd1aa3d3b4c4fb0120f5f0f78d2",
+    "courses/201/audio/09-cc852bd3a68d.mp3": "cc852bd3a68debf878aba33b0c3d022d866dd70a4c387bcfd1f5e42d05816d3e",
+    "courses/201/audio/11-3ce8ac311afd.mp3": "3ce8ac311afd6304a43bff9569d738756584b14fec3e6d0ade3312e158d36b9d",
+    "courses/201/audio/04-3ddd5a1e5746.mp3": "3ddd5a1e574638e691646f0073733bc29e62e25bbcb2a079d40672bacb75f938",
+    "courses/201/audio/02-7a1cc36a411e.mp3": "7a1cc36a411eacf59a0715a97489898cc80b164d236d4db71024c306c2cae570",
+    "courses/201/audio/06-2733e3153551.mp3": "2733e31535517c1df4d717e4d98c9372cdc7eb5c164736bd7b941a540990a447",
+    "courses/201/audio/12-6a64a70c5b83.mp3": "6a64a70c5b8353e9afe09f113b3806df878ee285c24143901fe9d12bb679f432",
+    "courses/201/audio/05-b0326c5f9444.mp3": "b0326c5f944461b414c544ea7c8933f3bfb4532547e2a353fdb5870f82ab4879",
+    "courses/206/audio/10-543da4049cc5.mp3": "543da4049cc5370bfa3906aee3fef951295e25591ab0e089cf6bcd8714480c4f",
+    "courses/206/audio/12-bd4b2895ea9a.mp3": "bd4b2895ea9a9dd948e89c7fe60ae87704687209758da7604097c58f0377d529",
+    "courses/206/audio/04-a9d6845b0361.mp3": "a9d6845b0361dc0ec721ffd558856b5b64f9ffd1da15c90c10d24b9b59ea659e",
+    "courses/206/audio/07-d51848a7aea2.mp3": "d51848a7aea24a20ab31a9615cffd44e5d1d8a18881f886f5434dd9edaf8e55e",
+    "courses/206/audio/01-072bde70ac80.mp3": "072bde70ac800823d57277181e005484313ea6178bc9b98fb631f4b188c4138d",
+    "courses/206/audio/05-c5f4f31f75e3.mp3": "c5f4f31f75e3fa7e8468ff07b7746452df75c15bdae8d1faf0315a21ea9f00fc",
+    "courses/206/audio/11-eed5fff45039.mp3": "eed5fff4503933c179c03d84dd1dc0410e5d329dafca9773a48f1e84c1b643ea",
+    "courses/206/audio/08-2452c6986b76.mp3": "2452c6986b7603c384d0bc6d18ad352d1f1f7b73fc58968a5ea4e400a2cbe4a4",
+    "courses/206/audio/06-f9f97b4bf999.mp3": "f9f97b4bf9997f7c676fc1b39cb03db6c1b9d10b52a4ff0d5f7f3bce7cca381c",
+    "courses/206/audio/09-82ef494832dd.mp3": "82ef494832ddfefab67e8b8da9de5ae8a6442c396986a9a158d1d41bb9f26e34",
+    "courses/206/audio/02-658d9196ff0a.mp3": "658d9196ff0a78bd80e968a92b40e0434221abbf0d99988871e24c837f31a54f",
+    "courses/206/audio/03-1538612f0c2c.mp3": "1538612f0c2c1deee752500a310cd676050f4ed5b21cfb7058d6f64cdafd6a47",
+    "courses/601/audio/09-7ef5439eca21.mp3": "7ef5439eca21a212cd03f9462c251ea74aad2058e992cfb9662919798964a16a",
+    "courses/601/audio/06-548e4d4fd32c.mp3": "548e4d4fd32cace7d416369d378c9f970104ce49e5e9437b54750343474c035f",
+    "courses/601/audio/01-6d1489fba28b.mp3": "6d1489fba28b777af0a7775e392a5e6ec1204be86dfb96267b68c63ef78a231d",
+    "courses/601/audio/02-efe79a0046b0.mp3": "efe79a0046b08f63b78dd91f9feb1e6ae555e660d927e11911630f584450aa7b",
+    "courses/601/audio/05-582daa4ad424.mp3": "582daa4ad4247a5922d135a345dd9a392db0bc2004cfb9c1d1353b97dc47143b",
+    "courses/601/audio/10-d74c3a979290.mp3": "d74c3a979290ace55497fbdb140a13b0dae056ddf9dc4402aa31da6de469b300",
+    "courses/601/audio/03-0e1a1ab53244.mp3": "0e1a1ab53244088a2c88d95450d196bce1cd885d6ffe2f7a8d5e948ff72359c7",
+    "courses/601/audio/08-c1361b22db68.mp3": "c1361b22db6814bf2dc4063169ae8b9e89e1b60ac3789723eab7bf3509fbe6b9",
+    "courses/601/audio/04-aff312869ce8.mp3": "aff312869ce8ab53ae888554c77a891d1f23f976587ba847e476811e26c0fc3b",
+    "courses/601/audio/07-500c236c76e7.mp3": "500c236c76e7490998f2016f4551cd18b846b488793c0195a32765780795e3f1",
+    "courses/402/audio/05-351f923b5010.mp3": "351f923b5010a443c29ec1d08045207b0688d6102f3fe1eb261a926f9177fb8d",
+    "courses/402/audio/09-d779cda24e9a.mp3": "d779cda24e9aea704c5627d7b2f3a4a2d5b4aa6279d3f157d39c5c0d4913d7bb",
+    "courses/402/audio/06-b7d352c7731c.mp3": "b7d352c7731c6923347ae63b749cb3f713b8e4d2512289ce7859f8dc27f3971c",
+    "courses/402/audio/01-355752ce4d59.mp3": "355752ce4d59051cddd3757d8ee6c3fe8454a9cbee20f201cb57edb70b3db531",
+    "courses/402/audio/08-25141bcec97b.mp3": "25141bcec97bef167def89b7a6bf6504707791633267f4cd3ca2650f11ed53a3",
+    "courses/402/audio/04-02f347240dc7.mp3": "02f347240dc7bd69b13135d558997fea83c28e952d457133955f5115572cfe85",
+    "courses/402/audio/07-37cb1e5ecbf8.mp3": "37cb1e5ecbf8ead5c6146e2b04abd67fc94eeab7e44a09bffc5ae83a97744ea4",
+    "courses/402/audio/10-d586da3072a1.mp3": "d586da3072a1f727fa750ef73746a0009e5eda5a9c5d77072018eedd3abd1664",
+    "courses/402/audio/02-e705795f08d7.mp3": "e705795f08d723894edda89b642424d5b397c9d1c7c7fdd455eb6fe18ae9a0c0",
+    "courses/402/audio/03-a2081f321bd1.mp3": "a2081f321bd166bc082df372132ca0fda427bed6d9afb6733450f19c0c20cc1c",
+    "courses/405/audio/04-6c6d1cdac942.mp3": "6c6d1cdac942e118b37763c281fee1c3e848a53fe5bd673188526b153b52be1a",
+    "courses/405/audio/02-3612a93c5217.mp3": "3612a93c5217c84a0dfa0c4487c046bfb6fc025d4740b8d41f8c286fafb4ab9b",
+    "courses/405/audio/03-fa472c5c6d51.mp3": "fa472c5c6d51870d2a7b95c714113bae448e065a4b04901497ada51e4d3210f6",
+    "courses/405/audio/01-a71776debb01.mp3": "a71776debb0119fd8ca14d8dfa0957153daaca1d1d1156fb688cbfa87e2151e3",
+    "courses/405/audio/10-223f2deefbf6.mp3": "223f2deefbf65435f1f9c7b0e24b18eefffd799455cf8ebff10ac8052f3c4433",
+    "courses/405/audio/06-0c971538a10f.mp3": "0c971538a10f6039bd4204967e712bdc6d9acf837fe00ef95d611a2dbc631975",
+    "courses/405/audio/07-cfc59c7545d0.mp3": "cfc59c7545d06535c045aebba0703772d728d2afab70fe887749ca0d2ac71d8c",
+    "courses/405/audio/08-bde71bd093c2.mp3": "bde71bd093c2af350feec9baf74cf54309266b18a9956328dacc8969530d043a",
+    "courses/405/audio/05-8561d99bea8e.mp3": "8561d99bea8efb6074a1c6c5c560c0efb3cb205f83d1ba992e8bf143525c0b93",
+    "courses/405/audio/09-93a44e29e55f.mp3": "93a44e29e55fa943435371508a11ce7c1b94a5a9afea453ce04b41c5f620dd72",
+    "courses/207/audio/09-99b9c0590509.mp3": "99b9c0590509eecb9b8b661da5c93c89e2f84011f1e81a51d245278bcac66122",
+    "courses/207/audio/01-b5e77ba10e56.mp3": "b5e77ba10e569bc5685a3f7b62f5496bd353b4c456d2a92d9c566cfe545b90e4",
+    "courses/207/audio/02-59788af4bb47.mp3": "59788af4bb4734407470ce5b35f05e896adfd9eb77728e27b0fb5fe25e77e67d",
+    "courses/207/audio/05-e899b8c5256c.mp3": "e899b8c5256c96fce4c2988fcae00900ccf2b7960bb76f449a1b1ddcc6ab8ec2",
+    "courses/207/audio/12-b4917e066c06.mp3": "b4917e066c06fb7cdcbdca3a43ab899d2fb9e8a8694adacb1e384f44948eadc9",
+    "courses/207/audio/11-1824ce3a6305.mp3": "1824ce3a63053018dda6145fe582cf561c035769523185623f64e804a75a8714",
+    "courses/207/audio/04-c393a7875857.mp3": "c393a78758571633aeb9cbac20c9dd64e9faebb2598bf4d68aa715c064744bd1",
+    "courses/207/audio/07-6be39e0e9d7f.mp3": "6be39e0e9d7fe73b2f8572aae53a6b51e580cb5b56d13766febef33c7e747288",
+    "courses/207/audio/06-750570a1dd8d.mp3": "750570a1dd8dd1345f9dffcbfa6ff8bcd6fb22dd8eca5ea740827d20ae2e8fa4",
+    "courses/207/audio/10-dada5a06e1e5.mp3": "dada5a06e1e512ea75a1ce0fb1e6182d9462338ecf7f5da31d2f50c62546b3a4",
+    "courses/207/audio/03-f68d70c465fd.mp3": "f68d70c465fd7d040e5a6405dc38ed3be2b1f492fd1d37ea82adf19631082e30",
+    "courses/207/audio/08-d02864bc6861.mp3": "d02864bc68617ef670f0b49b205eb33de0db8b0bd4045276b612c9f46b05ea02",
+    "courses/209/audio/05-81747d6be9d5.mp3": "81747d6be9d5f418183109826621990883a60319dab10d3fd3dd5f806121f1d9",
+    "courses/209/audio/02-fa397acc2d59.mp3": "fa397acc2d59092f2db18e86922146cc13a59663533158f7015dbc63ee5fc805",
+    "courses/209/audio/07-5ab13f8e5810.mp3": "5ab13f8e5810a7c564cb9f7386d9ed1b8c1391f2bb9baf47d2a9aab2869d8b64",
+    "courses/209/audio/04-4b72d8e632f6.mp3": "4b72d8e632f6176fa9ebc09853c3cf875225d273ce84d1710b8761fd7dfec9f7",
+    "courses/209/audio/10-7c496f7781a7.mp3": "7c496f7781a7171cbc1ae295be8bbfae65b7a607afd4738d71f062ba7f81d1db",
+    "courses/209/audio/09-b05d5de09791.mp3": "b05d5de097919c560d6be1e46b3448626b1fbe4b90583e27483ac3d65729d951",
+    "courses/209/audio/06-f80dc4b8fc50.mp3": "f80dc4b8fc50028e96970c60e2d29e6994e1794023ac66926da81ddf83b7a01e",
+    "courses/209/audio/12-d88dcf81cff4.mp3": "d88dcf81cff4ca9a69c4699570edcea4204df2bc3e3cfa4417c532bd7ad66641",
+    "courses/209/audio/03-a6e2ca5cee80.mp3": "a6e2ca5cee80e3ee60fe6263bc2d2efc9739f9ab47f9bfec86cf6fd488bf34d4",
+    "courses/209/audio/11-dbaac51d93f8.mp3": "dbaac51d93f80c4956ee67b79936e08c65bf1192aa169dc7eebcff01e56696ab",
+    "courses/209/audio/01-06f107696608.mp3": "06f1076966087e11fbacd6d7430e792e9de6ad5f97768fcebf8f91f3cc2cc2ec",
+    "courses/209/audio/08-cd374a7ac77f.mp3": "cd374a7ac77f8ce9d862bd71279e7655938ac5045ec1f3392712db325325629f",
+    "courses/302/audio/06-de951e421e1b.mp3": "de951e421e1be1e4d95d7e0d0d7b33d9eab7aa7d324a15e649ed935cc4c30d33",
+    "courses/302/audio/08-af11a9255718.mp3": "af11a92557186af872e4b76895ecc2f94777dadb9bab89cbdb67460894a93947",
+    "courses/302/audio/01-e9eba7a9ab74.mp3": "e9eba7a9ab74f8c14a13d36e57731b5f30f22307dfa62b2b564962b284032dd2",
+    "courses/302/audio/04-7e24da99a9a5.mp3": "7e24da99a9a56a74ffe0d3ebec2ff36e4a763b59263a986529adb04bb1490c01",
+    "courses/302/audio/02-49cdb33ea940.mp3": "49cdb33ea9409edbbe47d7bb8864b9a16f24be26971cdc17918db057ab616bbe",
+    "courses/302/audio/03-6c390a4def0a.mp3": "6c390a4def0a99fce1f83b7535fb9e2324cd01b6996b57dcabfae44d621150af",
+    "courses/302/audio/05-ab861f42a288.mp3": "ab861f42a288479f6c6690d02fee7ee2b3c842a7edd2d59a67bcbcb27cea5f18",
+    "courses/302/audio/07-0fbbce279d48.mp3": "0fbbce279d48c8075d79e19dce9f9a5f6bfeff44935f4e63c74f6d45aaebc9a7",
+    "courses/305/audio/03-ccd0c03b18e0.mp3": "ccd0c03b18e0af55bdc48379f893b99c2744834ae178fea57d6f136915f2a2f3",
+    "courses/305/audio/06-b01d3064cb6a.mp3": "b01d3064cb6a954d326a07f08ae50a4a03b1f1468a889be909d4f0a015a4a8c4",
+    "courses/305/audio/08-c2b1df85b6e0.mp3": "c2b1df85b6e0d2143df84451e733dff564773c228d593dad021c3e67965235e8",
+    "courses/305/audio/02-8258fd283272.mp3": "8258fd283272c24f14e94d8dce78cc8260d8c2830e8cd1c7c992a4c45f5a2660",
+    "courses/305/audio/07-81b7e33c8467.mp3": "81b7e33c8467c9bf6d059e7886ec4c009c5ebf03e618411be15c60176f719cfa",
+    "courses/305/audio/01-60ea110b4967.mp3": "60ea110b496764c23c8abe10ffb2cbc5319e37cc1cd35b87577981c15e655299",
+    "courses/305/audio/05-8dfcfb46f881.mp3": "8dfcfb46f8817beddcbc6b2b8a3eff056aaa3e9dedafa644263452300633c613",
+    "courses/305/audio/04-fdceebf45117.mp3": "fdceebf4511727d2327ccb317c972179f67011db59535858f0fbe6841acc7e48",
+    "courses/101/audio/05-119d557026b5.mp3": "119d557026b5a29c84b9e95bb16d167aa9f7ea6138390a65f9b46e9db21566cd",
+    "courses/101/audio/12-0acf3f2533c6.mp3": "0acf3f2533c616f3a15c7587f32ba7d21739c7b034de053309efa0a7922ed66e",
+    "courses/101/audio/14-4073c2872fe8.mp3": "4073c2872fe8f0edf725cd3aa5a29dadcdfb736f9b95f4a7488ab0778260286d",
+    "courses/101/audio/01-0bc649ed2bb6.mp3": "0bc649ed2bb61d950f7e31270d03024686973de1061dcd6ebf9736c9356cb1db",
+    "courses/101/audio/06-ad792494bc91.mp3": "ad792494bc915fa4322c5b066d107b6396f67511d5cb0b7bf1fccf93c0bf6047",
+    "courses/101/audio/02-15509bf5e359.mp3": "15509bf5e359690a06f4e081fa9f0b176131aa38e15df71aff8ba614c3bd66af",
+    "courses/101/audio/13-05574c9a039a.mp3": "05574c9a039a5e892ac3232987dd4ffadb47f9aeaffcbc5ba5ee2a18c89f2662",
+    "courses/101/audio/04-5197b1835a5e.mp3": "5197b1835a5eb06032772e60b1b16ddf2111eebd9abf9323488a000001a2e07c",
+    "courses/101/audio/11-eaaa191a4082.mp3": "eaaa191a4082457ca4def12abe6d0444ea0f6f487bc41dad0dd600d878450aaa",
+    "courses/101/audio/10-ff39a999ff22.mp3": "ff39a999ff22e6b4da36345d097fcf100d3f9a1c69a684cd29a3c1fb004c3bb4",
+    "courses/101/audio/09-946c6415d26d.mp3": "946c6415d26d51ba2494ba4c4c3a9b9192fbffb334577af2d9d7998ceec8e4b5",
+    "courses/101/audio/07-ddf9da631153.mp3": "ddf9da6311539c9782d64f63150ffd3068eea813d2bd3dfd0f1f3beceb5b29fa",
+    "courses/101/audio/08-af659a6150de.mp3": "af659a6150dec7323ee4d521c67c65c8032cde125944696e3dbe0fe204d1be96",
+    "courses/101/audio/03-49f78f14d1f7.mp3": "49f78f14d1f7ef11d8ea804c988ccb723f4e9ec8af0fef865c47a049e5919480",
+    "courses/106/audio/06-47622f9f52e7.mp3": "47622f9f52e7c348b987af44b5e30c5b2dbf8fd55caf79b88f59a2105222ee92",
+    "courses/106/audio/02-1e6cb7c7e3c2.mp3": "1e6cb7c7e3c22245e636a4f7b5286d2a3c7bf055078df42d8a732c8ef4af4e79",
+    "courses/106/audio/09-0b25c108d946.mp3": "0b25c108d9469d69a0b32597d72be522a464726fce0398dede9ace1b0281189b",
+    "courses/106/audio/07-7f7b5e1b3c7e.mp3": "7f7b5e1b3c7e474e66941787d3183a080248484ca4238404406e918f1844c736",
+    "courses/106/audio/04-da1cf9056ed1.mp3": "da1cf9056ed1abca8edb9067bc70a71cbf2e4089ddc28d50d269253912ed2e17",
+    "courses/106/audio/08-73aa4998f607.mp3": "73aa4998f6079e0c118bb31b0ddff5edb7304e3d7c856f81d660ab4a2248c6f2",
+    "courses/106/audio/11-f4dc5b45d3da.mp3": "f4dc5b45d3da8469fc42a525ecbc0881a8b428ba452516ad8bb36785973755f5",
+    "courses/106/audio/10-159b44c7f40b.mp3": "159b44c7f40bad004e27bed8185bcdd19676be587510ce203069f1dd746ce88e",
+    "courses/106/audio/12-23bfabafc1a7.mp3": "23bfabafc1a71b9116a05f8479b94a963f05814a456e7d4d39607fbbeb97a5e5",
+    "courses/106/audio/05-52f97918dfa4.mp3": "52f97918dfa4db8459f0c9ebd16d710acd38a811ae35b8d0d8f8bd14702b7bbe",
+    "courses/106/audio/03-79d222c59e7b.mp3": "79d222c59e7b87f08e7f1c6d06b17c3c929f1fa958e21412ead6d9b3c2533ae5",
+    "courses/106/audio/01-7d8ea702070e.mp3": "7d8ea702070ec3ee87a9f8b128e3c8c869248b0e9342f3d06a6f244989512f60",
+    "courses/304/audio/05-14d5ef928c70.mp3": "14d5ef928c70d232ffee093afc45362d799c41e540c9c2b3a0fce2dad647c4c8",
+    "courses/304/audio/06-8f4b3beba23a.mp3": "8f4b3beba23af711d5a77ac64d7d45687b89cb3bee71be0dd2b1588c8d589170",
+    "courses/304/audio/08-71ca4d6ca21c.mp3": "71ca4d6ca21cb38b1ef3a9f6d69a6b96db46c2b01f19e708682f414a70cb6eab",
+    "courses/304/audio/07-a581f7570b72.mp3": "a581f7570b7209bb5a677ee0f07c6fcbe18d151baf04ae881d73bb2e35992175",
+    "courses/304/audio/01-c52d138ee1c2.mp3": "c52d138ee1c20d51645be5826fc4299015cfead8838353c247e8761c313a4b05",
+    "courses/304/audio/02-396ef87bd4f0.mp3": "396ef87bd4f0e73a5afddc2ef41220a6fb9198d9b9aef328ce09c9730ab87f76",
+    "courses/304/audio/03-10b3b761196f.mp3": "10b3b761196f2710883e2217b3dd2774f8b2a35b762be40f2e34edd9e3af233b",
+    "courses/304/audio/04-6ed6e62676a0.mp3": "6ed6e62676a0415ce3c2423215f37040243bb12f534b50117a63ed484c5585bc",
+    "courses/303/audio/07-9402bfab44b9.mp3": "9402bfab44b9a081947ce50067cd5348625269a2cdcd18147f274a1028653ac3",
+    "courses/303/audio/06-da5da46d1fef.mp3": "da5da46d1fefe0bed31777f73f0c8ec3ff6aec3d41af14d1c7198dbeec59f0b4",
+    "courses/303/audio/08-157651cdd524.mp3": "157651cdd52463822b997790315235587adb736b4586bdb5af2b16e867a7bd8d",
+    "courses/303/audio/05-47e4022f36b7.mp3": "47e4022f36b771077010aaa0ae2af165e8f1958e979840f3719acbdff2289387",
+    "courses/303/audio/02-a99acbc9e413.mp3": "a99acbc9e413633f70a12294f3e46ea66c9639e4dd7e89cee466962629239419",
+    "courses/303/audio/03-d002bf381318.mp3": "d002bf381318fae74372da01d9f6aa04d2132e578c540117c71d664da70d3b81",
+    "courses/303/audio/01-83b65542c1b1.mp3": "83b65542c1b110c25f45c2ac4b750f970a1db4e9bb2359d3636d97a4db866f48",
+    "courses/303/audio/04-ebe1009983ed.mp3": "ebe1009983ed2a25f2594487f0746872dbf8061662f8fc3f531696cf32073fc0",
+    "courses/501/audio/05-80e6f5bcdb5f.mp3": "80e6f5bcdb5fa5139381c17695aecf14810cbb15b0e4aee1675810402cc14448",
+    "courses/501/audio/04-d5b57005cdfc.mp3": "d5b57005cdfc99e0200658abbc6569de82bb41332e2204bec93b6c90a1c3296e",
+    "courses/501/audio/01-bf01cd60fd75.mp3": "bf01cd60fd75a84a19477b1ca2386ad5de18760e3c0552615505dd7431aa45ff",
+    "courses/501/audio/06-93e576d9261d.mp3": "93e576d9261df3f5018dfa285f80086ad9171257496b1a388090864d18a1fce6",
+    "courses/501/audio/02-1cd42abc891c.mp3": "1cd42abc891c90b065e61839f930b5e9d1fcd9087f982461edf1c85bdccbb177",
+    "courses/501/audio/07-89d830021ac1.mp3": "89d830021ac16199086f5bb4e2d7471962903852f1e0d8d5e75bd45c1932e2da",
+    "courses/501/audio/08-5a6ad4e1eba8.mp3": "5a6ad4e1eba839a1fafd43e5d57bceb51655068d92c68fc1fb3784ababc309a6",
+    "courses/501/audio/09-1888db42b153.mp3": "1888db42b1539fbc311007c4227167ba867559fada0c3ee36c5f030229ae1d09",
+    "courses/501/audio/03-04ddb1d6700b.mp3": "04ddb1d6700b9d756cc3a8a16c2e84aa8a6ed4abc525e282debbb61f3781efa5",
+    "courses/205/audio/07-6db29040d979.mp3": "6db29040d979fa37882a3d220bdfeb6dd064091b4c8a51ecad9944d724e6a050",
+    "courses/205/audio/08-1261e4dc8ef3.mp3": "1261e4dc8ef33992034dece33d927d4d877cf88f85d2eadddff8edceb458e2ec",
+    "courses/205/audio/02-d346b993d305.mp3": "d346b993d30513f373b958c3f4c9e06ff2385d0a8f81ac74c9fd3b3f5d7dafb7",
+    "courses/205/audio/05-76ccf41a6017.mp3": "76ccf41a6017a994e8630f16a42859dab4d0b6269c819e28bff94ef544be2568",
+    "courses/205/audio/06-daf951787fae.mp3": "daf951787fae8efc8141a1e2b0e3c92d17ee4c38a167ef72ae82de3cc126fb0d",
+    "courses/205/audio/10-d33db53980e5.mp3": "d33db53980e503736d9204a1fa4e5f067f2a0b38d18d2b2026f4e78cf46aadd4",
+    "courses/205/audio/09-51f1b6351986.mp3": "51f1b63519862140ca5d030bb327d258ae6ca5fd70e4d97b8afea9fd64156c62",
+    "courses/205/audio/03-2428eeb30e22.mp3": "2428eeb30e2260799e1f3bc218c709618a6c6a3e10b36082bc265278a7a0cf15",
+    "courses/205/audio/01-54c948398dfb.mp3": "54c948398dfbf9bc9b37dab0aa98fe6906e75bb3422dbec4c52d69cd526d0238",
+    "courses/205/audio/12-673372e1d9b0.mp3": "673372e1d9b077c1d8890b4f8e0b7b24754d019c15fb13aa10c3ec83f0846ff4",
+    "courses/205/audio/04-0a9b68964f2e.mp3": "0a9b68964f2e60df9e9c3e3abc411be65a9d56067a65b51f8e3e36c151a06b23",
+    "courses/205/audio/11-cae708da1840.mp3": "cae708da18406769326d8ae63b364dd46baef9d0b5178b876153386356076431",
+    "courses/202/audio/02-90aa8d10e153.mp3": "90aa8d10e153bf34f82b9b3744e62b139b3fe3718e8c9be6259af43a0af313ad",
+    "courses/202/audio/06-86982a3cccb2.mp3": "86982a3cccb2955896b6f67486dc72e853d2013fd040aebeaa5f34af50090489",
+    "courses/202/audio/03-d987cfaf353f.mp3": "d987cfaf353f4b6ce129f2424e489e4cb9a7b6f389fbf0b27e8888131861636d",
+    "courses/202/audio/01-49c1b77eb297.mp3": "49c1b77eb297b74446f9e591cb2ac8985d9184fbf1ba61d7c472ce7de3cc7cbc",
+    "courses/202/audio/10-2682c137af29.mp3": "2682c137af29b1e27db766784d7c142f483ca21f619da903be22593b0bbe0036",
+    "courses/202/audio/05-ca694a55023f.mp3": "ca694a55023f802afd7d5440fc4c3ff7eb073cebad6002b25ab20b6b04c7a8d0",
+    "courses/202/audio/12-a5d7f9d6e585.mp3": "a5d7f9d6e5855ce4af9ad03a23b4346f2f87251b8bfe3c2137388dd765efb695",
+    "courses/202/audio/11-29354d730e5c.mp3": "29354d730e5c3f84e0fc0df0e749ac4b11f0850e1822f51062532a9c5028919e",
+    "courses/202/audio/04-57d8e91f2511.mp3": "57d8e91f25119fb9221ae5fe9d9437570ecc2d64df931e1f358879915526517d",
+    "courses/202/audio/08-6bc0d87775ff.mp3": "6bc0d87775ff4b74153e8c60d75b55b900ab9954a8470148b982e86535a7bd24",
+    "courses/202/audio/07-9c46c3e83c41.mp3": "9c46c3e83c4119894c2f38a326e87c8b49c9cd9734c66c5c042ee55fa79b3234",
+    "courses/202/audio/09-bc41392d8ade.mp3": "bc41392d8ade18be6403a6b64388085a86b4e359fbacef37c4dcb5e4e451c0fb",
+    "courses/603/audio/09-c178b97772e9.mp3": "c178b97772e9fa453a230e078b23d707f187e1152529d10409d4a913e2a1271b",
+    "courses/603/audio/08-b4e524352f2b.mp3": "b4e524352f2b3ed2a6a65a0f2c8cfac1144083d23d19475077304df66442654a",
+    "courses/603/audio/01-863b181e69f5.mp3": "863b181e69f57a04259dffc607d28f70644ebd4c6d97706fbd50e006f4d32096",
+    "courses/603/audio/03-7d531dddb9c5.mp3": "7d531dddb9c53c7c4ea1d9b8729a1ca246af13e98b562071a39049c5126131a5",
+    "courses/603/audio/06-bc7352f25313.mp3": "bc7352f253134723dc246f44c58f2a67676c62ba8afc3db5c8139a6056e4e020",
+    "courses/603/audio/05-2ee834ebb186.mp3": "2ee834ebb1860336b11c92300f7f3a8888e7b21b6e6098af176e7e129699ac68",
+    "courses/603/audio/07-5c9664790b2a.mp3": "5c9664790b2a02829461d0381a25a2493e8e0c8573a8d8aa3463f487c27d84e4",
+    "courses/603/audio/02-6098b96bf138.mp3": "6098b96bf1389c8e77214fb9de32dd31de8c71f0a703f3ed74911fea82011545",
+    "courses/603/audio/04-0e6f8e6ad38b.mp3": "0e6f8e6ad38bb8b05650488a227d993f048eb6dbcb7d6f493761c3bf3865c584",
+    "courses/604/audio/09-e4ba27de35dc.mp3": "e4ba27de35dcdceb0087738c16506103b85ae23585f5a6d119c56598a060a5ed",
+    "courses/604/audio/07-31b0066fa29f.mp3": "31b0066fa29f53ca61a66eb5015ab1cf95d675f9fc397e503980579f1d54fe6a",
+    "courses/604/audio/04-e565e1db8325.mp3": "e565e1db832598b9309d59aa5c4eab57ba30cbcd4ce4ec5d7bb97ebbc578088c",
+    "courses/604/audio/03-208953401608.mp3": "208953401608ddec37a933e822ea1c45c350c329f62cda17eea652f689185413",
+    "courses/604/audio/05-f8565c936a81.mp3": "f8565c936a81717f8cee5b1ee767c0fce5be87ba32a69607640f8d0123ca1963",
+    "courses/604/audio/02-61a866f1e419.mp3": "61a866f1e4198e57e00e5f2decf46adbf80676fe23c1fdeecf398299ee009588",
+    "courses/604/audio/01-bf14619cade5.mp3": "bf14619cade54c3cabda4674ae17374468d61eca9a4e6d35d1242d2f7496ba0e",
+    "courses/604/audio/10-7e273333c3b7.mp3": "7e273333c3b7e9eacf42f498d2efa81f9774005cfc113570f607582c009e318d",
+    "courses/604/audio/06-aae7ed2e3577.mp3": "aae7ed2e35771df12e2095c43440935f540c4f157291bf13e2e78804cfd2cca3",
+    "courses/604/audio/08-59662153ef52.mp3": "59662153ef52d08b44bb0c1250e62825c138334707433243e5f17daaf5c9016a",
+    "courses/203/audio/08-e1310c2e6980.mp3": "e1310c2e69800c43482cd0acc977918d70069d184babc0d4aeafdf4ce1602297",
+    "courses/203/audio/07-8b2a61aff237.mp3": "8b2a61aff2371bf0eec1cfd5f34a8dc00fd68459fbd3117af975ef1eee28c18b",
+    "courses/203/audio/04-12b05f464614.mp3": "12b05f464614ce8c9fcc207864c9876729e4f08b2f604f8cd2e4520a5e45c5af",
+    "courses/203/audio/01-93acc32de79b.mp3": "93acc32de79bdf4dbf9526814d59786b719512ada433a9f5541cc0204c00d1ce",
+    "courses/203/audio/05-9a9ef1fd9ab9.mp3": "9a9ef1fd9ab9368b5ec92bdcde7ac6d4bc3c89bb4162ab171aef5df021f30999",
+    "courses/203/audio/03-944f52645fe0.mp3": "944f52645fe0cce5e0d26dd8624341b0d156ec457e83d0dcd4cbcf211c30d584",
+    "courses/203/audio/11-f31466cb0ad1.mp3": "f31466cb0ad1b8d406b01c78e034aebeadeb92c63caaae54af6e6966bc8cb74f",
+    "courses/203/audio/09-234032d4d315.mp3": "234032d4d31530fdd395017a630235e776475234aabf7991e846a319df244a36",
+    "courses/203/audio/02-270b389262ba.mp3": "270b389262ba02f48326e5dcc3012ba653b051e5b6a1c159c48c23a058f99ff7",
+    "courses/203/audio/12-cbb1d858ef57.mp3": "cbb1d858ef57f5898375968aaa5edf68925b83d4554f14c0d58a1f8cbb117b11",
+    "courses/203/audio/10-b65d3536c64e.mp3": "b65d3536c64e4c1c4299336d316d56c7f025521e1d0b234efd5431f0261ef64e",
+    "courses/203/audio/06-f09951fe587c.mp3": "f09951fe587c415cd1111ce8b6aded5229ddc14fa512d8488e8f4490046cd238",
+    "courses/204/audio/08-033836ae70cb.mp3": "033836ae70cb55c4b098d2b3e3f1fe94313c23db77efe2af101059d5e468d8c4",
+    "courses/204/audio/11-81c6a93709f3.mp3": "81c6a93709f36a813cb4d219852b9b4ff3bad500eb2e873baac3f69280f6821a",
+    "courses/204/audio/09-0a2aeec0e394.mp3": "0a2aeec0e394906599ed688e8975b5d1eb93333e97c4d0ae0148fb7d2a394498",
+    "courses/204/audio/06-5f4ecf090c74.mp3": "5f4ecf090c749cdd89d8f8f815c854591368b9aed3e009b9564787b5b1d94b37",
+    "courses/204/audio/10-650f48d6a84f.mp3": "650f48d6a84f9024bebe2c573e3a2538e10faad68f3e9b7d9823fb6cd8c9dba4",
+    "courses/204/audio/02-84edfece7e67.mp3": "84edfece7e678bd613bedf44e4f8487de6e9add3c666aaf259fc54380e1e6d48",
+    "courses/204/audio/07-3f2e63fb923c.mp3": "3f2e63fb923c2c2e81e25a7d8596c6c0667499aee205aba5ef33bbb2b419b26e",
+    "courses/204/audio/04-feb3cc07f945.mp3": "feb3cc07f9453da203299199f1fe7dae15ee7092d5c070857994700ff4e0da90",
+    "courses/204/audio/05-f6fffb7af6f4.mp3": "f6fffb7af6f43a3be9df9a05f189a452937484bfa79a1ca16525fc0956ae7353",
+    "courses/204/audio/03-6844385f1492.mp3": "6844385f14922b4dcd8d8a49aca879a2f7e817299bc064fce9b1574f10f94601",
+    "courses/204/audio/12-acefc3ba1216.mp3": "acefc3ba1216b7973f4d658f9765cdaaa6ba355f9a8961e43a1d5bd1bfd538ed",
+    "courses/204/audio/01-cfd3fe5c107b.mp3": "cfd3fe5c107bbf41adc93c4534acf44ca5c127cfde1d0dcac2f0b855423014e4",
+    "courses/602/audio/09-813c8abe2769.mp3": "813c8abe27691c495f63e340298dc86314f4f0cb28e963e89c1d8b8d4c78ef8a",
+    "courses/602/audio/06-62c0614f16b2.mp3": "62c0614f16b2dd65e2639cd9b551cbd6fe74b87c0579960a4f785c8ee75b044b",
+    "courses/602/audio/02-be4817367077.mp3": "be4817367077b20aebdf893662ff7443f1ac1dd96dc09f58e53e896af6a63cfe",
+    "courses/602/audio/07-bec8af86cafa.mp3": "bec8af86cafa5d306059b21a1700dcd9f9bb5da97700f68011009b92c015458f",
+    "courses/602/audio/01-df264fce8f85.mp3": "df264fce8f85d7a88b4871578efab3c1589a61ea4115dbbc581bdc2085d4c240",
+    "courses/602/audio/05-c0fa6539923c.mp3": "c0fa6539923cdd06fac33a5369c1008df80c3f708d7c4b66d115ba5b56a66633",
+    "courses/602/audio/04-2f8858e1f414.mp3": "2f8858e1f41472b102fb4743ddabc40bf2156f03c09d7d8858e556a9a6feb227",
+    "courses/602/audio/10-2ae8c89dc22a.mp3": "2ae8c89dc22a4d026059b941a0c68e67155404c0512725ffcf47c7634789ff00",
+    "courses/602/audio/03-ff72b7ad3112.mp3": "ff72b7ad311250b009fa516e7e938cae376d3fb276d3aaf8b43c184e75e60afd",
+    "courses/602/audio/08-70af116b7657.mp3": "70af116b7657dd6a204ec87ce27c3fd5026299d9be7fa4b0d17c179e74853e42",
+    "courses/401/audio/10-eb9aec984132.mp3": "eb9aec98413204b8032a19c5e3d4df912db05cfa27e62bef8c66db040079dd80",
+    "courses/401/audio/07-4b5418e969f6.mp3": "4b5418e969f6703b8689dd824955814a62e6ec066c8de235f40fa6deb08127a5",
+    "courses/401/audio/02-d5fbf8b44595.mp3": "d5fbf8b445952b34f814dbc56a122d4b62755ac21ac98d9a1e104a767c7a95eb",
+    "courses/401/audio/05-da89193d6a09.mp3": "da89193d6a0935da2f36772a59fc7e64a3bdc61b174c84bf3de69eba35643665",
+    "courses/401/audio/09-976002805612.mp3": "9760028056123d14ca96bfb378d22a53cc355328a18bb51b05ded5f8efd0c4d5",
+    "courses/401/audio/01-d8b6de89d0b9.mp3": "d8b6de89d0b9440dc0077998fa294bcffc8a1edf790668c067873bb59f8821c7",
+    "courses/401/audio/06-070369ace301.mp3": "070369ace3012af52668536170adc823883e13d68499756e19c1474cb26395fd",
+    "courses/401/audio/03-a30ddba7fee1.mp3": "a30ddba7fee192eb65ed3c282e4d28f76d6b6076fd72ce5a21cae3ff81839b50",
+    "courses/401/audio/08-ca6833a906d6.mp3": "ca6833a906d6709af02948d21b0eb7e3edfafb4610173d3d320af93d623a1430",
+    "courses/401/audio/04-0d3bf0f7df28.mp3": "0d3bf0f7df28e133e338e29628f1dac8799802591edfbec21e3b13fe1999eca8",
+    "courses/210/audio/01-241d4374445c.mp3": "241d4374445c6e27a0ce02abbaa54a6382274e6d87708ec557f6a781bd53bb5e",
+    "courses/210/audio/04-38f2b6c812f4.mp3": "38f2b6c812f494c5e2b05d931c5aa6158b69d842395c00642ae8bad3d4d2d707",
+    "courses/210/audio/10-53d03fc49969.mp3": "53d03fc49969cb7ed001656f4133f45c520c78c1b1b7ba3d46bc75430e214751",
+    "courses/210/audio/02-ca19e7d95a95.mp3": "ca19e7d95a9573c130c6de3c535873f7ebf6e3d65992b5cc19604c0c814e72e9",
+    "courses/210/audio/07-d69eeb9eed34.mp3": "d69eeb9eed34a73529af3c13812a9c8643a625c49b0be366e5dede7d24cffa81",
+    "courses/210/audio/08-175448dbd14d.mp3": "175448dbd14d72bd48af39bb2788d1af92d8be3eba7d163a926acb74e5a04019",
+    "courses/210/audio/09-9654f3eba310.mp3": "9654f3eba31029c5a720a7b36c6fd3e60e80fb6e3666c5c30728b934c4085d02",
+    "courses/210/audio/03-37a8af1b3e14.mp3": "37a8af1b3e1433b2403e4b4b3daf45b22011e9116abc8621e699a9ece1905f5e",
+    "courses/210/audio/06-9cdaf588571b.mp3": "9cdaf588571b733daf9aa1b54d753108c2484532d5d27e370eb2bd7b9d5b98eb",
+    "courses/210/audio/11-092adb97e217.mp3": "092adb97e2172b989a47c47e0f5d2676f193977e3d7239d321a85c851b278946",
+    "courses/210/audio/05-3b1c5cda6eb8.mp3": "3b1c5cda6eb85f5c1580c92c1e61a02d2daebf38c5201a6e33a16b6c134f1d47",
+    "courses/210/audio/12-b195d85ac99b.mp3": "b195d85ac99b586312a986fa2bef673f62cf9095d68e92e1b6d6a0b2206cc369",
+    "courses/503/audio/10-ba8df673db08.mp3": "ba8df673db08f4246ef6ad7e2623bc7f5a95332a2672a089c1cd723a5d3b10a0",
+    "courses/503/audio/11-529e37ba4363.mp3": "529e37ba43633dc5112799669aa64e259c7a148207aabb6a8df67d8c9eb4fbae",
+    "courses/503/audio/12-b953ca01ac8d.mp3": "b953ca01ac8d06d2f398a13134b5b718139f736c1546334b308f65faf372cbc1",
+    "courses/503/audio/05-972f4981d584.mp3": "972f4981d584034b8b17376e848333fa023615ce26fe189beb9d827e2c85bb7e",
+    "courses/503/audio/04-a13c7df851a9.mp3": "a13c7df851a974218d0fb7aebee1384f46c1cafed2e978525bda2890fd0831bc",
+    "courses/503/audio/09-43b973a96019.mp3": "43b973a9601920426a43f7b289078e08d94e1e5a9d7f822e4570cc1f4ccabd61",
+    "courses/503/audio/01-33242b288145.mp3": "33242b2881457252be44d8fe684144c4932573acf408b4d3eccc42b979bc961e",
+    "courses/503/audio/06-05bca5c9ecd9.mp3": "05bca5c9ecd9b7443656f9bf30920d435e3381156724ca841558f97e147c554c",
+    "courses/503/audio/02-d8d4526a2998.mp3": "d8d4526a2998eb83b4c635d2570bd45e8ab189a304ec6ef3f5281782d706e1c4",
+    "courses/503/audio/08-a0bd5311c674.mp3": "a0bd5311c674a994cf559564ffc06b5b5e26a99b918a2c8724e134a782db84a4",
+    "courses/503/audio/07-f8a118765f0f.mp3": "f8a118765f0fbba9ed7fdf6b248bbbb245559df6d603e2a2727dc928bc0a85eb",
+    "courses/503/audio/03-10607c88f826.mp3": "10607c88f8267459730542675beb0820dc22277f498d32385401e5e65563173f",
+    "courses/504/audio/10-cb5c390c2723.mp3": "cb5c390c2723e28811f1cf184c2b0d0860e28e9fbdc38671b358f86285b281e9",
+    "courses/504/audio/07-0de33b383c6b.mp3": "0de33b383c6bfd6022ea9bff90b6bb5c56cda4603abf2e12637fca5b96d7c164",
+    "courses/504/audio/04-d9cc8a0b4ef0.mp3": "d9cc8a0b4ef0fb61aeb4e1b7fe3a23ebc4daa177f6bc42dd1ebc294a219744dc",
+    "courses/504/audio/05-4a7b47d3950e.mp3": "4a7b47d3950e6e402e73e43bf9608cfd425a18202b75d0c5fccb23239d5d4c3a",
+    "courses/504/audio/01-b5e07cf6c864.mp3": "b5e07cf6c864746e2fe23d627e5564983f7110e88e47f372924db037d1c45a17",
+    "courses/504/audio/02-f189b1bef7a3.mp3": "f189b1bef7a3e68678150c2f7931147d9b604d8ae2e75a3d3681d649ec317961",
+    "courses/504/audio/06-6fb714e23dc0.mp3": "6fb714e23dc0b2a1af44d5a0ed1e3f91c8b447ec42b59b0cd42a60a665c87a8b",
+    "courses/504/audio/08-57051c985e71.mp3": "57051c985e71d723adc096dbf4a3c21270cf9b4829e1c529366524faa1e6cab9",
+    "courses/504/audio/03-880700291754.mp3": "8807002917549d5609280b9ccc74a3d7d4878679c36af2771ed30c882874c562",
+    "courses/504/audio/09-6437a1dbd67f.mp3": "6437a1dbd67f385b09ea3089aa6aece3e02a19b975daa9df1249bf449e43f0c9",
+    "courses/306/audio/06-8de1b6729c43.mp3": "8de1b6729c4329f1c8606ad8aaae5289954683d25ffcdaf662dfd3e2375a4fc2",
+    "courses/306/audio/03-7ca066442a16.mp3": "7ca066442a16f415cd486226fc6dbe27d14bdeae46346e0be927031b0e6bebfd",
+    "courses/306/audio/05-ecf0ad92730f.mp3": "ecf0ad92730fec4be53180047f902ab1d4b912ad28830f32a847c46647a62a89",
+    "courses/306/audio/07-354a5573c2ab.mp3": "354a5573c2ab3cc0693d43ce5b7e2fb6630f36e1574012075ca041ed55ed401b",
+    "courses/306/audio/08-54dcd5839768.mp3": "54dcd583976894c3ab5c928b993ac49f4ce8d3bd0d5d6361547cccc33bc71400",
+    "courses/306/audio/01-ede83e8c1e77.mp3": "ede83e8c1e775c5281225337c3434242f0b63415359a2b254597cd0fb2b2f75c",
+    "courses/306/audio/04-8943e2b1ee65.mp3": "8943e2b1ee65f5e9209bdfbe03e4315af0ff39fe9e0fd7b5f6143bc36d63b0ce",
+    "courses/306/audio/02-125a9cb6161f.mp3": "125a9cb6161f4dc187ffa7eedf31de3050f6631f5fc1fd589035175f6ec78b06",
+    "courses/301/audio/08-9e478baadaa0.mp3": "9e478baadaa01667e588bb7840ca6ccd81db7e498f9ae1dced8a51989cb98991",
+    "courses/301/audio/01-ef1e07e92726.mp3": "ef1e07e927264b98289c395cc3d58b93cf0cc92afbe213b2a2e29544da859e86",
+    "courses/301/audio/07-e57da110b5f4.mp3": "e57da110b5f493a0b7760daeba735fe44519b6274760292c4247a55131861974",
+    "courses/301/audio/02-58b86a1bb1c8.mp3": "58b86a1bb1c8e66f44bb94b65f48f18746b319fcf07cb377101673b8aee902a6",
+    "courses/301/audio/05-ef0d7e29dbb4.mp3": "ef0d7e29dbb4c6ff241f462acf620c55ccf2e9c5e1bd6c54872ac3cd011cd32e",
+    "courses/301/audio/03-82972a22fa50.mp3": "82972a22fa50cb6df420e13a6ef8c8f55fea22bbb3692486541196c0b159d5bd",
+    "courses/301/audio/04-c81763eb742e.mp3": "c81763eb742e7f8bc37a1b6f9428757312c7e65822fb4717c5d9bb7a564c1dcc",
+    "courses/301/audio/06-b52082c9ff52.mp3": "b52082c9ff5264b33127edbf36148600d9c3e4300c9080574e368cd588185b5f",
+    "courses/308/audio/05-45583f512a38.mp3": "45583f512a38a77cffe8a5e20a076b0c50e8cc839679a48d45c37e4cb11d124d",
+    "courses/308/audio/01-e7e23a6330ba.mp3": "e7e23a6330ba5f143039d6ad0858c27931973f1e77db6355a66e232b2635f5ba",
+    "courses/308/audio/04-da23fb54daa7.mp3": "da23fb54daa7d4a3f6d0cbc90847751164f9fb46908fe219abef8f047535ae54",
+    "courses/308/audio/07-920b70121e93.mp3": "920b70121e93f8009301200e441d7540fe7c428cc8017ea6a4db278e4ce8b029",
+    "courses/308/audio/02-c6ef26905de3.mp3": "c6ef26905de380814710ae7bf24c9c1f31134bdf2a4a44578da9051becdd4eba",
+    "courses/308/audio/06-7b6c22b3aa1f.mp3": "7b6c22b3aa1fd905421f6f13ce2091e1483d69a972ec94d9079f26d163f9c28d",
+    "courses/308/audio/03-f1b6c3e3a097.mp3": "f1b6c3e3a0979af27616ff49af88be4d8ff07fdd9d7a00a496e694c253983f9a",
+    "courses/308/audio/08-a42bbb2084bf.mp3": "a42bbb2084bf531dd360812c93d116f8859e7b8cabc3e3b56b31fe944b84c297",
+    "courses/105/audio/02-4c21d2167451.mp3": "4c21d216745199b9e2185afe0152d0c86a1ea982fefda72e4dc5cba6ba9f7ad5",
+    "courses/105/audio/10-c33be83bb907.mp3": "c33be83bb907aba1980950180ea11bb69a64ad577b4771fdea31462301869ee3",
+    "courses/105/audio/09-b5e41bafd421.mp3": "b5e41bafd421e62936207f5c567af76e2d28247d761731285275502c59b08eab",
+    "courses/105/audio/01-6c1423301f7b.mp3": "6c1423301f7bfee4352b260b5b582336b7bf34bda72b0d54496a91366ecf0761",
+    "courses/105/audio/11-ca1e5e4c2980.mp3": "ca1e5e4c2980f534c40fb702b06313f3372679f413a860f3ee77919d7118a61b",
+    "courses/105/audio/07-d0cfe4516020.mp3": "d0cfe4516020a61df1c1c5f45f0b3cdedcbfddf93d5b7a45e6e2d199341ed6ef",
+    "courses/105/audio/08-27c83c6f31a0.mp3": "27c83c6f31a0c965311ced47db2d2b089d8a81fdabb081115ea6381f0c920501",
+    "courses/105/audio/05-b83a1eac93a7.mp3": "b83a1eac93a747bf11d7e451824992e9645063108ed47c0d9d3c75d22a8fc2cd",
+    "courses/105/audio/12-4446ee424ff8.mp3": "4446ee424ff8abbfe78b8ae5a057c9aeede3a3aab6fb26f37d229ecf2783cab2",
+    "courses/105/audio/04-486b4e012e8c.mp3": "486b4e012e8cec68aa2f9ad92103dca1702507669819faf09121a4e280075d2b",
+    "courses/105/audio/06-6d7cf337a9db.mp3": "6d7cf337a9dbebe4b7fc886f88231d0557c0b75e38f2a6ffcace859f7209d1e1",
+    "courses/105/audio/03-9d9ef0d4ffc0.mp3": "9d9ef0d4ffc077bcfc3dd374a68820b3aa9802ea03a9b262f8ca5bbce23d0df4",
+    "courses/102/audio/02-3826d1d91098.mp3": "3826d1d910989f97ed240c821b8ed77761d536e6c72f75d0d1065b96100aa622",
+    "courses/102/audio/09-c2fa8bc93151.mp3": "c2fa8bc93151004970b6036a8b368cb161bd3c1372fb3fedfffd31564abd28a7",
+    "courses/102/audio/01-917adf6017c1.mp3": "917adf6017c11570d5c2ccdd983cb01a72a450920fc6521912f28d3cf0d3de38",
+    "courses/102/audio/05-e82a2c1e6399.mp3": "e82a2c1e63990bdd1736ceac97f4610bffb7d0247e637ada255d43856b7b0222",
+    "courses/102/audio/04-1010e690fbfa.mp3": "1010e690fbfa7630a647dbf7e7c6c70be809eaadae7e7eb044ae9f5d56d2c27a",
+    "courses/102/audio/06-93926e5ebf5f.mp3": "93926e5ebf5fc16a53252e33cb311a64b75d15340a3e1c45d777b07cb20761b6",
+    "courses/102/audio/07-4ad186c544df.mp3": "4ad186c544df9092dcbc358774be7681bbba06d4083189e770b492b02365fa5b",
+    "courses/102/audio/11-23a0d4260fe6.mp3": "23a0d4260fe67b505267d7d62c33ab5c556daf971004c63f62f5c59ce1ab5176",
+    "courses/102/audio/08-75ee01f9c5d3.mp3": "75ee01f9c5d3ec289d5806c66c6958749b44189b4a5d176bf593bbbc8a06c004",
+    "courses/102/audio/12-f1a58331774c.mp3": "f1a58331774ca8ad3eabe28bf2a1ee09d24aed08be7d40970661821590f564e2",
+    "courses/102/audio/03-f3ca7937002c.mp3": "f3ca7937002c0cf02b04589f1b79139123b16ad4090eb1a3155ad22412e31f86",
+    "courses/102/audio/10-14078682673f.mp3": "14078682673f49513af2de0ea3b4a261f14111eeb344d9c398f32258a2ccdcf4",
+    "courses/505/audio/05-dda96d51e6ad.mp3": "dda96d51e6adcfdc364fc5163cb24a14621db8f027b943d9c22e17c1da9b87f9",
+    "courses/505/audio/02-a18112e6948c.mp3": "a18112e6948cb8df78e30548de91ade98b32e2c35669d8a2ef0ac674efd397e2",
+    "courses/505/audio/07-94c2d4257751.mp3": "94c2d42577516744038d6e559864a22da0bee516612a458806d5b8b80be51ee3",
+    "courses/505/audio/06-59d58b071325.mp3": "59d58b07132530e3f6b72bbd34337a0d03688a04686afa1955aa6c96807487c0",
+    "courses/505/audio/10-eaf3c5bb0ce6.mp3": "eaf3c5bb0ce6353e3f61b369b517da6d5c786b76f741bf7dce1e113b8125c582",
+    "courses/505/audio/04-299476a40144.mp3": "299476a40144d9c39581c699ceac377e63a0e6d12d7b8228dfd2e0360db8c1bf",
+    "courses/505/audio/09-4feae964749b.mp3": "4feae964749b7e02740157b5f3b88bb1d94417cbb2d6b08ac306135a34a12595",
+    "courses/505/audio/03-5555e28255fe.mp3": "5555e28255fe0542c7a881c6609a4d04489fc5fbe5870268abc04d3b96a16940",
+    "courses/505/audio/01-1630a454e741.mp3": "1630a454e741cf609c63973cff46d7a6eee859476606a4cd73260a82c9c41ca5",
+    "courses/505/audio/08-5a12a835d4fd.mp3": "5a12a835d4fd00a3d6add1ac7a062252c4708743ee4f73061b6fa01af41c75d8",
+    "courses/502/audio/03-a012eca1a2b2.mp3": "a012eca1a2b2cf0414fc2de640b7d25b1524577c97e352ad29f38c58ba047c97",
+    "courses/502/audio/08-08e8a1e194bb.mp3": "08e8a1e194bbe5895958521448ebea2ca9c3b2e7ba17e1591db008d20d92d18a",
+    "courses/502/audio/01-8e6d6f8a23fa.mp3": "8e6d6f8a23fa7bf519452b7613b5091fe8b4af28cce58961a6708131ed4bb120",
+    "courses/502/audio/10-f42d7521f8ce.mp3": "f42d7521f8cee69f6cb9e643d995b1e938c404b6270c336dcb5dc9f8e1899a24",
+    "courses/502/audio/05-7986e0be9f5f.mp3": "7986e0be9f5f116c7f085786c9629b5cd2db87c7fe0046f5908ccc06a9ce8729",
+    "courses/502/audio/09-15cf2eb64992.mp3": "15cf2eb649926631d48c25c49ba413a797d49f2eb234419fc5f98fd59428d692",
+    "courses/502/audio/07-c52bda97f80d.mp3": "c52bda97f80d1d629bcb2c86d05fabe4b97982538581cd7a4559791ed1656f92",
+    "courses/502/audio/04-f15fee5d20c0.mp3": "f15fee5d20c093a3097865b6512c308a99b2136abb9dc77222ba971aae3fec84",
+    "courses/502/audio/02-6ff7bb4ef43b.mp3": "6ff7bb4ef43b40446eafa156accbaaab2b3b78611df4b46c56fd2781c8e3f0c9",
+    "courses/502/audio/06-bb3f3bcc3932.mp3": "bb3f3bcc393282a82cf450a68a439a467c0bb566c42fc5a4a27bf48839b3e83b",
+    "courses/103/audio/05-a271e54a0d37.mp3": "a271e54a0d37007495c6887d0a26ce80472bd3b6d82edf1917db141ecbe52271",
+    "courses/103/audio/03-43b17a09ee20.mp3": "43b17a09ee2024cf9edbd91be1cc1036533b4a3a40080769fdc79c2298c63f56",
+    "courses/103/audio/09-e88613971ef5.mp3": "e88613971ef536a4c0ec8b1cfc3d450938a0de9cbc20f82224832c8bf9773566",
+    "courses/103/audio/04-01ce3d4cc2c4.mp3": "01ce3d4cc2c4ce11bacfe954f8930d044883e2f10e591d0f36825566ab3257d0",
+    "courses/103/audio/01-2be89f328ab5.mp3": "2be89f328ab59beee2143a80f658e68996cd4450fbfdc76633496cf7fbd3abf1",
+    "courses/103/audio/06-01b09130abda.mp3": "01b09130abda6a0547caa6d4addf3b8e681e00fb2776753213050f67a62d1dfb",
+    "courses/103/audio/10-4a9062f436b6.mp3": "4a9062f436b69d7a68e74b3b1466ffc6f70798d5c7a1d9dbd41ba17ff0c4df7c",
+    "courses/103/audio/02-98beb2a00061.mp3": "98beb2a00061a778cb6c3a2fded7c0e57b130b1d00fc3f5337f4604ba5870d39",
+    "courses/103/audio/07-113b0c7d14d6.mp3": "113b0c7d14d644b607b7b3816f2e9f8dca19ed6df3f61eed8f2c7a667fa3a818",
+    "courses/103/audio/08-c44147c8145a.mp3": "c44147c8145a1a62aa2356be8b04aa32bc71848a48403780ca44d7632a350a8c",
+    "courses/103/audio/11-8abdd68ed77a.mp3": "8abdd68ed77ad3e3eb6c565ed4950dbda378a42f59cea9b2206461302848cad4",
+    "courses/103/audio/12-16f39c14f400.mp3": "16f39c14f40017f32c79d122c2516e3216b2b1dd89d4fa157a0fe71cecaebaa9",
+    "courses/104/audio/02-f665b56e220c.mp3": "f665b56e220cedac6c0905693caf03cc8eb50ad941cbeebd729b3b1b4ca35d74",
+    "courses/104/audio/10-f6f23b57e499.mp3": "f6f23b57e49900e364bee948291683f2068f3e71503c9d7371465c302faf7e53",
+    "courses/104/audio/03-f781b0cf8112.mp3": "f781b0cf81122ce4d3fd222737af8d98dcefa288084b4a57e0f4ea0d4ed20b02",
+    "courses/104/audio/11-531694fe2b40.mp3": "531694fe2b408b45395b03120d583f8634cc888be5dd0984c3cdb29b40f485a4",
+    "courses/104/audio/04-d35921b7dc14.mp3": "d35921b7dc14376114ea6dde3cff20edbcb99d6b5ffb178acfdb9628dbae2bc0",
+    "courses/104/audio/08-e4a49ebd54e6.mp3": "e4a49ebd54e6ca66ad2f8247242fa30d449918c965e494b3e5c80a767adb8ca8",
+    "courses/104/audio/05-62f7ef5d7960.mp3": "62f7ef5d79607c72b72957f7db0f9639022c4f12e730f9b71101f1a93ebfd115",
+    "courses/104/audio/07-6f881970a54f.mp3": "6f881970a54fd522f874d8462b83097aa02f53b298d9c77a2afbc1fef363784e",
+    "courses/104/audio/06-f17dc9ad41d4.mp3": "f17dc9ad41d4fcb9b9b102bf5e82930a78e2c455a920c148722b92b41f251f06",
+    "courses/104/audio/01-e66e8e8eb52a.mp3": "e66e8e8eb52a457bcecf2d66844cd869a05c83ce274649743bab24230edc992a",
+    "courses/104/audio/09-d02f6cfdd778.mp3": "d02f6cfdd7787ece5830fd775a796b7e8505596e84150dfb30664d1e0e33d3da",
+    "courses/104/audio/12-4a482a355812.mp3": "4a482a35581204f8e9acf695ac43ce84929eb16d06a873e8313717b633a1a161",
+    "courses/307/audio/05-2f6ee7d7598a.mp3": "2f6ee7d7598af97eda89e7e356c3b08af506388a8d8d1e8673ab9df7ddec7d6d",
+    "courses/307/audio/01-443b19e96252.mp3": "443b19e962523a548fff668a5d1e2943dd8e158148a209113bf75bba1def3dd7",
+    "courses/307/audio/04-29bebe611ff3.mp3": "29bebe611ff3edb36b24cdb673f1d390aaa41cbc297b91849073ee8cbed053b1",
+    "courses/307/audio/06-a5391fde6dbc.mp3": "a5391fde6dbcd31657135e814a97201e80df90d26de01aa132258b35d7d9b67d",
+    "courses/307/audio/07-b27dd7e025eb.mp3": "b27dd7e025eb40e4c41b5bfacf4f51035e0774a1b28d90fd673c803a48f2fb86",
+    "courses/307/audio/03-770a1739f664.mp3": "770a1739f6645c873380eb1acf53a538db6a357d1f69688a079ab7ebb4d7b7bb",
+    "courses/307/audio/08-f0ee9ad93bfc.mp3": "f0ee9ad93bfc0f7194dad8ad456b5b725dfd0db4fb61b5d8eca284edf1a235ec",
+    "courses/307/audio/02-98b185e334ee.mp3": "98b185e334ee7f894443e24cc3b6d693fd2cd50614229a567d83f73149e152bd",
+    "resources/lab20/fiche-pilote.md": "2e19ece36800676c4ee5f5bb741450b3bad06c618da240e1f22fcaa251e296c1",
+    "resources/lab20/README.md": "e60bccb1ff8d3799522abd4494bca894a07ab02dbcf6e5e3a38af76ad4c3475a",
+    "resources/lab20/laboratoire.py": "336b5a7664f6a1635f678fcbeda9db023e2ade6c7ae47d1b5647de6ccb061273",
+    "resources/lab20/resultats.json": "6e724ec0a916013a44082faf7f17ec5fa89d7ec9389cf6d6d7fe02c851166752",
+    "resources/lab405/results.json": "ac29f2ebea54670ae9e9c642cbb916554da9c8b7a0d5c963a757303333a28ed5",
+    "resources/lab405/explore.py": "66dbe27f99bf446975e3209a5c5dd4dc37be9ff8638d0fc7838427570ce0cedd",
+    "resources/lab/proposition-total-resultat.txt": "4eba8cfc273fe60d8fc25238d5804244bb07eaf65f0accd0c427a2b4e096b1cb",
+    "resources/lab/changement.diff": "9e7ca34d2d3b28f6c69b708ea3fa7388e6a94a6d9b63ea8267a2b68e1aa89f89",
+    "resources/lab/initial-resultat.txt": "7dafbd013a34230be421ad60e642edcd1acc738b3e157074594de9d34365794b",
+    "resources/lab/fiche-evaluation.md": "1267727a1d6d3aa9c47bf5077f0c43c92e85be0a2cb412f7c9cbe3d88d36eda8",
+    "resources/lab/LIRE-MOI.md": "a41799e616a9ce895fb8c61faea86dfaa725f162fd3acc01680a77abd9873a06",
+    "resources/lab/proposition-incorrecte-resultat.txt": "22fd7428f2f07dbc020aba78f5e09e081c477b5bd3b741b7accb031f1b3e47e9",
+    "resources/lab/brief.md": "f5490510784a7e25befc4db2bf3a096bcc8eb8e923727c5336d7fb80f9d554ce",
+    "resources/lab/avec-tests-resultat.txt": "99efa04d9238a050e65fffa8f9bbf5aa35c142960881613a36a4dfaf4f82f7e9",
+    "resources/lab/corrige-resultat.txt": "6d15697d3f677b8d0ef85374b81ed03fccd2e02d896bc6c26d1b9999d2f4d7fe",
+    "resources/lab/resultats.json": "1c61c9e1c6a5b7ae1af05134a58714719c1f71385eab7aa29abc7403adaadb63",
+    "resources/lab30/fiche-pilote.md": "9118d133a599e420b4c73cc5464a63a668582b541d53118db8a14d15ea63917d",
+    "resources/lab30/README.md": "062482a2103833a00d61babcf1558623e404900c2bb8f52cbc5e33d7a8170441",
+    "resources/lab30/laboratoire.py": "30da081ff3e0200914589fe88fcef14f72444613c803516690fa55da8aae9590",
+    "resources/lab30/resultats.json": "4e5b2c45275041d4baa603d8448572776c32acffc8c276ac129251491315f9fc",
+    "resources/lab604/grille-decision.md": "e8702ce4b662fba16b1663df4ea364eba644cd0b44cd45149eb1943f64e21bf0",
+    "resources/lab604/charte-pilote.md": "a76736449560e3176f72f54c5c7879366d4cc0d0f9d45234c145a3a06c639c32",
+    "resources/lab602/diagnostic.md": "3c0908de72c9ca608d3225317953a4797acde60321334643d88980a6e0ea2be1",
+    "resources/lab30/repli/execution.txt": "79149f737c5e21dddc31440a45f3d982b657b0488f6c78730ae6cc007221b894",
+    "resources/lab30/repli/recovery.py": "e2289b58b84b14186b6226654a5032bea20889fefc7e07e49ac5d821363d5769",
+    "resources/lab30/repli/runbook.md": "b7546eda7bfe885ce929ba18b4cde8bf3b0b178b13c991784f540d06adc648c3",
+    "resources/lab30/repli/decision.md": "bd8f97bb3f1f346eb0f15f91b1ceb908ffaa7442440240d50ec679b8a804b705",
+    "resources/lab30/repli/resultats.json": "ebf0d667a772cd29f3987291fff40ad31ae99446894ccdbc7f7d64893c24f090",
+    "resources/lab30/release-digest/variantes-resultats.json": "060ce917ad9629d2f664d918a6e42a320821399bb9999b174ae96d6f67b03308",
+    "resources/lab30/release-digest/requirements.md": "846c9d7973f205349464befa8c4f8184b325fbe090d2a292901c7c6eb9a8cc7d",
+    "resources/lab30/release-digest/variantes-execution.txt": "060ce917ad9629d2f664d918a6e42a320821399bb9999b174ae96d6f67b03308",
+    "resources/lab30/release-digest/compare_variants.py": "009473484e1f590e70005737b2a50de007f663cce7efce1affc86d476a886389",
+    "resources/lab30/release-digest/report.md": "cd5b9c9f23c819c68f2040a120de0597922afbb46138191cd68dda0b9343f155",
+    "resources/lab30/release-digest/release_digest.py": "5f3d159f082655e6afe28f0f8f725de3f43afc4b5dd33ca1df31c447b814132f",
+    "resources/lab30/release-digest/input.json": "90cada33239cb045188cbef0d7d132c96ef5988fb7843f5ff13c451a7bff5d49",
+    "resources/lab30/release-digest/tasks.md": "6667a2a66c9a23d36bce060defed3c47d77ecd4b54d835f88350bf68bf10eec0",
+    "resources/lab30/release-digest/test_release_digest.py": "4b498db6a59bc58c60557e436cf576c02653939b1827919e1730c20b0eb8a539",
+    "resources/lab30/release-digest/design.md": "b0611ffcc687d7bceabd685c1c51e78c7b94713aa77cc8d70138759570e4dc7e",
+    "resources/lab30/release-digest/revue.md": "27785b8e4214e7ea381a06aab2673d1fff8b904dec76a19ff90941ae79734292",
+    "resources/lab30/release-digest/tests-resultat.txt": "2b29a6edeba1604b51f37ae0a09affb1a6ae5533391297b959e4b9ab4db1b947",
+    "resources/lab30/cache/execution.txt": "563529e7d744fe2b45da9c5bab6afb487590314a004b3786692e4d9dd1f45bbc",
+    "resources/lab30/cache/README.md": "4a771846ed7a53bd17dc406f3abe716caba9c134fdee40684745bc1bd1ce3836",
+    "resources/lab30/cache/cache_lab.py": "90d6c435586eaeee9cf4d016c5a8c13a1e08a83aa567ab117b42244acc6ac2e7",
+    "resources/lab30/cache/resultats.json": "f8c064cc0e76c3ca3353cf2c79d58762d7e23ac38daf135c6ce29d9a904dd49a",
+    "resources/lab30/evidence/check_evidence.py": "0ffced885d89f5fb56875f99adff2f2930b528487ef73cce79ebf071ba7d3ad4",
+    "resources/lab30/evidence/execution.txt": "f5cf6ec4d73b724b5dd9ecfe1077dbfc488ebd9cd2bc3e93f7820d5e120f1eff",
+    "resources/lab30/evidence/README.md": "378396adf6ddc19e299584f6f77418945e4f8cb0aa1a3a79e2669d8cff244402",
+    "resources/lab30/evidence/documents.json": "fca54d7940b027e0c15dc47e128fce3f9ac86c7156b61210ec20ea6a3e8a4b22",
+    "resources/lab30/evidence/resultats.json": "f5cf6ec4d73b724b5dd9ecfe1077dbfc488ebd9cd2bc3e93f7820d5e120f1eff",
+    "resources/lab30/release-app/server.py": "5dde3cdcb9b05769ad28e54b6cbedba04e325aab429232d849f58169d1ce2242",
+    "resources/lab30/release-app/app.json": "61ee368435d8042f0b1ac484bb7fcc63194b170d2011b104dfc87019e337d86e",
+    "resources/lab30/release-app/check_app.py": "75989c4781de931a952033bb27620316c2b789fd88b0c7f6ed185cd9ceb95bd0",
+    "resources/lab30/release-app/README.md": "73b42ca91bbcd50a10f90055435da787115492f96869ae856b07b186cd029111",
+    "resources/lab30/release-app/standalone.html": "b5260c4728f44aab1f22628b64fd35f2a53eca18a9bc4213eae54bdd3680f430",
+    "resources/lab30/release-app/tests-resultat.txt": "054d70ce78072ef9412d4f5ba3870c17db2d7bdc1d2a91d8c2f0ad27afc01c26",
+    "resources/lab30/bot/profil-pilote.md": "042fb9e2eb463895018442d01f910e8f470336c85a74b48ed09befb218306695",
+    "resources/lab30/bot/execution.txt": "b9447cb2e94afd9e56f7e3bda6fde5ddeef6aeed9ac0331558e290817144f825",
+    "resources/lab30/bot/replay_bot.py": "5e0975861f8bed01b1bd9a8a654b4d45263a7cc2a38be4da6ff4805b1cf6b33a",
+    "resources/lab30/bot/resultats.json": "b9447cb2e94afd9e56f7e3bda6fde5ddeef6aeed9ac0331558e290817144f825",
+    "resources/lab30/service/pilot.py": "a520b384811ac5c9d0bbb86ba0e3f79b7039060895614d5199d6f7c671ac9f0c",
+    "resources/lab30/service/fiche-google.md": "462b5e5b6c762df422f304a08fdb635dca347013f56772f0a730424da9ccd861",
+    "resources/lab30/service/execution.txt": "87c8fa915ed957627ea58e4b97002f8f5a2a0f40af3726348e38c17666053acd",
+    "resources/lab30/service/resultats.json": "138a92863778cc5208b9ee01ea6db8f3315b01313e780d2f7d82bf70c1f96da5",
+    "resources/lab30/release-app/ui/index.mjs": "98551bad6871616fed459b3e2d619a7635094c7f0db04a482416540c8fd29744",
+    "resources/lab30/release-app/backend/service.py": "332a55c78f0d751f2eac53047e2239870d8d442cbeb3742e0d7c62dcf966f602",
+    "resources/lab30/release-app/backend/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resources/lab30/release-app/backend/core.py": "5f3d159f082655e6afe28f0f8f725de3f43afc4b5dd33ca1df31c447b814132f",
+    "resources/lab30/release-app/backend/routes.py": "b8cc30785c74da97465a2a5d3f17d0c3e091cb9f5d687fdc112919ad16209281",
+    "resources/lab/proposition-total/test_total.py": "3438df11783ac37c66d7cf594e3903681b031ebb9b0d9410e65267ebf94fd235",
+    "resources/lab/proposition-total/total.py": "dc6b0cb346c8eb97c9d2918f9f58ef09a0dc57644ff28e0f02f5e2091173d275",
+    "resources/lab/initial/test_total.py": "da367072457188063c5d8401ea00004e0247539cddea49644518b30b21310664",
+    "resources/lab/initial/total.py": "8d1e887a6d3bbe4b2fb43f71dd11c200176339bf01f0a619650a3b2b5c17e199",
+    "resources/lab/avec-tests/test_total.py": "3438df11783ac37c66d7cf594e3903681b031ebb9b0d9410e65267ebf94fd235",
+    "resources/lab/avec-tests/total.py": "8d1e887a6d3bbe4b2fb43f71dd11c200176339bf01f0a619650a3b2b5c17e199",
+    "resources/lab/corrige/test_total.py": "3438df11783ac37c66d7cf594e3903681b031ebb9b0d9410e65267ebf94fd235",
+    "resources/lab/corrige/total.py": "7226f5b949fe72ab1296f342bf90b24ed7fb2c13d0f82e8e4d880e4a6a71ff93",
+    "resources/lab/proposition-incorrecte/test_total.py": "3438df11783ac37c66d7cf594e3903681b031ebb9b0d9410e65267ebf94fd235",
+    "resources/lab/proposition-incorrecte/total.py": "bcc2b2bcd87070eb47f646410139b4af823c662b766e365745d5de98be63d3df"
+  },
+  "loopback_example_files": [
+    "resources/lab30/README.md",
+    "resources/lab30/release-app/README.md",
+    "resources/lab30/release-app/server.py",
+    "resources/lab30/release-app/check_app.py"
+  ]
+}

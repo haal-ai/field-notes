@@ -1,0 +1,152 @@
+{
+  "notice": "Simulation déterministe de contrat ; aucun modèle ni test de charge GPU.",
+  "A": {
+    "http_success_equivalent": 10,
+    "accepted": 10,
+    "total": 10,
+    "cases": [
+      {
+        "id": 1,
+        "expected": "attendu-1",
+        "observed": "attendu-1",
+        "accepted": true
+      },
+      {
+        "id": 2,
+        "expected": "attendu-2",
+        "observed": "attendu-2",
+        "accepted": true
+      },
+      {
+        "id": 3,
+        "expected": "attendu-3",
+        "observed": "attendu-3",
+        "accepted": true
+      },
+      {
+        "id": 4,
+        "expected": "attendu-4",
+        "observed": "attendu-4",
+        "accepted": true
+      },
+      {
+        "id": 5,
+        "expected": "attendu-5",
+        "observed": "attendu-5",
+        "accepted": true
+      },
+      {
+        "id": 6,
+        "expected": "attendu-6",
+        "observed": "attendu-6",
+        "accepted": true
+      },
+      {
+        "id": 7,
+        "expected": "attendu-7",
+        "observed": "attendu-7",
+        "accepted": true
+      },
+      {
+        "id": 8,
+        "expected": "attendu-8",
+        "observed": "attendu-8",
+        "accepted": true
+      },
+      {
+        "id": 9,
+        "expected": "attendu-9",
+        "observed": "attendu-9",
+        "accepted": true
+      },
+      {
+        "id": 10,
+        "expected": "attendu-10",
+        "observed": "attendu-10",
+        "accepted": true
+      }
+    ]
+  },
+  "B": {
+    "http_success_equivalent": 10,
+    "accepted": 8,
+    "total": 10,
+    "cases": [
+      {
+        "id": 1,
+        "expected": "attendu-1",
+        "observed": "attendu-1",
+        "accepted": true
+      },
+      {
+        "id": 2,
+        "expected": "attendu-2",
+        "observed": "attendu-2",
+        "accepted": true
+      },
+      {
+        "id": 3,
+        "expected": "attendu-3",
+        "observed": "incomplet-3",
+        "accepted": false
+      },
+      {
+        "id": 4,
+        "expected": "attendu-4",
+        "observed": "attendu-4",
+        "accepted": true
+      },
+      {
+        "id": 5,
+        "expected": "attendu-5",
+        "observed": "attendu-5",
+        "accepted": true
+      },
+      {
+        "id": 6,
+        "expected": "attendu-6",
+        "observed": "attendu-6",
+        "accepted": true
+      },
+      {
+        "id": 7,
+        "expected": "attendu-7",
+        "observed": "attendu-7",
+        "accepted": true
+      },
+      {
+        "id": 8,
+        "expected": "attendu-8",
+        "observed": "incomplet-8",
+        "accepted": false
+      },
+      {
+        "id": 9,
+        "expected": "attendu-9",
+        "observed": "attendu-9",
+        "accepted": true
+      },
+      {
+        "id": 10,
+        "expected": "attendu-10",
+        "observed": "attendu-10",
+        "accepted": true
+      }
+    ]
+  },
+  "checks": {
+    "unknown_key": true,
+    "wrong_project": true,
+    "unapproved_fallback": true,
+    "refusals_before_execution": true,
+    "approved_fallback_B": true,
+    "budget_limit": true,
+    "not_ready_refused": true
+  },
+  "external_calls": 0,
+  "decision": {
+    "required": 9,
+    "A": "admis sur les cas fictifs",
+    "B": "non admis sur le périmètre complet ; corriger ou réduire explicitement le périmètre"
+  }
+}

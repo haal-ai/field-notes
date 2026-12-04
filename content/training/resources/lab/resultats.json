@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-03",
+  "python": "3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "scope": "Code Python exécuté localement. Les propositions de code sont des variantes préparées pour le cours, pas des sorties attribuées à un modèle.",
+  "stages": [
+    {
+      "id": "proposition-total",
+      "tests": 6,
+      "passed": 5,
+      "failed": 1,
+      "exit_code": 1,
+      "command": "python3 -m unittest -v",
+      "result_file": "proposition-total-resultat.txt"
+    },
+    {
+      "id": "initial",
+      "tests": 4,
+      "passed": 4,
+      "failed": 0,
+      "exit_code": 0,
+      "command": "python3 -m unittest -v",
+      "result_file": "initial-resultat.txt"
+    },
+    {
+      "id": "avec-tests",
+      "tests": 6,
+      "passed": 4,
+      "failed": 2,
+      "exit_code": 1,
+      "command": "python3 -m unittest -v",
+      "result_file": "avec-tests-resultat.txt"
+    },
+    {
+      "id": "proposition-incorrecte",
+      "tests": 6,
+      "passed": 5,
+      "failed": 1,
+      "exit_code": 1,
+      "command": "python3 -m unittest -v",
+      "result_file": "proposition-incorrecte-resultat.txt"
+    },
+    {
+      "id": "corrige",
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "exit_code": 0,
+      "command": "python3 -m unittest -v",
+      "result_file": "corrige-resultat.txt"
+    }
+  ],
+  "before": "def total_centimes(lines):\n    return sum(line[\"price_centimes\"] * line[\"quantity\"] for line in lines)\n",
+  "after": "def total_centimes(lines):\n    total = 0\n    for line in lines:\n        if line[\"quantity\"] < 0:\n            raise ValueError(\"quantity must be non-negative\")\n        total += line[\"price_centimes\"] * line[\"quantity\"]\n    return total\n",
+  "incorrect": "def total_centimes(lines):\n    total = 0\n    for line in lines:\n        if line[\"quantity\"] <= 0:\n            raise ValueError(\"quantity must be non-negative\")\n        total += line[\"price_centimes\"] * line[\"quantity\"]\n    return total\n",
+  "incorrect_total": "def total_centimes(lines):\n    total = sum(line[\"price_centimes\"] * line[\"quantity\"] for line in lines)\n    if total < 0:\n        raise ValueError(\"quantity must be non-negative\")\n    return total\n",
+  "diff": "--- avant/total.py\n+++ apres/total.py\n@@ -1,2 +1,7 @@\n def total_centimes(lines):\n-    return sum(line[\"price_centimes\"] * line[\"quantity\"] for line in lines)\n+    total = 0\n+    for line in lines:\n+        if line[\"quantity\"] < 0:\n+            raise ValueError(\"quantity must be non-negative\")\n+        total += line[\"price_centimes\"] * line[\"quantity\"]\n+    return total\n"
+}

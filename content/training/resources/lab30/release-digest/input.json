@@ -1,0 +1,6 @@
+[
+ {"id":"R1","version":"1.0","source":"doc-A-v1","state":"published"},
+ {"id":"R2","version":"0.8","source":"doc-B-v1","state":"draft"},
+ {"id":"R1","version":"1.1","source":"doc-A-v2","state":"published"},
+ {"id":"R3","version":"2.0","source":"doc-C-v1","state":"published"}
+]

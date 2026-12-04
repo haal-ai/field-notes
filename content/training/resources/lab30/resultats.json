@@ -1,0 +1,984 @@
+{
+  "date": "2026-12-03",
+  "scope": "Calculs, contrats et simulations déterministes ; pas de benchmark de modèle ou GPU. Serveur HTTP de test local éphémère. Aucun bot ni schedule créé.",
+  "checks": [
+    {
+      "folder": "release-digest",
+      "arguments": [
+        "-m",
+        "unittest",
+        "-v",
+        "test_release_digest.py"
+      ],
+      "exit_code": 0,
+      "log": "release-digest/tests-resultat.txt",
+      "optional_adapter_test_skipped": false
+    },
+    {
+      "folder": "release-digest",
+      "arguments": [
+        "compare_variants.py"
+      ],
+      "exit_code": 0,
+      "log": "release-digest/variantes-execution.txt",
+      "optional_adapter_test_skipped": false
+    },
+    {
+      "folder": "evidence",
+      "arguments": [
+        "check_evidence.py"
+      ],
+      "exit_code": 0,
+      "log": "evidence/execution.txt",
+      "optional_adapter_test_skipped": false
+    },
+    {
+      "folder": "bot",
+      "arguments": [
+        "replay_bot.py"
+      ],
+      "exit_code": 0,
+      "log": "bot/execution.txt",
+      "optional_adapter_test_skipped": false
+    },
+    {
+      "folder": "release-app",
+      "arguments": [
+        "-m",
+        "unittest",
+        "-v",
+        "check_app.py"
+      ],
+      "exit_code": 0,
+      "log": "release-app/tests-resultat.txt",
+      "optional_adapter_test_skipped": false
+    },
+    {
+      "folder": "service",
+      "arguments": [
+        "pilot.py"
+      ],
+      "exit_code": 0,
+      "log": "service/execution.txt",
+      "optional_adapter_test_skipped": false
+    },
+    {
+      "folder": "cache",
+      "arguments": [
+        "cache_lab.py"
+      ],
+      "exit_code": 0,
+      "log": "cache/execution.txt",
+      "optional_adapter_test_skipped": false
+    },
+    {
+      "folder": "repli",
+      "arguments": [
+        "recovery.py"
+      ],
+      "exit_code": 0,
+      "log": "repli/execution.txt",
+      "optional_adapter_test_skipped": false
+    }
+  ],
+  "fixture_results": {
+    "variants": {
+      "correct": {
+        "weak_pass": 2,
+        "weak_total": 2,
+        "strong_pass": 6,
+        "strong_total": 6,
+        "cases": [
+          {
+            "case": "published",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "draft",
+            "expected": [],
+            "observed": [],
+            "passed": true
+          },
+          {
+            "case": "replace",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.1",
+                "source": "doc-A-v2"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.1",
+                "source": "doc-A-v2"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "withdraw",
+            "expected": [],
+            "observed": [],
+            "passed": true
+          },
+          {
+            "case": "publish_after_draft",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "sort",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              },
+              {
+                "id": "R3",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              },
+              {
+                "id": "R3",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          }
+        ]
+      },
+      "keep_first": {
+        "weak_pass": 2,
+        "weak_total": 2,
+        "strong_pass": 3,
+        "strong_total": 6,
+        "cases": [
+          {
+            "case": "published",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "draft",
+            "expected": [],
+            "observed": [],
+            "passed": true
+          },
+          {
+            "case": "replace",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.1",
+                "source": "doc-A-v2"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": false
+          },
+          {
+            "case": "withdraw",
+            "expected": [],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": false
+          },
+          {
+            "case": "publish_after_draft",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [],
+            "passed": false
+          },
+          {
+            "case": "sort",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              },
+              {
+                "id": "R3",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              },
+              {
+                "id": "R3",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          }
+        ]
+      },
+      "filter_first": {
+        "weak_pass": 2,
+        "weak_total": 2,
+        "strong_pass": 5,
+        "strong_total": 6,
+        "cases": [
+          {
+            "case": "published",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "draft",
+            "expected": [],
+            "observed": [],
+            "passed": true
+          },
+          {
+            "case": "replace",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.1",
+                "source": "doc-A-v2"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.1",
+                "source": "doc-A-v2"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "withdraw",
+            "expected": [],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": false
+          },
+          {
+            "case": "publish_after_draft",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "sort",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              },
+              {
+                "id": "R3",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              },
+              {
+                "id": "R3",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          }
+        ]
+      },
+      "descending": {
+        "weak_pass": 2,
+        "weak_total": 2,
+        "strong_pass": 5,
+        "strong_total": 6,
+        "cases": [
+          {
+            "case": "published",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "draft",
+            "expected": [],
+            "observed": [],
+            "passed": true
+          },
+          {
+            "case": "replace",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.1",
+                "source": "doc-A-v2"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.1",
+                "source": "doc-A-v2"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "withdraw",
+            "expected": [],
+            "observed": [],
+            "passed": true
+          },
+          {
+            "case": "publish_after_draft",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": true
+          },
+          {
+            "case": "sort",
+            "expected": [
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              },
+              {
+                "id": "R3",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "observed": [
+              {
+                "id": "R3",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              },
+              {
+                "id": "R1",
+                "state": "published",
+                "version": "1.0",
+                "source": "doc-A"
+              }
+            ],
+            "passed": false
+          }
+        ]
+      }
+    },
+    "evidence": {
+      "kind": "vecteurs inventés ; cosinus et contrôles de fixtures exécutés",
+      "query_vector": [
+        1,
+        0
+      ],
+      "raw_ranking": [
+        {
+          "id": "guide-A-v1",
+          "score": 1.0
+        },
+        {
+          "id": "restricted-D-v1",
+          "score": 0.9987523388778446
+        },
+        {
+          "id": "guide-A-v2",
+          "score": 0.8
+        },
+        {
+          "id": "policy-P-v1",
+          "score": 0.5000000000000001
+        },
+        {
+          "id": "other-C-v1",
+          "score": 0.0
+        }
+      ],
+      "authorized_ranking": [
+        {
+          "id": "guide-A-v1",
+          "score": 1.0
+        },
+        {
+          "id": "guide-A-v2",
+          "score": 0.8
+        },
+        {
+          "id": "policy-P-v1",
+          "score": 0.5000000000000001
+        }
+      ],
+      "top2_without_version_filter": [
+        {
+          "id": "guide-A-v1",
+          "score": 1.0
+        },
+        {
+          "id": "guide-A-v2",
+          "score": 0.8
+        }
+      ],
+      "recall_gold_in_top2": 0.5,
+      "top2_with_current_filter": [
+        {
+          "id": "guide-A-v2",
+          "score": 0.8
+        },
+        {
+          "id": "policy-P-v1",
+          "score": 0.5000000000000001
+        }
+      ],
+      "recall_filtered": 1.0,
+      "correct_value_wrong_source": false,
+      "correct_value_current_source": true,
+      "restricted_returned": false,
+      "warning": "Le cosinus ne vérifie ni la vérité ni la fraîcheur ; le validateur de citation est limité aux faits exacts de cette fixture."
+    },
+    "bot": {
+      "kind": "rejeu local déterministe ; aucun agent ou schedule activé",
+      "normal": {
+        "state": "draft_ready",
+        "attempts": 1,
+        "drafts": [
+          {
+            "key": "report:2026-12-03",
+            "status": "draft",
+            "input_version": "fixture-v1",
+            "attempt": 1
+          }
+        ],
+        "external_messages_sent": 0,
+        "log": [
+          {
+            "event": "wake",
+            "key": "report:2026-12-03",
+            "decision": "start_attempt",
+            "attempt": 1,
+            "state": "running"
+          },
+          {
+            "event": "wake",
+            "key": "report:2026-12-03",
+            "decision": "coalesced",
+            "attempt": 1,
+            "state": "running"
+          },
+          {
+            "event": "complete",
+            "attempt": 1,
+            "state": "draft_ready"
+          },
+          {
+            "event": "wake",
+            "key": "report:2026-12-03",
+            "decision": "already_drafted",
+            "attempt": 1,
+            "state": "draft_ready"
+          }
+        ]
+      },
+      "retry": {
+        "state": "draft_ready",
+        "attempts": 2,
+        "drafts": [
+          {
+            "key": "report:2026-12-03",
+            "status": "draft",
+            "input_version": "fixture-v1",
+            "attempt": 2
+          }
+        ],
+        "external_messages_sent": 0,
+        "log": [
+          {
+            "event": "wake",
+            "key": "report:2026-12-03",
+            "decision": "start_attempt",
+            "attempt": 1,
+            "state": "running"
+          },
+          {
+            "event": "failed",
+            "attempt": 1,
+            "state": "failed"
+          },
+          {
+            "event": "wake",
+            "key": "report:2026-12-03",
+            "decision": "start_attempt",
+            "attempt": 2,
+            "state": "running"
+          },
+          {
+            "event": "complete",
+            "decision": "late_or_stale_result_held",
+            "attempt": 1,
+            "state": "running"
+          },
+          {
+            "event": "complete",
+            "attempt": 2,
+            "state": "draft_ready"
+          }
+        ]
+      },
+      "stopped": {
+        "state": "interrupted",
+        "attempts": 1,
+        "drafts": [],
+        "external_messages_sent": 0,
+        "log": [
+          {
+            "event": "wake",
+            "key": "report:2026-12-03",
+            "decision": "start_attempt",
+            "attempt": 1,
+            "state": "running"
+          },
+          {
+            "event": "pause",
+            "state": "running"
+          },
+          {
+            "event": "stop",
+            "attempt": 1,
+            "state": "interrupted"
+          },
+          {
+            "event": "complete",
+            "decision": "late_or_stale_result_held",
+            "attempt": 1,
+            "state": "interrupted"
+          },
+          {
+            "event": "wake",
+            "key": "report:2026-12-03",
+            "decision": "paused",
+            "attempt": 1,
+            "state": "interrupted"
+          }
+        ]
+      },
+      "autumn_clock": {
+        "UTC": [
+          "2026-10-25T00:30:00+00:00",
+          "2026-10-25T01:30:00+00:00"
+        ],
+        "Europe_Paris": [
+          "2026-10-25T02:30:00+02:00",
+          "2026-10-25T02:30:00+01:00"
+        ],
+        "note": "Deux instants distincts ont la même heure affichée ; offsets différents."
+      },
+      "temporary_state_roundtrip": true
+    },
+    "service": {
+      "notice": "Simulation déterministe de contrat ; aucun modèle ni test de charge GPU.",
+      "A": {
+        "http_success_equivalent": 10,
+        "accepted": 10,
+        "total": 10,
+        "cases": [
+          {
+            "id": 1,
+            "expected": "attendu-1",
+            "observed": "attendu-1",
+            "accepted": true
+          },
+          {
+            "id": 2,
+            "expected": "attendu-2",
+            "observed": "attendu-2",
+            "accepted": true
+          },
+          {
+            "id": 3,
+            "expected": "attendu-3",
+            "observed": "attendu-3",
+            "accepted": true
+          },
+          {
+            "id": 4,
+            "expected": "attendu-4",
+            "observed": "attendu-4",
+            "accepted": true
+          },
+          {
+            "id": 5,
+            "expected": "attendu-5",
+            "observed": "attendu-5",
+            "accepted": true
+          },
+          {
+            "id": 6,
+            "expected": "attendu-6",
+            "observed": "attendu-6",
+            "accepted": true
+          },
+          {
+            "id": 7,
+            "expected": "attendu-7",
+            "observed": "attendu-7",
+            "accepted": true
+          },
+          {
+            "id": 8,
+            "expected": "attendu-8",
+            "observed": "attendu-8",
+            "accepted": true
+          },
+          {
+            "id": 9,
+            "expected": "attendu-9",
+            "observed": "attendu-9",
+            "accepted": true
+          },
+          {
+            "id": 10,
+            "expected": "attendu-10",
+            "observed": "attendu-10",
+            "accepted": true
+          }
+        ]
+      },
+      "B": {
+        "http_success_equivalent": 10,
+        "accepted": 8,
+        "total": 10,
+        "cases": [
+          {
+            "id": 1,
+            "expected": "attendu-1",
+            "observed": "attendu-1",
+            "accepted": true
+          },
+          {
+            "id": 2,
+            "expected": "attendu-2",
+            "observed": "attendu-2",
+            "accepted": true
+          },
+          {
+            "id": 3,
+            "expected": "attendu-3",
+            "observed": "incomplet-3",
+            "accepted": false
+          },
+          {
+            "id": 4,
+            "expected": "attendu-4",
+            "observed": "attendu-4",
+            "accepted": true
+          },
+          {
+            "id": 5,
+            "expected": "attendu-5",
+            "observed": "attendu-5",
+            "accepted": true
+          },
+          {
+            "id": 6,
+            "expected": "attendu-6",
+            "observed": "attendu-6",
+            "accepted": true
+          },
+          {
+            "id": 7,
+            "expected": "attendu-7",
+            "observed": "attendu-7",
+            "accepted": true
+          },
+          {
+            "id": 8,
+            "expected": "attendu-8",
+            "observed": "incomplet-8",
+            "accepted": false
+          },
+          {
+            "id": 9,
+            "expected": "attendu-9",
+            "observed": "attendu-9",
+            "accepted": true
+          },
+          {
+            "id": 10,
+            "expected": "attendu-10",
+            "observed": "attendu-10",
+            "accepted": true
+          }
+        ]
+      },
+      "checks": {
+        "unknown_key": true,
+        "wrong_project": true,
+        "unapproved_fallback": true,
+        "refusals_before_execution": true,
+        "approved_fallback_B": true,
+        "budget_limit": true,
+        "not_ready_refused": true
+      },
+      "external_calls": 0,
+      "decision": {
+        "required": 9,
+        "A": "admis sur les cas fictifs",
+        "B": "non admis sur le périmètre complet ; corriger ou réduire explicitement le périmètre"
+      }
+    },
+    "cache": {
+      "notice": "Hypothèses inventées et simulation de clés exactes ; aucun moteur, GPU ou stockage distant mesuré.",
+      "fast": {
+        "bytes": 2147483648,
+        "bandwidth_bytes_s": 5000000000,
+        "hit_ratio": 0.6,
+        "reuses": 10,
+        "recompute_s": 1.2,
+        "lookup_s": 0.01,
+        "fixed_restore_s": 0.07,
+        "transfer_s": 0.4294967296,
+        "restore_s": 0.4994967296,
+        "amortized_write_s": 0.042949672960000004,
+        "expected_s": 0.83264771072,
+        "gain_s": 0.36735228927999997,
+        "break_even_hit": 0.0755880453345561
+      },
+      "slow": {
+        "bytes": 2147483648,
+        "bandwidth_bytes_s": 1000000000,
+        "hit_ratio": 0.6,
+        "reuses": 10,
+        "recompute_s": 1.2,
+        "lookup_s": 0.01,
+        "fixed_restore_s": 0.07,
+        "transfer_s": 2.147483648,
+        "restore_s": 2.217483648,
+        "amortized_write_s": 0.2147483648,
+        "expected_s": 2.0352385536,
+        "gain_s": -0.8352385536000002,
+        "break_even_hit": null
+      },
+      "cache_keys": [
+        {
+          "case": "exact",
+          "hit": true,
+          "expected": true
+        },
+        {
+          "case": "other_model",
+          "hit": false,
+          "expected": false
+        },
+        {
+          "case": "other_tenant",
+          "hit": false,
+          "expected": false
+        },
+        {
+          "case": "different_tokens",
+          "hit": false,
+          "expected": false
+        }
+      ],
+      "shared_bandwidth_example": {
+        "total_gbs": 5,
+        "simultaneous_equal_transfers": 4,
+        "ideal_per_transfer_gbs": 1.25,
+        "transfer_s_each": 1.7179869184
+      },
+      "external_calls": 0
+    },
+    "recovery": {
+      "notice": "Horaires fictifs ; aucun incident de production déclenché.",
+      "rto_objective_minutes": 30,
+      "rpo_objective_minutes": 0,
+      "simulated_recovery_minutes": 18.0,
+      "simulated_potential_loss_minutes": 5.0,
+      "rto_met_in_scenario": true,
+      "rpo_met_in_scenario": false,
+      "complete_acceptance": false,
+      "quality_gate": {
+        "required": 9,
+        "total": 10,
+        "candidate_B_accepted": 8,
+        "admitted_for_full_scope": false
+      },
+      "external_calls": 0
+    }
+  },
+  "external_model_calls": 0,
+  "rented_resources": 0,
+  "ready": true
+}

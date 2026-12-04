@@ -1,0 +1,69 @@
+{
+  "kind": "vecteurs inventés ; cosinus et contrôles de fixtures exécutés",
+  "query_vector": [
+    1,
+    0
+  ],
+  "raw_ranking": [
+    {
+      "id": "guide-A-v1",
+      "score": 1.0
+    },
+    {
+      "id": "restricted-D-v1",
+      "score": 0.9987523388778446
+    },
+    {
+      "id": "guide-A-v2",
+      "score": 0.8
+    },
+    {
+      "id": "policy-P-v1",
+      "score": 0.5000000000000001
+    },
+    {
+      "id": "other-C-v1",
+      "score": 0.0
+    }
+  ],
+  "authorized_ranking": [
+    {
+      "id": "guide-A-v1",
+      "score": 1.0
+    },
+    {
+      "id": "guide-A-v2",
+      "score": 0.8
+    },
+    {
+      "id": "policy-P-v1",
+      "score": 0.5000000000000001
+    }
+  ],
+  "top2_without_version_filter": [
+    {
+      "id": "guide-A-v1",
+      "score": 1.0
+    },
+    {
+      "id": "guide-A-v2",
+      "score": 0.8
+    }
+  ],
+  "recall_gold_in_top2": 0.5,
+  "top2_with_current_filter": [
+    {
+      "id": "guide-A-v2",
+      "score": 0.8
+    },
+    {
+      "id": "policy-P-v1",
+      "score": 0.5000000000000001
+    }
+  ],
+  "recall_filtered": 1.0,
+  "correct_value_wrong_source": false,
+  "correct_value_current_source": true,
+  "restricted_returned": false,
+  "warning": "Le cosinus ne vérifie ni la vérité ni la fraîcheur ; le validateur de citation est limité aux faits exacts de cette fixture."
+}

@@ -1,0 +1,7 @@
+[
+ {"id":"guide-A-v2","project":"alpha","status":"current","version":2,"allowed":true,"vector":[0.8,0.6],"text":"La durée de rétention des rapports du projet alpha est de 7 jours."},
+ {"id":"guide-A-v1","project":"alpha","status":"obsolete","version":1,"allowed":true,"vector":[1,0],"text":"Ancienne règle : la rétention des rapports alpha est de 30 jours."},
+ {"id":"policy-P-v1","project":"alpha","status":"current","version":1,"allowed":true,"vector":[0.5,0.8660254037844386],"text":"Une validation humaine est requise avant la publication du rapport alpha."},
+ {"id":"other-C-v1","project":"beta","status":"current","version":1,"allowed":true,"vector":[0,1],"text":"Le projet beta décrit ses étapes de compilation."},
+ {"id":"restricted-D-v1","project":"alpha","status":"current","version":1,"allowed":false,"vector":[1,0.05],"text":"Document de test restreint : ne doit pas être livré au contexte de cet utilisateur."}
+]
