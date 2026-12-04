@@ -1,5 +1,82 @@
 [
   {
+    "id": "ff5a1cded954790a",
+    "date": "2026-12-03",
+    "vendor": "AWS",
+    "theme": "Sécurité",
+    "title_fr": "AWS MadPot : les systèmes d'IA sont la cible qui croît le plus vite",
+    "text_fr": "Les tentatives d'exploitation de failles connues dans les systèmes d'IA ont augmenté d'environ 800 % entre le T1 et le T3 2026 ; les serveurs MCP sont visés par l'empoisonnement par instructions cachées.",
+    "urls": [
+      "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+    ]
+  },
+  {
+    "id": "6f69783a2304f06d",
+    "date": "2026-12-03",
+    "vendor": "Anthropic",
+    "theme": "Outils et agents",
+    "title_fr": "Claude Platform : provider Terraform (beta)",
+    "text_fr": "Le provider Terraform (beta) gère les workspaces, les comptes de service et les ressources Managed Agents sous forme de code.",
+    "urls": [
+      "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform"
+    ]
+  },
+  {
+    "id": "6166d25c382a8e3f",
+    "date": "2026-12-03",
+    "vendor": "OpenAI",
+    "theme": "Recherche et benchmarks",
+    "title_fr": "Comment nous mesurons l'alignement",
+    "text_fr": "Pourquoi l'évaluation des agents a besoin à la fois de tests reproductibles, d'observation en conditions réelles et d'audits adverses.",
+    "urls": [
+      "https://openai.com/index/how-we-measure-alignment/"
+    ]
+  },
+  {
+    "id": "5bd30a8835cb11de",
+    "date": "2026-12-03",
+    "vendor": "GitHub / Copilot",
+    "theme": "Outils et agents",
+    "title_fr": "17 connecteurs Copilot de plus en public preview",
+    "text_fr": "17 services de plus (Azure DevOps, Trello, Cypress, Semgrep...) sous forme de serveurs MCP vérifiés par GitHub, en public preview.",
+    "urls": [
+      "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+    ]
+  },
+  {
+    "id": "4d9d90f20572c970",
+    "date": "2026-12-03",
+    "vendor": "Cognition / Devin",
+    "theme": "Business",
+    "title_fr": "Cognition lève plus de 3 Md$ pour une valorisation de 78 Md$",
+    "text_fr": "Cognition a levé plus de 3 milliards de dollars pour une valorisation de 78 milliards, sous la direction de Founders Fund, General Catalyst, Lightspeed, Khosla Ventures et Avenir. Le run rate est passé de près de 900 M$ à plus de 1,4 Md$ depuis septembre ; Devin Bots et la sécurité sont les deux priorités.",
+    "urls": [
+      "https://cognition.com/blog/cognition-at-78b"
+    ]
+  },
+  {
+    "id": "2c61a93c47603086",
+    "date": "2026-12-03",
+    "vendor": "Google",
+    "theme": "Outils et agents",
+    "title_fr": "Instructions en cours de conversation dans l'API Gemini",
+    "text_fr": "Les instructions système et les changements d'outils en cours de conversation (preview, Interactions API) gardent le prompt cache intact.",
+    "urls": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    ]
+  },
+  {
+    "id": "00331eb27a4ae20c",
+    "date": "2026-12-03",
+    "vendor": "GitHub / Copilot",
+    "theme": "Sécurité",
+    "title_fr": "Copilot code review : analyses des vulnérabilités et des licences des dépendances",
+    "text_fr": "Analyses des vulnérabilités et des licences des dépendances sur les pull requests (public preview, désactivées par défaut).",
+    "urls": [
+      "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+    ]
+  },
+  {
     "id": "c23a2ab72aa43009",
     "date": "2026-12-02",
     "vendor": "Aurora PostgreSQL branching",
@@ -33,6 +110,17 @@
     ]
   },
   {
+    "id": "9642a516b9361479",
+    "date": "2026-12-02",
+    "vendor": "Google",
+    "theme": "Modèles",
+    "title_fr": "Gemini 4 Live et Gemini 4 Live Translate",
+    "text_fr": "Gemini 4 Live : voix en temps réel plus rapide et traduction en direct dans plus de 70 langues, déploiement en cours.",
+    "urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    ]
+  },
+  {
     "id": "90c9c36897720cca",
     "date": "2026-12-02",
     "vendor": "AWS Ops Agent code change risk analysis",
@@ -52,6 +140,17 @@
     "text_fr": "GitHub - pull_request_target : bloqué par défaut dans les dépôts publics concernés à partir du 2 déc., sauf si une politique d'événements Actions l'autorise.",
     "urls": [
       "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+    ]
+  },
+  {
+    "id": "7c78c1e5c9686b76",
+    "date": "2026-12-02",
+    "vendor": "GitHub",
+    "theme": "Outils et agents",
+    "title_fr": "Détail des tokens par modèle dans l'API REST d'usage IA de GitHub",
+    "text_fr": "L'API REST d'usage IA de GitHub expose désormais la consommation de tokens par modèle, par utilisateur et par période, y compris l'usage en entrée, en sortie et en cache. Utile pour alimenter des tableaux de bord internes et analyser la consommation. Ce sont des comptes de tokens bruts, pas des coûts facturés ni une mesure de la qualité des réponses.",
+    "urls": [
+      "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
     ]
   },
   {
@@ -119,6 +218,20 @@
     "text_fr": "AWS - Amplify : des agents ou des développeurs déploient une application web avec hébergement, base de données et auth vers une URL en ligne en moins d'une minute, avec un skill Amplify pour les agents de code.",
     "urls": [
       "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
+    ]
+  },
+  {
+    "id": "645d1d06fa18f49a",
+    "date": "2026-12-01",
+    "vendor": "AWS / Strands Agents",
+    "theme": "Outils et agents",
+    "title_fr": "Strands Rust SDK 0.1.0, Rust Harness 0.1.0 et harness-cli 0.6.1",
+    "text_fr": "Strands ajoute la prise en charge native de Rust. Le premier SDK Rust et le premier harness d'agent permettent de construire des agents directement en Rust, avec outils, sessions et intégrations de modèles. C'est une option de langage importante en plus de Python et TypeScript. La couverture reste partielle : cette première version n'inclut pas encore l'orchestration multi-agents (Graph, Swarm ou A2A), le streaming bidirectionnel, ni tous les fournisseurs de modèles. À explorer pour des services en Rust, en gardant ces limites en tête.",
+    "urls": [
+      "https://github.com/strands-agents/harness-sdk/releases/tag/rust/v0.1.0",
+      "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1",
+      "https://github.com/strands-agents/harness-sdk/releases/tag/python/v1.69.0",
+      "https://github.com/strands-agents/harness-sdk/pull/6447"
     ]
   },
   {
