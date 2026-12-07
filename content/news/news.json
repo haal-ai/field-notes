@@ -1,5 +1,137 @@
 [
   {
+    "id": "cb3a5d345b380d78",
+    "date": "2026-12-07",
+    "vendor": "Cursor",
+    "theme": "Outils et agents",
+    "title_fr": "Les Cursor Cloud Agents sont multijoueurs par défaut",
+    "text_fr": "Multijoueur par défaut : les coéquipiers pilotent un agent en cours d'exécution depuis Slack, Teams, Linear, GitHub ou Jira, avec authentification et facturation par utilisateur.",
+    "urls": [
+      "https://cursor.com/changelog/multiplayer-slack"
+    ]
+  },
+  {
+    "id": "841cd7282e2f052b",
+    "date": "2026-12-07",
+    "vendor": "Anthropic",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Grosse panne de Claude ce matin sur Claude.ai, l'API, Claude Code et Cowork",
+    "text_fr": "Grosse panne de Claude ce matin sur Claude.ai, l'API, Claude Code et Cowork",
+    "urls": [
+      "https://econotimes.com/Claude-Platforms-Report-Elevated-Errors-as-Anthropic-Investigates-Outage-1784089"
+    ]
+  },
+  {
+    "id": "e47ee98c97c2c9f6",
+    "date": "2026-12-04",
+    "vendor": "MiniMax",
+    "theme": "Modèles",
+    "title_fr": "MiniMax M4",
+    "text_fr": "Lancement avec des weights prévus ; aucun changement de paradigme clair n'est établi.",
+    "urls": [
+      "https://www.minimax.io/blog/m4"
+    ]
+  },
+  {
+    "id": "abfca278696e440a",
+    "date": "2026-12-04",
+    "vendor": "DDN",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "DDN présente un niveau de KV cache partagé sur Infinia (article sponsorisé)",
+    "text_fr": "DDN présente un niveau de KV cache partagé sur Infinia (article sponsorisé)",
+    "urls": [
+      "https://techstrong.ai/sponsored-content/ddn-and-the-shared-kv-cache-keep-gpus-busy/"
+    ]
+  },
+  {
+    "id": "9cc1c58ad00e9bd1",
+    "date": "2026-12-04",
+    "vendor": "GitHub / Copilot",
+    "theme": "Outils et agents",
+    "title_fr": "GitHub Copilot dans VS Code : versions de novembre 2026",
+    "text_fr": "Les versions de novembre ajoutent Browser Use (preview), le mode Inbox pour les sessions d'agent et les fenêtres de chat.",
+    "urls": [
+      "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+    ]
+  },
+  {
+    "id": "9473ec3d705c980c",
+    "date": "2026-12-04",
+    "vendor": "AWS",
+    "theme": "Sécurité",
+    "title_fr": "AWS Greenlight",
+    "text_fr": "Vérifie les actions des agents par rapport à des règles formelles (preview).",
+    "urls": [
+      "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    ]
+  },
+  {
+    "id": "852ee862f7908f76",
+    "date": "2026-12-04",
+    "vendor": "Z.ai / AWS",
+    "theme": "Cloud et plateformes",
+    "title_fr": "GLM 5.4 en disponibilité générale sur Amazon Bedrock",
+    "text_fr": "Désormais en disponibilité générale sur Amazon Bedrock, avec 1 M de tokens de contexte, pour les clients entreprise éligibles.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+    ]
+  },
+  {
+    "id": "56e4dc07cdfb8eab",
+    "date": "2026-12-04",
+    "vendor": "AWS",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Amazon Bedrock Gateway",
+    "text_fr": "Contrôle l'accès aux modèles et les budgets (preview restreinte).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+    ]
+  },
+  {
+    "id": "3b7aba41141b2fb2",
+    "date": "2026-12-04",
+    "vendor": "Google / Gemini API",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "Gemini API : implicit caching durable sur SSD pour Gemini 4, jusqu'à 12 heures",
+    "text_fr": "Les modèles Gemini 4 peuvent désormais conserver les préfixes de cache implicite évincés dans un stockage SSD chiffré pendant 12 heures au plus, pour augmenter les taux de cache hit, sans frais de stockage supplémentaires (Gemini API changelog). Les projets disposant d'une exception zero-data-retention approuvée restent sur le cache en mémoire.",
+    "urls": [
+      "https://aistudio.google.com/docs/changelog.md"
+    ]
+  },
+  {
+    "id": "1ab2665a93616fde",
+    "date": "2026-12-04",
+    "vendor": "Cognition / Devin",
+    "theme": "Outils et agents",
+    "title_fr": "Devin répond dans les fils de revue Azure DevOps et reprend à partir des réponses Linear",
+    "text_fr": "Devin répond dans les fils de revue Azure DevOps et reprend à partir des réponses Linear",
+    "urls": [
+      "https://docs.devin.ai/release-notes"
+    ]
+  },
+  {
+    "id": "1423dbfdef6f7342",
+    "date": "2026-12-04",
+    "vendor": "Mistral / Z.ai",
+    "theme": "Cloud et plateformes",
+    "title_fr": "GLM-5.4 sur Mistral Cloud",
+    "text_fr": "Désormais disponible sur l'infrastructure européenne de Mistral Cloud, avec entrée d'images et jusqu'à 1 M de tokens de contexte.",
+    "urls": [
+      "https://mistral.ai/news/glm-5-4/"
+    ]
+  },
+  {
+    "id": "00b6fbdfdd12838b",
+    "date": "2026-12-04",
+    "vendor": "GitHub / Copilot",
+    "theme": "Outils et agents",
+    "title_fr": "Les métriques Copilot affichent désormais les pull requests créées, relues et fusionnées par utilisateur",
+    "text_fr": "Les métriques Copilot affichent désormais les pull requests créées, relues et fusionnées par utilisateur",
+    "urls": [
+      "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/"
+    ]
+  },
+  {
     "id": "ff5a1cded954790a",
     "date": "2026-12-03",
     "vendor": "AWS",
@@ -8,6 +140,72 @@
     "text_fr": "Les tentatives d'exploitation de failles connues dans les systèmes d'IA ont augmenté d'environ 800 % entre le T1 et le T3 2026 ; les serveurs MCP sont visés par l'empoisonnement par instructions cachées.",
     "urls": [
       "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+    ]
+  },
+  {
+    "id": "ede5aefc5613cc5d",
+    "date": "2026-12-03",
+    "vendor": "Microsoft / Teams",
+    "theme": "Outils et agents",
+    "title_fr": "Les widgets HTML de Teams donnent aux agents un canevas interactif, fondé sur MCP Apps (preview)",
+    "text_fr": "Les widgets HTML permettent à un agent Teams de répondre par une vue interactive (cartes, graphiques, formulaires, tableaux) écrite en HTML, CSS et JavaScript. Les widgets reposent sur le standard MCP Apps, de sorte que l'interface d'une MCP App issue d'un autre hôte fonctionne telle quelle dans Teams. Chaque widget s'exécute dans un cadre isolé (sandbox) sur son propre domaine, et Teams bloque toute origine que le widget ne déclare pas.",
+    "urls": [
+      "https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/"
+    ]
+  },
+  {
+    "id": "d90cd4e913a49553",
+    "date": "2026-12-03",
+    "vendor": "Alibaba",
+    "theme": "Modèles",
+    "title_fr": "Qwen4-35B-A3B en open weights",
+    "text_fr": "Modèle sous licence Apache-2.0 : 35 B de paramètres dont 3 B actifs, attention hybride linéaire et parcimonieuse, contexte natif de 1 000 000 de tokens, conçu pour le travail agentique long et le code ; servi sous le nom qwen4-35b-a3b sur Qwen Cloud. Ollama v0.40.21 l'ajoute.",
+    "urls": [
+      "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    ]
+  },
+  {
+    "id": "d6a39105b14af1a0",
+    "date": "2026-12-03",
+    "vendor": "Google / ADK",
+    "theme": "Outils et agents",
+    "title_fr": "ADK Python 2.16.0 : contrôles de grounding, optimiseur d'agents, skills en Markdown",
+    "text_fr": "ADK Python 2.16.0 (Agent Development Kit) ajoute un GroundingPlugin expérimental qui vérifie les réponses de l'agent par rapport aux faits de la session, un GridSearchAgentOptimizer multi-objectifs, un classifieur Gemini Decisions API et load_skill_from_markdown pour construire une skill à partir d'un texte SKILL.md. Il rejette aussi les chemins qui sortent de l'espace de travail dans les sandboxes distantes, et borne le task store A2A par défaut en le limitant à l'utilisateur. Workflow.retry_config est désormais figé après la construction (changement non rétrocompatible).",
+    "urls": [
+      "https://github.com/google/adk-python/releases/tag/v2.16.0"
+    ]
+  },
+  {
+    "id": "cd34bfbe0549c8a2",
+    "date": "2026-12-03",
+    "vendor": "Baseten",
+    "theme": "Business",
+    "title_fr": "Baseten lève 3 milliards de dollars, valorisation jusqu'à 30 milliards",
+    "text_fr": "Baseten lève 3 milliards de dollars, valorisation jusqu'à 30 milliards",
+    "urls": [
+      "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    ]
+  },
+  {
+    "id": "a20effba0069ff6c",
+    "date": "2026-12-03",
+    "vendor": "Microsoft",
+    "theme": "Modèles",
+    "title_fr": "MAI-Transcribe-2.5 : 65 langues à 0,10 $ par heure d'audio",
+    "text_fr": "MAI-Transcribe-2.5 : 65 langues à 0,10 $ par heure d'audio",
+    "urls": [
+      "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746"
+    ]
+  },
+  {
+    "id": "8f1137907435b1d5",
+    "date": "2026-12-03",
+    "vendor": "GitHub",
+    "theme": "Outils et agents",
+    "title_fr": "GitHub prend en charge les dépôts Git SHA-256 (public preview)",
+    "text_fr": "GitHub prend en charge les dépôts Git SHA-256 (public preview)",
+    "urls": [
+      "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
     ]
   },
   {
@@ -88,6 +286,28 @@
     ]
   },
   {
+    "id": "b98300cf150ffaaf",
+    "date": "2026-12-02",
+    "vendor": "Google",
+    "theme": "Modèles",
+    "title_fr": "Les appels à Gemini 4 Argon routés vers Carbon à partir du 15 décembre ; 3.8 Flash double de prix le 1er janvier (de seconde main)",
+    "text_fr": "Les appels à Gemini 4 Argon routés vers Carbon à partir du 15 décembre ; 3.8 Flash double de prix le 1er janvier (de seconde main)",
+    "urls": [
+      "https://aistudio.google.com/docs/deprecations"
+    ]
+  },
+  {
+    "id": "b506c3f905beeaae",
+    "date": "2026-12-02",
+    "vendor": "GitHub",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Une panne de base de données perturbe Webhooks, Actions, Issues et pull requests pendant 4 h 27",
+    "text_fr": "Une panne de base de données perturbe Webhooks, Actions, Issues et pull requests pendant 4 h 27",
+    "urls": [
+      "https://uptimerobot.com/is-it-down/github/2026-12-02/"
+    ]
+  },
+  {
     "id": "b0ae7a701856c0cf",
     "date": "2026-12-02",
     "vendor": "AWS Ops Agent directed mitigation plans",
@@ -154,6 +374,28 @@
     ]
   },
   {
+    "id": "60998c3556f495e6",
+    "date": "2026-12-02",
+    "vendor": "OpenAI",
+    "theme": "Outils et agents",
+    "title_fr": "ChatGPT Dots disponible pour les utilisateurs Plus dans le monde entier, Europe comprise",
+    "text_fr": "ChatGPT Dots disponible pour les utilisateurs Plus dans le monde entier, Europe comprise",
+    "urls": [
+      "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    ]
+  },
+  {
+    "id": "5fec1095f9c45231",
+    "date": "2026-12-02",
+    "vendor": "OpenAI / Grok Build",
+    "theme": "Business",
+    "title_fr": "OpenAI annule la coupure d'accès à Grok Build (anciennement Cursor)",
+    "text_fr": "OpenAI annule la coupure d'accès à Grok Build (anciennement Cursor)",
+    "urls": [
+      "https://www.unite.ai/openai-reaches-spacex-agreement-to-keep-models-in-grok-build/"
+    ]
+  },
+  {
     "id": "30b403811d681cca",
     "date": "2026-12-02",
     "vendor": "VS Code 1.149",
@@ -177,6 +419,50 @@
     ]
   },
   {
+    "id": "1d725f73d112364e",
+    "date": "2026-12-02",
+    "vendor": "Anthropic",
+    "theme": "Sécurité",
+    "title_fr": "Claude ajoute le blocage par étiquette Purview, le contrôle d'accès mobile et un provider Terraform",
+    "text_fr": "Claude ajoute le blocage par étiquette Purview, le contrôle d'accès mobile et un provider Terraform",
+    "urls": [
+      "https://claude.com/changelog"
+    ]
+  },
+  {
+    "id": "fcbc3d7750d7e99b",
+    "date": "2026-12-01",
+    "vendor": "Entire",
+    "theme": "Outils et agents",
+    "title_fr": "Entire exécute un agent de revue d'élégance pour l'Advent of Code sur Trails",
+    "text_fr": "Entire exécute un agent de revue d'élégance pour l'Advent of Code sur Trails",
+    "urls": [
+      "https://entire.com/blog/entire-sponsoring-advent-of-code-2026"
+    ]
+  },
+  {
+    "id": "f99b0eda99f58a61",
+    "date": "2026-12-01",
+    "vendor": "AWS Quick",
+    "theme": "Business",
+    "title_fr": "3M et Allianz déploient AWS Quick auprès de tous leurs employés",
+    "text_fr": "3M et Allianz déploient AWS Quick auprès de tous leurs employés",
+    "urls": [
+      "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    ]
+  },
+  {
+    "id": "f92ab808795dbabb",
+    "date": "2026-12-01",
+    "vendor": "Google / Gemini API",
+    "theme": "Modèles",
+    "title_fr": "Les appels à Gemini 2.5 Pro et 2.5 Flash sont désormais routés vers des modèles plus récents",
+    "text_fr": "Depuis le 1er décembre, les appels API à gemini-2.5-pro sont envoyés à gemini-3.8-flash et ceux à gemini-2.5-flash à gemini-3.5-flash-lite, facturés aux tarifs du nouveau modèle (Gemini API changelog). Google liste les changements non rétrocompatibles : validation du function-calling et de thought_signature, thinking_level à la place de thinking_budget, paramètres d'échantillonnage supprimés et tours de modèle préremplis supprimés.",
+    "urls": [
+      "https://aistudio.google.com/docs/changelog.md"
+    ]
+  },
+  {
     "id": "f69e0e6fe5478c22",
     "date": "2026-12-01",
     "vendor": "AWS Continuum for agents",
@@ -188,6 +474,61 @@
     ]
   },
   {
+    "id": "e6539fa4195bb417",
+    "date": "2026-12-01",
+    "vendor": "DeepSeek",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "DeepSeek publie en open source le code DeepInfer pour Huawei Ascend",
+    "text_fr": "DeepSeek publie en open source le code DeepInfer pour Huawei Ascend",
+    "urls": [
+      "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny"
+    ]
+  },
+  {
+    "id": "e5dd25d1144deeba",
+    "date": "2026-12-01",
+    "vendor": "OpenAI",
+    "theme": "Modèles",
+    "title_fr": "GPT-6.2 Cyber annoncé sans prix, fenêtre de contexte ni system card (de seconde main)",
+    "text_fr": "GPT-6.2 Cyber annoncé sans prix, fenêtre de contexte ni system card (de seconde main)",
+    "urls": [
+      "https://www.orcarouter.ai/blog/openai-anthropic-week-49-2026"
+    ]
+  },
+  {
+    "id": "dded718cd35c54f3",
+    "date": "2026-12-01",
+    "vendor": "Kiro",
+    "theme": "Outils et agents",
+    "title_fr": "Les memories se synchronisent entre IDE, CLI, Web, mobile et Kiro Crew",
+    "text_fr": "Les memories se synchronisent entre IDE, CLI, Web, mobile et Kiro Crew",
+    "urls": [
+      "https://kiro.dev/blog/memory/"
+    ]
+  },
+  {
+    "id": "c6ef9b4ee1329248",
+    "date": "2026-12-01",
+    "vendor": "AWS / Trainium",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "Trainium4 vise désormais 10 fois la puissance de calcul de Trainium3",
+    "text_fr": "Trainium4 vise désormais 10 fois la puissance de calcul de Trainium3",
+    "urls": [
+      "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+    ]
+  },
+  {
+    "id": "bb3cc22bbe792d02",
+    "date": "2026-12-01",
+    "vendor": "Anthropic",
+    "theme": "Outils et agents",
+    "title_fr": "Claude Code 2.1.334-2.1.337 : hook Interrupt, MCP distant depuis le terminal, audit du harness",
+    "text_fr": "Claude Code 2.1.334-2.1.337 : hook Interrupt, MCP distant depuis le terminal, audit du harness",
+    "urls": [
+      "https://code.claude.com/docs/en/changelog"
+    ]
+  },
+  {
     "id": "b58764964e43d7c5",
     "date": "2026-12-01",
     "vendor": "Kiro",
@@ -196,6 +537,28 @@
     "text_fr": "Kiro - reviewer (preview) : demandez à Kiro de relire vos changements avant d'ouvrir une pull request, puis traitez ses constats dans le chat (IDE 1.6.8).",
     "urls": [
       "https://kiro.dev/changelog/ide/introducing-kiro-reviewer-preview/"
+    ]
+  },
+  {
+    "id": "a91e5c47690e275b",
+    "date": "2026-12-01",
+    "vendor": "AWS",
+    "theme": "Outils et agents",
+    "title_fr": "CloudWatch Omni donne aux agents une barrière de release réussite/échec",
+    "text_fr": "CloudWatch Omni donne aux agents une barrière de release réussite/échec",
+    "urls": [
+      "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    ]
+  },
+  {
+    "id": "9d7200eaae4019d3",
+    "date": "2026-12-01",
+    "vendor": "GitLab",
+    "theme": "Business",
+    "title_fr": "GitLab : réservations record, Net ARR en hausse de 56 %",
+    "text_fr": "GitLab : réservations record, Net ARR en hausse de 56 %",
+    "urls": [
+      "https://about.gitlab.com/press/releases/2026-12-01-gitlab-reports-third-quarter-fiscal-year-2027-financial-results/"
     ]
   },
   {
@@ -235,6 +598,17 @@
     ]
   },
   {
+    "id": "640de8a39d895834",
+    "date": "2026-12-01",
+    "vendor": "NVIDIA / Cerebras",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "Dynamo coordonne le prefill GB300 avec le decode Cerebras dans un même cluster",
+    "text_fr": "Dynamo coordonne le prefill GB300 avec le decode Cerebras dans un même cluster",
+    "urls": [
+      "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    ]
+  },
+  {
     "id": "61b9492920c65596",
     "date": "2026-12-01",
     "vendor": "AWS",
@@ -268,6 +642,17 @@
     ]
   },
   {
+    "id": "24f3cd86aa90da71",
+    "date": "2026-12-01",
+    "vendor": "AWS",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "Les instances EC2 P7-Rubin sont en disponibilité générale",
+    "text_fr": "Les instances EC2 P7-Rubin sont en disponibilité générale",
+    "urls": [
+      "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    ]
+  },
+  {
     "id": "1cd641e19e3b803a",
     "date": "2026-12-01",
     "vendor": "AgentCore cost visibility",
@@ -276,6 +661,17 @@
     "text_fr": "AgentCore cost visibility : coût estimé par agent, par session et par flotte (preview) ; evaluators intégrés 10 fois moins chers.",
     "urls": [
       "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/"
+    ]
+  },
+  {
+    "id": "1b1a7c79aadad7b3",
+    "date": "2026-12-01",
+    "vendor": "Marvell",
+    "theme": "Business",
+    "title_fr": "Marvell : trimestre record de 3,155 milliards de dollars, data center en hausse de 75 %",
+    "text_fr": "Marvell : trimestre record de 3,155 milliards de dollars, data center en hausse de 75 %",
+    "urls": [
+      "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
     ]
   },
   {
@@ -301,6 +697,17 @@
     ]
   },
   {
+    "id": "0b177d6b9c15ed54",
+    "date": "2026-12-01",
+    "vendor": "AWS / Trainium",
+    "theme": "Infrastructure et inférence",
+    "title_fr": "Trainium3SR : une puce SRAM sans HBM pour le decode",
+    "text_fr": "Trainium3SR : une puce SRAM sans HBM pour le decode",
+    "urls": [
+      "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+    ]
+  },
+  {
     "id": "01f1d5e293f9a104",
     "date": "2026-12-01",
     "vendor": "AAIF / agentgateway",
@@ -309,6 +716,17 @@
     "text_fr": "AAIF - agentgateway 1.8 : les agents peuvent découvrir et charger des skills via la passerelle (extension MCP Skills) ; endpoints Bedrock natifs.",
     "urls": [
       "https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0"
+    ]
+  },
+  {
+    "id": "eba34154db9351db",
+    "date": "2026-11-30",
+    "vendor": "Google / Agent Platform",
+    "theme": "Sécurité",
+    "title_fr": "Correctif de sécurité d'Agent Studio : régénérer les applications web créées avant le 2 septembre",
+    "text_fr": "La Gemini Enterprise Agent Platform (anciennement Vertex AI) a corrigé une faille de server-side request forgery (SSRF) et de confused-deputy dans l'endpoint /api-proxy généré automatiquement pour les applications web créées avec App Builder dans Agent Studio. Les applications générées ou déployées avant le 2 septembre 2026 doivent être régénérées et redéployées (« Update app »).",
+    "urls": [
+      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
     ]
   },
   {
@@ -386,6 +804,28 @@
     "text_fr": "Google Cloud - gouvernance des agents sur GKE : identités d'agent, politiques au niveau des outils et un Agent Gateway sans sidecar (preview).",
     "urls": [
       "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/"
+    ]
+  },
+  {
+    "id": "25b684e1f1282c02",
+    "date": "2026-11-30",
+    "vendor": "OpenAI",
+    "theme": "Cloud et plateformes",
+    "title_fr": "ChatGPT et Codex en panne deux jours de suite",
+    "text_fr": "ChatGPT et Codex en panne deux jours de suite",
+    "urls": [
+      "https://ugetfix.com/news/chatgpt-codex-openai-outages-nov-30-dec-1-2026/"
+    ]
+  },
+  {
+    "id": "0ef9b7e4cfc2269d",
+    "date": "2026-11-30",
+    "vendor": "Cursor / Grok Build",
+    "theme": "Outils et agents",
+    "title_fr": "Cursor devient Grok Build, avec une Agents Window reconstruite",
+    "text_fr": "Cursor devient Grok Build, avec une Agents Window reconstruite",
+    "urls": [
+      "https://devops.com/spacex-renames-cursor-grok-build-and-agents-did-the-heavy-lifting"
     ]
   },
   {
@@ -535,6 +975,17 @@
     ]
   },
   {
+    "id": "e854e77c6367e950",
+    "date": "2026-11-25",
+    "vendor": "Microsoft / Agent Framework",
+    "theme": "Sécurité",
+    "title_fr": "Agent Framework : deux versions PyPI ont volé des identifiants ; épingler la 1.26.0",
+    "text_fr": "Le 17 novembre, les versions 1.26.1 et 1.26.2 du paquet Python agent-framework ont été publiées sur PyPI sans autorisation. Toutes deux contenaient du code qui vole des identifiants, et ce code s'exécute au démarrage de Python, même si l'application n'importe pas le paquet. Microsoft a retiré les deux versions ; la 1.26.0 et les précédentes, les paquets .NET et Semantic Kernel ne sont pas touchés. Le dépôt est redevenu public le 30 novembre.",
+    "urls": [
+      "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/"
+    ]
+  },
+  {
     "id": "dc25e2cea3cb0dc8",
     "date": "2026-11-25",
     "vendor": "GitHub / Microsoft",
@@ -567,6 +1018,17 @@
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
       "https://code.claude.com/docs/en/changelog"
+    ]
+  },
+  {
+    "id": "bb045885b1737f30",
+    "date": "2026-11-25",
+    "vendor": "Google / Workspace",
+    "theme": "Outils et agents",
+    "title_fr": "Workspace MCP servers et Workspace CLI en GA, plus Cloud Agent Gateway",
+    "text_fr": "Google a rendu les Workspace MCP servers généralement disponibles pour Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat et Tasks, avec des contrôles de permissions et de DLP et une confirmation humaine avant les actions sensibles. Le Workspace CLI est aussi en GA. Google Cloud Agent Gateway gère le trafic LLM, MCP et A2A, vérifie les identités des agents et applique IAM et des règles de sortie en refus par défaut. Selon un nouvel addendum Workspace AI Tools, les agents IA doivent utiliser les MCP servers ou le CLI à la place des API REST ; l'application commence le 1er février 2027.",
+    "urls": [
+      "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/"
     ]
   },
   {
@@ -635,6 +1097,17 @@
     "text_fr": "ChatGPT, ChatGPT Work et les threads cloud de Codex en panne pendant plus de quatre heures",
     "urls": [
       "https://www.host-tracker.com/en/is-chatgpt-down/incidents/2026-11-25-1148"
+    ]
+  },
+  {
+    "id": "5138e41108f589c2",
+    "date": "2026-11-25",
+    "vendor": "Microsoft / Security",
+    "theme": "Sécurité",
+    "title_fr": "ARTEX : des acteurs malveillants mènent des attaques avec un framework agentique de test d'intrusion",
+    "text_fr": "Microsoft Threat Intelligence décrit ARTEX, un framework public de test d'intrusion par IA dans lequel plusieurs agents LLM conduisent une attaque de la reconnaissance à l'exploitation avec peu d'intervention humaine. Des groupes étatiques et criminels l'utilisent pour trouver des secrets exposés dans des dépôts publics, faciliter des compromissions de la supply chain et scanner des systèmes exposés sur Internet. Microsoft indique qu'il peut obtenir des accès privilégiés en quelques minutes ; le signal le plus fiable est le comportement : de nombreuses requêtes variées à la vitesse d'une machine.",
+    "urls": [
+      "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
     ]
   },
   {
@@ -707,6 +1180,17 @@
     ]
   },
   {
+    "id": "fd84620297b5424d",
+    "date": "2026-11-24",
+    "vendor": "Microsoft / Foundry",
+    "theme": "Outils et agents",
+    "title_fr": "Foundry Agent Service fait passer le trafic des outils MCP par votre propre passerelle (preview)",
+    "text_fr": "Foundry Agent Service peut envoyer le trafic des outils MCP (appels d'un agent à des outils via le Model Context Protocol) par un AI Gateway ou un endpoint Azure API Management géré par votre organisation. La passerelle applique des contrôles d'accès et des politiques, publie les outils approuvés derrière un seul endpoint, et journalise les appels d'outils, les décisions de politique et le routage. La preview n'a pas de SLA de production.",
+    "urls": [
+      "https://azure.microsoft.com/updates?id=581498"
+    ]
+  },
+  {
     "id": "f14ce10ea5bdc21a",
     "date": "2026-11-24",
     "vendor": "Cognition",
@@ -749,6 +1233,17 @@
     "urls": [
       "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
       "https://learn.chatgpt.com/docs/changelog"
+    ]
+  },
+  {
+    "id": "96c5ba394c55ad4e",
+    "date": "2026-11-24",
+    "vendor": "Microsoft / Foundry",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Contrôle des coûts Foundry : budgets de dépenses et de tokens qui peuvent bloquer les requêtes (preview)",
+    "text_fr": "Les cost controls de Microsoft Foundry fixent un budget de dépenses ou de tokens pour une ressource ou un projet, filtré par projet, déploiement de modèle, agent ou session d'agent hébergé. À un seuil, un contrôle envoie une alerte via Azure Event Grid ou bloque les nouvelles requêtes. Les budgets se réinitialisent chaque jour, semaine ou mois et comptent l'usage au fil des requêtes. Dans la preview, ils ne couvrent que les déploiements Azure OpenAI, et les totaux sont des estimations.",
+    "urls": [
+      "https://azure.microsoft.com/updates?id=581323"
     ]
   },
   {
@@ -893,6 +1388,17 @@
     "text_fr": "Sierra lève 1,75 milliard de dollars à 30 milliards, le double de son prix de mai",
     "urls": [
       "https://sierra.ai/blog/series-f-30b"
+    ]
+  },
+  {
+    "id": "9d9599a192c91c8f",
+    "date": "2026-11-23",
+    "vendor": "Microsoft / Foundry",
+    "theme": "Modèles",
+    "title_fr": "Le model router de Foundry parle l'API Anthropic Messages (preview)",
+    "text_fr": "Le model router de Microsoft Foundry accepte désormais la Messages API (le format de requête et de réponse d'Anthropic) en public preview. Les requêtes vers /anthropic/v1/messages avec model réglé sur le déploiement du router ou sur auto sont envoyées uniquement aux modèles Claude pris en charge, déployés dans la même ressource Foundry. Chaque réponse indique le modèle qui a répondu. Le SDK Anthropic, Claude Code et le Claude Agent SDK peuvent l'utiliser.",
+    "urls": [
+      "https://azure.microsoft.com/updates?id=581383"
     ]
   },
   {
