@@ -1,5 +1,82 @@
 [
   {
+    "id": "cb3a5d345b380d78",
+    "date": "2026-12-07",
+    "vendor": "Cursor",
+    "theme": "Outils et agents",
+    "title_fr": "Les Cursor Cloud Agents sont multijoueurs par défaut",
+    "text_fr": "Multijoueur par défaut : les coéquipiers pilotent un agent en cours d'exécution depuis Slack, Teams, Linear, GitHub ou Jira, avec authentification et facturation par utilisateur.",
+    "urls": [
+      "https://cursor.com/changelog/multiplayer-slack"
+    ]
+  },
+  {
+    "id": "e47ee98c97c2c9f6",
+    "date": "2026-12-04",
+    "vendor": "MiniMax",
+    "theme": "Modèles",
+    "title_fr": "MiniMax M4",
+    "text_fr": "Lancement avec des weights prévus ; aucun changement de paradigme clair n'est établi.",
+    "urls": [
+      "https://www.minimax.io/blog/m4"
+    ]
+  },
+  {
+    "id": "9cc1c58ad00e9bd1",
+    "date": "2026-12-04",
+    "vendor": "GitHub / Copilot",
+    "theme": "Outils et agents",
+    "title_fr": "GitHub Copilot dans VS Code : versions de novembre 2026",
+    "text_fr": "Les versions de novembre ajoutent Browser Use (preview), le mode Inbox pour les sessions d'agent et les fenêtres de chat.",
+    "urls": [
+      "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+    ]
+  },
+  {
+    "id": "9473ec3d705c980c",
+    "date": "2026-12-04",
+    "vendor": "AWS",
+    "theme": "Sécurité",
+    "title_fr": "AWS Greenlight",
+    "text_fr": "Vérifie les actions des agents par rapport à des règles formelles (preview).",
+    "urls": [
+      "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    ]
+  },
+  {
+    "id": "852ee862f7908f76",
+    "date": "2026-12-04",
+    "vendor": "Z.ai / AWS",
+    "theme": "Cloud et plateformes",
+    "title_fr": "GLM 5.4 en disponibilité générale sur Amazon Bedrock",
+    "text_fr": "Désormais en disponibilité générale sur Amazon Bedrock, avec 1 M de tokens de contexte, pour les clients entreprise éligibles.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+    ]
+  },
+  {
+    "id": "56e4dc07cdfb8eab",
+    "date": "2026-12-04",
+    "vendor": "AWS",
+    "theme": "Cloud et plateformes",
+    "title_fr": "Amazon Bedrock Gateway",
+    "text_fr": "Contrôle l'accès aux modèles et les budgets (preview restreinte).",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+    ]
+  },
+  {
+    "id": "1423dbfdef6f7342",
+    "date": "2026-12-04",
+    "vendor": "Mistral / Z.ai",
+    "theme": "Cloud et plateformes",
+    "title_fr": "GLM-5.4 sur Mistral Cloud",
+    "text_fr": "Désormais disponible sur l'infrastructure européenne de Mistral Cloud, avec entrée d'images et jusqu'à 1 M de tokens de contexte.",
+    "urls": [
+      "https://mistral.ai/news/glm-5-4/"
+    ]
+  },
+  {
     "id": "ff5a1cded954790a",
     "date": "2026-12-03",
     "vendor": "AWS",
@@ -8,6 +85,17 @@
     "text_fr": "Les tentatives d'exploitation de failles connues dans les systèmes d'IA ont augmenté d'environ 800 % entre le T1 et le T3 2026 ; les serveurs MCP sont visés par l'empoisonnement par instructions cachées.",
     "urls": [
       "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+    ]
+  },
+  {
+    "id": "d90cd4e913a49553",
+    "date": "2026-12-03",
+    "vendor": "Alibaba",
+    "theme": "Modèles",
+    "title_fr": "Qwen4-35B-A3B en open weights",
+    "text_fr": "Modèle sous licence Apache-2.0 : 35 B de paramètres dont 3 B actifs, attention hybride linéaire et parcimonieuse, contexte natif de 1 000 000 de tokens, conçu pour le travail agentique long et le code ; servi sous le nom qwen4-35b-a3b sur Qwen Cloud. Ollama v0.40.21 l'ajoute.",
+    "urls": [
+      "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     ]
   },
   {
